@@ -6,6 +6,16 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
+## [2026-11-30](2026/11/2026-11-30.md) · 2 篇
+
+- [Yu Deng: Will You Be the Last “Purely Human” Fields Medalist? “I'm Afraid So.”](../channels/张晓珺/2026-11-30-yu-deng-will-you-be-the-last-“purely-human”-fields-medalist-“i'm-afraid-so.”-WYq7e40YvRQ.md) · 张晓珺
+- [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](../channels/硅谷101/2026-11-30-e262-claude证明黎曼猜想背后-ai数学、lean验证、与数学研究之美-q8RMcxsaMeY.md) · 硅谷101
+
+## [2026-11-29](2026/11/2026-11-29.md) · 2 篇
+
+- [⚡️Qwenputer: A Computer Inside an LLM — Yohei Nakajima, Untapped Capital](../channels/latent-space/2026-11-29-⚡️qwenputer-a-computer-inside-an-llm-—-yohei-nakajima,-untapped-capital-FE8To1gW1Jw.md) · Latent Space
+- [Coding is solved: Now what do we do? | Simon Willison](../channels/lenny's-podcast/2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison-izuAcwXLDso.md) · Lenny's Podcast
+
 ## [2026-11-28](2026/11/2026-11-28.md) · 1 篇
 
 - [Inside the AI Training Data Market — Gabe Greenberg, G2i](../channels/latent-space/2026-11-28-inside-the-ai-training-data-market-—-gabe-greenberg,-g2i-lCtMq8jegvo.md) · Latent Space
