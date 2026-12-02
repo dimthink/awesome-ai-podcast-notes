@@ -6,8 +6,22 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
-## [2026-11-30](2026/11/2026-11-30.md) · 2 篇
+## [2026-12-02](2026/12/2026-12-02.md) · 2 篇
 
+- [What's the Actual Plan to Control Superintelligence? – Paul Christiano](../channels/dwarkesh-patel/2026-12-02-what's-the-actual-plan-to-control-superintelligence-–-paul-christiano-gSTyxlbpNtQ.md) · Dwarkesh Patel
+- [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](../channels/硅谷101/2026-12-02-e263-数据成为ai投资新焦点-数据库如何被agent重做-对话oceanbase-cto-杨传辉--sd5uRJ3Gv4.md) · 硅谷101
+
+## [2026-12-01](2026/12/2026-12-01.md) · 3 篇
+
+- [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero](../channels/latent-space/2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-frontier-—-melvin-johnson-&-omar-sanseviero-RxhG9QCs7bI.md) · Latent Space
+- [Threat of Superintelligent AI | Lex Fridman Podcast #506](../channels/lex-fridman/2026-12-01-threat-of-superintelligent-ai-lex-fridman-podcast-506-69lmLakvDdE.md) · Lex Fridman
+- [Why AI Could Help Players Build the Next Minecraft?](../channels/a16z/2026-12-01-why-ai-could-help-players-build-the-next-minecraft-5SLCzk56hb8.md) · a16z
+
+## [2026-11-30](2026/11/2026-11-30.md) · 5 篇
+
+- [Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](../channels/latent-space/2026-11-30-your-brain-is-not-ram-your-personality-is-in-the-wetware-—-viren-jain,-google-research-wxGF8K5Yk-0.md) · Latent Space
+- [Domu is AI that Negotiates](../channels/y-combinator/2026-11-30-domu-is-ai-that-negotiates-UkFAmZdftcw.md) · Y Combinator
+- [OpenAI, Anthropic, and the Race to Build a Lasting Advantage](../channels/a16z/2026-11-30-openai,-anthropic,-and-the-race-to-build-a-lasting-advantage-F-mPAkW9QoE.md) · a16z
 - [Yu Deng: Will You Be the Last “Purely Human” Fields Medalist? “I'm Afraid So.”](../channels/张晓珺/2026-11-30-yu-deng-will-you-be-the-last-“purely-human”-fields-medalist-“i'm-afraid-so.”-WYq7e40YvRQ.md) · 张晓珺
 - [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](../channels/硅谷101/2026-11-30-e262-claude证明黎曼猜想背后-ai数学、lean验证、与数学研究之美-q8RMcxsaMeY.md) · 硅谷101
 
@@ -23,6 +37,10 @@ Browse notes by source publish date. Date headings open daily detail pages, and 
 ## [2026-11-27](2026/11/2026-11-27.md) · 1 篇
 
 - [E261｜表演有效、组团出海，韩国美妆如何抢占美国市场？](../channels/硅谷101/2026-11-27-e261-表演有效、组团出海,韩国美妆如何抢占美国市场-7uXtzRAf4PM.md) · 硅谷101
+
+## [2026-11-26](2026/11/2026-11-26.md) · 1 篇
+
+- [We Just Saw a Decade of Math Progress in One Month – Paul Christiano](../channels/dwarkesh-patel/2026-11-26-we-just-saw-a-decade-of-math-progress-in-one-month-–-paul-christiano-eirWZPxpUIs.md) · Dwarkesh Patel
 
 ## [2026-11-25](2026/11/2026-11-25.md) · 2 篇
 

@@ -1,9 +1,10 @@
 # Y Combinator
 
-62 notes in this channel.
+63 notes in this channel.
 
-本频道共 62 篇。
+本频道共 63 篇。
 
+- 2026-11-30 · [Domu is AI that Negotiates](2026-11-30-domu-is-ai-that-negotiates-UkFAmZdftcw.md)
 - 2026-11-23 · [Tennr is AI that Gets Patients Seen](2026-11-23-tennr-is-ai-that-gets-patients-seen-IEJM55NIY0Y.md)
 - 2026-11-17 · [Building the AI Platform for Enterprise Software Implementations](2026-11-17-building-the-ai-platform-for-enterprise-software-implementations-FmvRhxq2oHE.md)
 - 2026-11-13 · [How Intelligence Measures the Frontier](2026-11-13-how-intelligence-measures-the-frontier-EWmqL-63tyM.md)

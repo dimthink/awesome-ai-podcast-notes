@@ -1,9 +1,10 @@
 # Lex Fridman
 
-32 notes in this channel.
+33 notes in this channel.
 
-本频道共 32 篇。
+本频道共 33 篇。
 
+- 2026-12-01 · [Threat of Superintelligent AI | Lex Fridman Podcast #506](2026-12-01-threat-of-superintelligent-ai-lex-fridman-podcast-506-69lmLakvDdE.md)
 - 2026-11-19 · [GTA 6, Crime, Money, Prison Gangs & Biggest Jewelry Thief in US History | Lex Fridman Podcast #505](2026-11-19-gta-6,-crime,-money,-prison-gangs-&-biggest-jewelry-thief-in-us-history-lex-fridman-podcast-505-v1X9Fqs5a14.md)
 - 2026-11-10 · [Ukraine War: Putin, Zelenskyy, Trump, Drones and the Future of Warfare | Lex Fridman Podcast #504](2026-11-10-ukraine-war-putin,-zelenskyy,-trump,-drones-and-the-future-of-warfare-lex-fridman-podcast-504-2hJkprFnzhY.md)
 - 2026-10-26 · [AI Crisis in Math: Navier-Stokes, Riemann Hypothesis & Complexity Theory | Lex Fridman Podcast #503](2026-10-26-ai-crisis-in-math-navier-stokes,-riemann-hypothesis-&-complexity-theory-lex-fridman-podcast-503-ZAzWPE9CItg.md)

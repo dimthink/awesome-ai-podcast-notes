@@ -1,9 +1,11 @@
 # Latent Space
 
-121 notes in this channel.
+123 notes in this channel.
 
-本频道共 121 篇。
+本频道共 123 篇。
 
+- 2026-12-01 · [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero](2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-frontier-—-melvin-johnson-&-omar-sanseviero-RxhG9QCs7bI.md)
+- 2026-11-30 · [Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](2026-11-30-your-brain-is-not-ram-your-personality-is-in-the-wetware-—-viren-jain,-google-research-wxGF8K5Yk-0.md)
 - 2026-11-29 · [⚡️Qwenputer: A Computer Inside an LLM — Yohei Nakajima, Untapped Capital](2026-11-29-⚡️qwenputer-a-computer-inside-an-llm-—-yohei-nakajima,-untapped-capital-FE8To1gW1Jw.md)
 - 2026-11-28 · [Inside the AI Training Data Market — Gabe Greenberg, G2i](2026-11-28-inside-the-ai-training-data-market-—-gabe-greenberg,-g2i-lCtMq8jegvo.md)
 - 2026-11-25 · [The Revolution vs The Renaissance — Thariq Shihipar, OpenAI](2026-11-25-the-revolution-vs-the-renaissance-—-thariq-shihipar,-openai-Qe9d9dWyED0.md)

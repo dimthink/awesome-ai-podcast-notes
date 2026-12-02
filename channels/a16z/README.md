@@ -1,9 +1,11 @@
 # a16z
 
-127 notes in this channel.
+129 notes in this channel.
 
-本频道共 127 篇。
+本频道共 129 篇。
 
+- 2026-12-01 · [Why AI Could Help Players Build the Next Minecraft?](2026-12-01-why-ai-could-help-players-build-the-next-minecraft-5SLCzk56hb8.md)
+- 2026-11-30 · [OpenAI, Anthropic, and the Race to Build a Lasting Advantage](2026-11-30-openai,-anthropic,-and-the-race-to-build-a-lasting-advantage-F-mPAkW9QoE.md)
 - 2026-11-23 · [Why OpenAI Acquired a Biotech Startup](2026-11-23-why-openai-acquired-a-biotech-startup-RwYz8XhZiu0.md)
 - 2026-11-20 · [Why AI Has DHH Working 16-Hour Days](2026-11-20-why-ai-has-dhh-working-16-hour-days-TtOoLanFzGw.md)
 - 2026-11-19 · [Why Nick Bostrom Thinks Superintelligence Could End Aging](2026-11-19-why-nick-bostrom-thinks-superintelligence-could-end-aging-gDW9An30_c0.md)

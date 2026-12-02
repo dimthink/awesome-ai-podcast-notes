@@ -1,9 +1,11 @@
 # Dwarkesh Patel
 
-23 notes in this channel.
+25 notes in this channel.
 
-本频道共 23 篇。
+本频道共 25 篇。
 
+- 2026-12-02 · [What's the Actual Plan to Control Superintelligence? – Paul Christiano](2026-12-02-what's-the-actual-plan-to-control-superintelligence-–-paul-christiano-gSTyxlbpNtQ.md)
+- 2026-11-26 · [We Just Saw a Decade of Math Progress in One Month – Paul Christiano](2026-11-26-we-just-saw-a-decade-of-math-progress-in-one-month-–-paul-christiano-eirWZPxpUIs.md)
 - 2026-11-24 · [Why Superintelligence Will Learn Any Job in Days – Paul Christiano](2026-11-24-why-superintelligence-will-learn-any-job-in-days-–-paul-christiano-yoSvuJKmKsI.md)
 - 2026-10-03 · [Why Spain’s New World Riches Backfired - Si Sheppard](2026-10-03-why-spain’s-new-world-riches-backfired-si-sheppard-KO8JE7XK4Gs.md)
 - 2026-09-24 · [What the Hugging Face Incident Reveals About AI Alignment - Noam Brown](2026-09-24-what-the-hugging-face-incident-reveals-about-ai-alignment-noam-brown-Z88ZUZB2VWs.md)

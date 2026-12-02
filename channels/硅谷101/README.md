@@ -1,9 +1,10 @@
 # 硅谷101
 
-48 notes in this channel.
+49 notes in this channel.
 
-本频道共 48 篇。
+本频道共 49 篇。
 
+- 2026-12-02 · [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](2026-12-02-e263-数据成为ai投资新焦点-数据库如何被agent重做-对话oceanbase-cto-杨传辉--sd5uRJ3Gv4.md)
 - 2026-11-30 · [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](2026-11-30-e262-claude证明黎曼猜想背后-ai数学、lean验证、与数学研究之美-q8RMcxsaMeY.md)
 - 2026-11-27 · [E261｜表演有效、组团出海，韩国美妆如何抢占美国市场？](2026-11-27-e261-表演有效、组团出海,韩国美妆如何抢占美国市场-7uXtzRAf4PM.md)
 - 2026-11-25 · [E260｜黄仁勋归来之际，深聊英伟达、CoreWeave和算力信用市场](2026-11-25-e260-黄仁勋归来之际,深聊英伟达、coreweave和算力信用市场-aZlaPfp_2-U.md)
