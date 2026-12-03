@@ -1,5 +1,29 @@
 [
   {
+    "id": "lOqm7UGEbwo",
+    "video_id": "lOqm7UGEbwo",
+    "title": "Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+    "channel": "Latent Space",
+    "published": "2026-12-03",
+    "source_url": "https://www.youtube.com/watch?v=lOqm7UGEbwo",
+    "notion_url": "",
+    "tags": [
+      "AI与科学",
+      "药物发现",
+      "开放式竞赛",
+      "合成生物学",
+      "生物技术创业"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 10930,
+    "duration": "1:28:57",
+    "duration_seconds": 5337,
+    "path": "channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.md",
+    "structured_path": "channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.structured.md",
+    "transcript_path": "channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.transcript.md"
+  },
+  {
     "id": "gSTyxlbpNtQ",
     "video_id": "gSTyxlbpNtQ",
     "title": "What's the Actual Plan to Control Superintelligence? – Paul Christiano",
@@ -23,6 +47,24 @@
     "path": "channels/dwarkesh-patel/2026-12-02-what's-the-actual-plan-to-control-superintelligence-–-paul-christiano-gSTyxlbpNtQ.md",
     "structured_path": "channels/dwarkesh-patel/2026-12-02-what's-the-actual-plan-to-control-superintelligence-–-paul-christiano-gSTyxlbpNtQ.structured.md",
     "transcript_path": "channels/dwarkesh-patel/2026-12-02-what's-the-actual-plan-to-control-superintelligence-–-paul-christiano-gSTyxlbpNtQ.transcript.md"
+  },
+  {
+    "id": "bkPkPmwCaU0",
+    "video_id": "bkPkPmwCaU0",
+    "title": "How Smart People Will Use AI in 2027 (9 Insane Use Cases)",
+    "channel": "Riley Brown",
+    "published": "2026-12-02",
+    "source_url": "https://www.youtube.com/watch?v=bkPkPmwCaU0",
+    "notion_url": "",
+    "tags": [],
+    "rating": 0,
+    "language": "英文",
+    "word_count": 9866,
+    "duration": "37:01",
+    "duration_seconds": 2221,
+    "path": "channels/riley-brown/2026-12-02-how-smart-people-will-use-ai-in-2027-(9-insane-use-cases)-bkPkPmwCaU0.md",
+    "structured_path": "channels/riley-brown/2026-12-02-how-smart-people-will-use-ai-in-2027-(9-insane-use-cases)-bkPkPmwCaU0.structured.md",
+    "transcript_path": "channels/riley-brown/2026-12-02-how-smart-people-will-use-ai-in-2027-(9-insane-use-cases)-bkPkPmwCaU0.transcript.md"
   },
   {
     "id": "-sd5uRJ3Gv4",
@@ -202,6 +244,30 @@
     "path": "channels/a16z/2026-11-30-openai,-anthropic,-and-the-race-to-build-a-lasting-advantage-F-mPAkW9QoE.md",
     "structured_path": "channels/a16z/2026-11-30-openai,-anthropic,-and-the-race-to-build-a-lasting-advantage-F-mPAkW9QoE.structured.md",
     "transcript_path": "channels/a16z/2026-11-30-openai,-anthropic,-and-the-race-to-build-a-lasting-advantage-F-mPAkW9QoE.transcript.md"
+  },
+  {
+    "id": "MVUWsJIktdA",
+    "video_id": "MVUWsJIktdA",
+    "title": "Open Source + AI is Creating Millionaires",
+    "channel": "Greg Isenberg",
+    "published": "2026-11-30",
+    "source_url": "https://www.youtube.com/watch?v=MVUWsJIktdA",
+    "notion_url": "",
+    "tags": [
+      "开源商业模式",
+      "SaaS",
+      "AI编程",
+      "开发者创业",
+      "开源许可证"
+    ],
+    "rating": 4,
+    "language": "英文",
+    "word_count": 11352,
+    "duration": "37:39",
+    "duration_seconds": 2259,
+    "path": "channels/greg-isenberg/2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.md",
+    "structured_path": "channels/greg-isenberg/2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.structured.md",
+    "transcript_path": "channels/greg-isenberg/2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.transcript.md"
   },
   {
     "id": "q8RMcxsaMeY",

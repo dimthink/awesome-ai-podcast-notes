@@ -6,9 +6,14 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
-## [2026-12-02](2026/12/2026-12-02.md) · 2 篇
+## [2026-12-03](2026/12/2026-12-03.md) · 1 篇
+
+- [Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](../channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.md) · Latent Space
+
+## [2026-12-02](2026/12/2026-12-02.md) · 3 篇
 
 - [What's the Actual Plan to Control Superintelligence? – Paul Christiano](../channels/dwarkesh-patel/2026-12-02-what's-the-actual-plan-to-control-superintelligence-–-paul-christiano-gSTyxlbpNtQ.md) · Dwarkesh Patel
+- [How Smart People Will Use AI in 2027 (9 Insane Use Cases)](../channels/riley-brown/2026-12-02-how-smart-people-will-use-ai-in-2027-(9-insane-use-cases)-bkPkPmwCaU0.md) · Riley Brown
 - [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](../channels/硅谷101/2026-12-02-e263-数据成为ai投资新焦点-数据库如何被agent重做-对话oceanbase-cto-杨传辉--sd5uRJ3Gv4.md) · 硅谷101
 
 ## [2026-12-01](2026/12/2026-12-01.md) · 3 篇
@@ -17,8 +22,9 @@ Browse notes by source publish date. Date headings open daily detail pages, and 
 - [Threat of Superintelligent AI | Lex Fridman Podcast #506](../channels/lex-fridman/2026-12-01-threat-of-superintelligent-ai-lex-fridman-podcast-506-69lmLakvDdE.md) · Lex Fridman
 - [Why AI Could Help Players Build the Next Minecraft?](../channels/a16z/2026-12-01-why-ai-could-help-players-build-the-next-minecraft-5SLCzk56hb8.md) · a16z
 
-## [2026-11-30](2026/11/2026-11-30.md) · 5 篇
+## [2026-11-30](2026/11/2026-11-30.md) · 6 篇
 
+- [Open Source + AI is Creating Millionaires](../channels/greg-isenberg/2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.md) · Greg Isenberg
 - [Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](../channels/latent-space/2026-11-30-your-brain-is-not-ram-your-personality-is-in-the-wetware-—-viren-jain,-google-research-wxGF8K5Yk-0.md) · Latent Space
 - [Domu is AI that Negotiates](../channels/y-combinator/2026-11-30-domu-is-ai-that-negotiates-UkFAmZdftcw.md) · Y Combinator
 - [OpenAI, Anthropic, and the Race to Build a Lasting Advantage](../channels/a16z/2026-11-30-openai,-anthropic,-and-the-race-to-build-a-lasting-advantage-F-mPAkW9QoE.md) · a16z

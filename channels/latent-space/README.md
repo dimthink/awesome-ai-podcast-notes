@@ -1,9 +1,10 @@
 # Latent Space
 
-123 notes in this channel.
+124 notes in this channel.
 
-本频道共 123 篇。
+本频道共 124 篇。
 
+- 2026-12-03 · [Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.md)
 - 2026-12-01 · [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero](2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-frontier-—-melvin-johnson-&-omar-sanseviero-RxhG9QCs7bI.md)
 - 2026-11-30 · [Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](2026-11-30-your-brain-is-not-ram-your-personality-is-in-the-wetware-—-viren-jain,-google-research-wxGF8K5Yk-0.md)
 - 2026-11-29 · [⚡️Qwenputer: A Computer Inside an LLM — Yohei Nakajima, Untapped Capital](2026-11-29-⚡️qwenputer-a-computer-inside-an-llm-—-yohei-nakajima,-untapped-capital-FE8To1gW1Jw.md)

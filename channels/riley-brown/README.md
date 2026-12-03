@@ -1,9 +1,10 @@
 # Riley Brown
 
-94 notes in this channel.
+95 notes in this channel.
 
-本频道共 94 篇。
+本频道共 95 篇。
 
+- 2026-12-02 · [How Smart People Will Use AI in 2027 (9 Insane Use Cases)](2026-12-02-how-smart-people-will-use-ai-in-2027-(9-insane-use-cases)-bkPkPmwCaU0.md)
 - 2026-11-21 · [Is Claude Still Worth Paying 30x For? | Billion-Dollar Founder Suhail Doshi](2026-11-21-is-claude-still-worth-paying-30x-for-billion-dollar-founder-suhail-doshi-K2UEMxBTu9M.md)
 - 2026-11-20 · [Google JUST Caught Up To Claude... And It’s HALF the Price](2026-11-20-google-just-caught-up-to-claude...-and-it’s-half-the-price-LNIrmrZ_0gY.md)
 - 2026-11-18 · [Claude Is Taking Over (NEW Artifacts Are Insane)](2026-11-18-claude-is-taking-over-(new-artifacts-are-insane)-7N1AE5Y87GU.md)

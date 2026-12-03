@@ -1,9 +1,10 @@
 # Greg Isenberg
 
-94 notes in this channel.
+95 notes in this channel.
 
-本频道共 94 篇。
+本频道共 95 篇。
 
+- 2026-11-30 · [Open Source + AI is Creating Millionaires](2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.md)
 - 2026-11-23 · [Robots are the new apps (and you’re early)](2026-11-23-robots-are-the-new-apps-(and-you’re-early)-TXzJ4pGW59o.md)
 - 2026-11-20 · [Gemini 4 Neon: the most underrated model of the year](2026-11-20-gemini-4-neon-the-most-underrated-model-of-the-year-tCY7zMknCJQ.md)
 - 2026-11-18 · [Build a 1 Person Media Machine With Grok Bot](2026-11-18-build-a-1-person-media-machine-with-grok-bot-vKobP6DkC1E.md)

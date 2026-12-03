@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-![Notes](https://img.shields.io/badge/notes-1069-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
+![Notes](https://img.shields.io/badge/notes-1072-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
 
 一个面向 AI 从业者、产品经理、研究者和独立开发者的 AI 长播客 / YouTube 深度笔记开放资料库。
 
@@ -12,13 +12,13 @@
 
 | 指标 | 数量 |
 | --- | ---: |
-| 笔记 | 1069 |
+| 笔记 | 1072 |
 | 频道 / 播客 | 16 |
-| 结构化文稿 | 742 |
-| 原始文稿 | 1029 |
+| 结构化文稿 | 745 |
+| 原始文稿 | 1032 |
 | 最早来源日期 | 2016-10-07 |
-| 最新来源日期 | 2026-12-02 |
-| 仓库更新日期 | 2026-12-02 |
+| 最新来源日期 | 2026-12-03 |
+| 仓库更新日期 | 2026-12-03 |
 
 ## 适合谁
 
@@ -56,23 +56,23 @@
 - 2026-11-30 · [OpenAI, Anthropic, and the Race to Build a Lasting Advantage](channels/a16z/2026-11-30-openai,-anthropic,-and-the-race-to-build-a-lasting-advantage-F-mPAkW9QoE.md)
 - 2026-11-23 · [Why OpenAI Acquired a Biotech Startup](channels/a16z/2026-11-23-why-openai-acquired-a-biotech-startup-RwYz8XhZiu0.md)
 
-### [Latent Space](channels/latent-space/README.md) · 123 篇
+### [Latent Space](channels/latent-space/README.md) · 124 篇
 
+- 2026-12-03 · [Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.md)
 - 2026-12-01 · [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero](channels/latent-space/2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-frontier-—-melvin-johnson-&-omar-sanseviero-RxhG9QCs7bI.md)
 - 2026-11-30 · [Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](channels/latent-space/2026-11-30-your-brain-is-not-ram-your-personality-is-in-the-wetware-—-viren-jain,-google-research-wxGF8K5Yk-0.md)
-- 2026-11-29 · [⚡️Qwenputer: A Computer Inside an LLM — Yohei Nakajima, Untapped Capital](channels/latent-space/2026-11-29-⚡️qwenputer-a-computer-inside-an-llm-—-yohei-nakajima,-untapped-capital-FE8To1gW1Jw.md)
 
-### [Greg Isenberg](channels/greg-isenberg/README.md) · 94 篇
+### [Greg Isenberg](channels/greg-isenberg/README.md) · 95 篇
 
+- 2026-11-30 · [Open Source + AI is Creating Millionaires](channels/greg-isenberg/2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.md)
 - 2026-11-23 · [Robots are the new apps (and you’re early)](channels/greg-isenberg/2026-11-23-robots-are-the-new-apps-(and-you’re-early)-TXzJ4pGW59o.md)
 - 2026-11-20 · [Gemini 4 Neon: the most underrated model of the year](channels/greg-isenberg/2026-11-20-gemini-4-neon-the-most-underrated-model-of-the-year-tCY7zMknCJQ.md)
-- 2026-11-18 · [Build a 1 Person Media Machine With Grok Bot](channels/greg-isenberg/2026-11-18-build-a-1-person-media-machine-with-grok-bot-vKobP6DkC1E.md)
 
-### [Riley Brown](channels/riley-brown/README.md) · 94 篇
+### [Riley Brown](channels/riley-brown/README.md) · 95 篇
 
+- 2026-12-02 · [How Smart People Will Use AI in 2027 (9 Insane Use Cases)](channels/riley-brown/2026-12-02-how-smart-people-will-use-ai-in-2027-(9-insane-use-cases)-bkPkPmwCaU0.md)
 - 2026-11-21 · [Is Claude Still Worth Paying 30x For? | Billion-Dollar Founder Suhail Doshi](channels/riley-brown/2026-11-21-is-claude-still-worth-paying-30x-for-billion-dollar-founder-suhail-doshi-K2UEMxBTu9M.md)
 - 2026-11-20 · [Google JUST Caught Up To Claude... And It’s HALF the Price](channels/riley-brown/2026-11-20-google-just-caught-up-to-claude...-and-it’s-half-the-price-LNIrmrZ_0gY.md)
-- 2026-11-18 · [Claude Is Taking Over (NEW Artifacts Are Insane)](channels/riley-brown/2026-11-18-claude-is-taking-over-(new-artifacts-are-insane)-7N1AE5Y87GU.md)
 
 ### [Lenny's Podcast](channels/lenny's-podcast/README.md) · 70 篇
 
@@ -94,9 +94,14 @@
 
 ## 最新更新
 
+### 2026-12-03
+
+- [Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.md) · Latent Space
+
 ### 2026-12-02
 
 - [What's the Actual Plan to Control Superintelligence? – Paul Christiano](channels/dwarkesh-patel/2026-12-02-what's-the-actual-plan-to-control-superintelligence-–-paul-christiano-gSTyxlbpNtQ.md) · Dwarkesh Patel
+- [How Smart People Will Use AI in 2027 (9 Insane Use Cases)](channels/riley-brown/2026-12-02-how-smart-people-will-use-ai-in-2027-(9-insane-use-cases)-bkPkPmwCaU0.md) · Riley Brown
 - [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](channels/硅谷101/2026-12-02-e263-数据成为ai投资新焦点-数据库如何被agent重做-对话oceanbase-cto-杨传辉--sd5uRJ3Gv4.md) · 硅谷101
 
 ### 2026-12-01
@@ -110,6 +115,7 @@
 - [Yu Deng: Will You Be the Last “Purely Human” Fields Medalist? “I'm Afraid So.”](channels/张晓珺/2026-11-30-yu-deng-will-you-be-the-last-“purely-human”-fields-medalist-“i'm-afraid-so.”-WYq7e40YvRQ.md) · 张晓珺
 - [Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](channels/latent-space/2026-11-30-your-brain-is-not-ram-your-personality-is-in-the-wetware-—-viren-jain,-google-research-wxGF8K5Yk-0.md) · Latent Space
 - [OpenAI, Anthropic, and the Race to Build a Lasting Advantage](channels/a16z/2026-11-30-openai,-anthropic,-and-the-race-to-build-a-lasting-advantage-F-mPAkW9QoE.md) · a16z
+- [Open Source + AI is Creating Millionaires](channels/greg-isenberg/2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.md) · Greg Isenberg
 - [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](channels/硅谷101/2026-11-30-e262-claude证明黎曼猜想背后-ai数学、lean验证、与数学研究之美-q8RMcxsaMeY.md) · 硅谷101
 - [Domu is AI that Negotiates](channels/y-combinator/2026-11-30-domu-is-ai-that-negotiates-UkFAmZdftcw.md) · Y Combinator
 
@@ -129,15 +135,6 @@
 ### 2026-11-26
 
 - [We Just Saw a Decade of Math Progress in One Month – Paul Christiano](channels/dwarkesh-patel/2026-11-26-we-just-saw-a-decade-of-math-progress-in-one-month-–-paul-christiano-eirWZPxpUIs.md) · Dwarkesh Patel
-
-### 2026-11-25
-
-- [The Revolution vs The Renaissance — Thariq Shihipar, OpenAI](channels/latent-space/2026-11-25-the-revolution-vs-the-renaissance-—-thariq-shihipar,-openai-Qe9d9dWyED0.md) · Latent Space
-- [E260｜黄仁勋归来之际，深聊英伟达、CoreWeave和算力信用市场](channels/硅谷101/2026-11-25-e260-黄仁勋归来之际,深聊英伟达、coreweave和算力信用市场-aZlaPfp_2-U.md) · 硅谷101
-
-### 2026-11-24
-
-- [Why Superintelligence Will Learn Any Job in Days – Paul Christiano](channels/dwarkesh-patel/2026-11-24-why-superintelligence-will-learn-any-job-in-days-–-paul-christiano-yoSvuJKmKsI.md) · Dwarkesh Patel
 
 ## 数据与自动更新
 
