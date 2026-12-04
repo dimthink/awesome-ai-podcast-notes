@@ -6,7 +6,7 @@ Browse notes by podcast, YouTube channel, creator, or publishing source.
 
 - [AI Explained](ai-explained/README.md) (37)
 - [Dwarkesh Patel](dwarkesh-patel/README.md) (25)
-- [Greg Isenberg](greg-isenberg/README.md) (95)
+- [Greg Isenberg](greg-isenberg/README.md) (96)
 - [Hung-yi Lee](hung-yi-lee/README.md) (5)
 - [Koji Yang](koji-yang/README.md) (43)
 - [Latent Space](latent-space/README.md) (124)

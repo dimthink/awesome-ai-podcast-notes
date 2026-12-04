@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-![Notes](https://img.shields.io/badge/notes-1072-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
+![Notes](https://img.shields.io/badge/notes-1073-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
 
 一个面向 AI 从业者、产品经理、研究者和独立开发者的 AI 长播客 / YouTube 深度笔记开放资料库。
 
@@ -12,13 +12,13 @@
 
 | 指标 | 数量 |
 | --- | ---: |
-| 笔记 | 1072 |
+| 笔记 | 1073 |
 | 频道 / 播客 | 16 |
-| 结构化文稿 | 745 |
-| 原始文稿 | 1032 |
+| 结构化文稿 | 746 |
+| 原始文稿 | 1033 |
 | 最早来源日期 | 2016-10-07 |
 | 最新来源日期 | 2026-12-03 |
-| 仓库更新日期 | 2026-12-03 |
+| 仓库更新日期 | 2026-12-04 |
 
 ## 适合谁
 
@@ -62,11 +62,11 @@
 - 2026-12-01 · [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero](channels/latent-space/2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-frontier-—-melvin-johnson-&-omar-sanseviero-RxhG9QCs7bI.md)
 - 2026-11-30 · [Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](channels/latent-space/2026-11-30-your-brain-is-not-ram-your-personality-is-in-the-wetware-—-viren-jain,-google-research-wxGF8K5Yk-0.md)
 
-### [Greg Isenberg](channels/greg-isenberg/README.md) · 95 篇
+### [Greg Isenberg](channels/greg-isenberg/README.md) · 96 篇
 
+- 2026-12-03 · [Voice AI is getting too good](channels/greg-isenberg/2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.md)
 - 2026-11-30 · [Open Source + AI is Creating Millionaires](channels/greg-isenberg/2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.md)
 - 2026-11-23 · [Robots are the new apps (and you’re early)](channels/greg-isenberg/2026-11-23-robots-are-the-new-apps-(and-you’re-early)-TXzJ4pGW59o.md)
-- 2026-11-20 · [Gemini 4 Neon: the most underrated model of the year](channels/greg-isenberg/2026-11-20-gemini-4-neon-the-most-underrated-model-of-the-year-tCY7zMknCJQ.md)
 
 ### [Riley Brown](channels/riley-brown/README.md) · 95 篇
 
@@ -97,6 +97,7 @@
 ### 2026-12-03
 
 - [Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.md) · Latent Space
+- [Voice AI is getting too good](channels/greg-isenberg/2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.md) · Greg Isenberg
 
 ### 2026-12-02
 
@@ -131,10 +132,6 @@
 ### 2026-11-27
 
 - [E261｜表演有效、组团出海，韩国美妆如何抢占美国市场？](channels/硅谷101/2026-11-27-e261-表演有效、组团出海,韩国美妆如何抢占美国市场-7uXtzRAf4PM.md) · 硅谷101
-
-### 2026-11-26
-
-- [We Just Saw a Decade of Math Progress in One Month – Paul Christiano](channels/dwarkesh-patel/2026-11-26-we-just-saw-a-decade-of-math-progress-in-one-month-–-paul-christiano-eirWZPxpUIs.md) · Dwarkesh Patel
 
 ## 数据与自动更新
 

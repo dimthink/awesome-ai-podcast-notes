@@ -1,9 +1,10 @@
 # Greg Isenberg
 
-95 notes in this channel.
+96 notes in this channel.
 
-本频道共 95 篇。
+本频道共 96 篇。
 
+- 2026-12-03 · [Voice AI is getting too good](2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.md)
 - 2026-11-30 · [Open Source + AI is Creating Millionaires](2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.md)
 - 2026-11-23 · [Robots are the new apps (and you’re early)](2026-11-23-robots-are-the-new-apps-(and-you’re-early)-TXzJ4pGW59o.md)
 - 2026-11-20 · [Gemini 4 Neon: the most underrated model of the year](2026-11-20-gemini-4-neon-the-most-underrated-model-of-the-year-tCY7zMknCJQ.md)

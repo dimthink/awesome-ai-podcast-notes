@@ -24,6 +24,30 @@
     "transcript_path": "channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.transcript.md"
   },
   {
+    "id": "fEq_UxAnMVg",
+    "video_id": "fEq_UxAnMVg",
+    "title": "Voice AI is getting too good",
+    "channel": "Greg Isenberg",
+    "published": "2026-12-03",
+    "source_url": "https://www.youtube.com/watch?v=fEq_UxAnMVg",
+    "notion_url": "",
+    "tags": [
+      "Voice AI",
+      "语音代理",
+      "创业机会",
+      "AI技术栈",
+      "商业自动化"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 29839,
+    "duration": "46:34",
+    "duration_seconds": 2794,
+    "path": "channels/greg-isenberg/2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.md",
+    "structured_path": "channels/greg-isenberg/2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.structured.md",
+    "transcript_path": "channels/greg-isenberg/2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.transcript.md"
+  },
+  {
     "id": "gSTyxlbpNtQ",
     "video_id": "gSTyxlbpNtQ",
     "title": "What's the Actual Plan to Control Superintelligence? – Paul Christiano",
@@ -1210,29 +1234,5 @@
     "path": "channels/y-combinator/2026-11-12-creating-a-new-universal-standard-for-refueling-spacecraft-WkbEMw9EQYs.md",
     "structured_path": "channels/y-combinator/2026-11-12-creating-a-new-universal-standard-for-refueling-spacecraft-WkbEMw9EQYs.structured.md",
     "transcript_path": "channels/y-combinator/2026-11-12-creating-a-new-universal-standard-for-refueling-spacecraft-WkbEMw9EQYs.transcript.md"
-  },
-  {
-    "id": "VnJiHSS5Pjk",
-    "video_id": "VnJiHSS5Pjk",
-    "title": "Claude Code Projects is INSANE for Building Apps (From Your Phone)",
-    "channel": "Riley Brown",
-    "published": "2026-11-12",
-    "source_url": "https://www.youtube.com/watch?v=VnJiHSS5Pjk",
-    "notion_url": "",
-    "tags": [
-      "AI开发",
-      "Claude",
-      "无代码",
-      "产品发布",
-      "工作流自动化"
-    ],
-    "rating": 4,
-    "language": "英文",
-    "word_count": 20431,
-    "duration": "24:36",
-    "duration_seconds": 1476,
-    "path": "channels/riley-brown/2026-11-12-claude-code-projects-is-insane-for-building-apps-(from-your-phone)-VnJiHSS5Pjk.md",
-    "structured_path": "channels/riley-brown/2026-11-12-claude-code-projects-is-insane-for-building-apps-(from-your-phone)-VnJiHSS5Pjk.structured.md",
-    "transcript_path": "channels/riley-brown/2026-11-12-claude-code-projects-is-insane-for-building-apps-(from-your-phone)-VnJiHSS5Pjk.transcript.md"
   }
 ]

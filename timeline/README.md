@@ -6,8 +6,9 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
-## [2026-12-03](2026/12/2026-12-03.md) · 1 篇
+## [2026-12-03](2026/12/2026-12-03.md) · 2 篇
 
+- [Voice AI is getting too good](../channels/greg-isenberg/2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.md) · Greg Isenberg
 - [Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](../channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.md) · Latent Space
 
 ## [2026-12-02](2026/12/2026-12-02.md) · 3 篇
