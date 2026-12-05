@@ -1,9 +1,12 @@
 # Latent Space
 
-124 notes in this channel.
+127 notes in this channel.
 
-本频道共 124 篇。
+本频道共 127 篇。
 
+- 2026-12-04 · [Why Bots are Hot](2026-12-04-why-bots-are-hot-wyM8cSv85hk.md)
+- 2026-12-04 · [Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly](2026-12-04-inside-ode-with-anthropic's-$1.5b-ai-services-bet-eddie-siegel-&-hugh-wimberly-KpqDOP3YoTo.md)
+- 2026-12-04 · [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt-fJ9ikum0zaA.md)
 - 2026-12-03 · [Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.md)
 - 2026-12-01 · [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero](2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-frontier-—-melvin-johnson-&-omar-sanseviero-RxhG9QCs7bI.md)
 - 2026-11-30 · [Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](2026-11-30-your-brain-is-not-ram-your-personality-is-in-the-wetware-—-viren-jain,-google-research-wxGF8K5Yk-0.md)

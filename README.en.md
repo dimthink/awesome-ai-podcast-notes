@@ -10,13 +10,13 @@ This is not a podcast ranking list. It is a public knowledge archive that turns 
 
 | Metric | Value |
 | --- | ---: |
-| Notes | 1073 |
+| Notes | 1078 |
 | Channels | 16 |
-| Structured notes | 746 |
-| Raw transcripts | 1033 |
+| Structured notes | 751 |
+| Raw transcripts | 1038 |
 | Earliest source date | 2016-10-07 |
-| Latest source date | 2026-12-03 |
-| Archive updated | 2026-12-04 |
+| Latest source date | 2026-12-04 |
+| Archive updated | 2026-12-05 |
 
 Each episode can include up to three versions:
 
@@ -45,23 +45,23 @@ Each episode can include up to three versions:
 - 2026-11-30 · [OpenAI, Anthropic, and the Race to Build a Lasting Advantage](channels/a16z/2026-11-30-openai,-anthropic,-and-the-race-to-build-a-lasting-advantage-F-mPAkW9QoE.md)
 - 2026-11-23 · [Why OpenAI Acquired a Biotech Startup](channels/a16z/2026-11-23-why-openai-acquired-a-biotech-startup-RwYz8XhZiu0.md)
 
-### [Latent Space](channels/latent-space/README.md) · 124 notes
+### [Latent Space](channels/latent-space/README.md) · 127 notes
 
-- 2026-12-03 · [Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.md)
-- 2026-12-01 · [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero](channels/latent-space/2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-frontier-—-melvin-johnson-&-omar-sanseviero-RxhG9QCs7bI.md)
-- 2026-11-30 · [Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](channels/latent-space/2026-11-30-your-brain-is-not-ram-your-personality-is-in-the-wetware-—-viren-jain,-google-research-wxGF8K5Yk-0.md)
+- 2026-12-04 · [Why Bots are Hot](channels/latent-space/2026-12-04-why-bots-are-hot-wyM8cSv85hk.md)
+- 2026-12-04 · [Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly](channels/latent-space/2026-12-04-inside-ode-with-anthropic's-$1.5b-ai-services-bet-eddie-siegel-&-hugh-wimberly-KpqDOP3YoTo.md)
+- 2026-12-04 · [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](channels/latent-space/2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt-fJ9ikum0zaA.md)
+
+### [Riley Brown](channels/riley-brown/README.md) · 97 notes
+
+- 2026-12-04 · [I Finally Figured Out ChatGPT Dots (It’s Scary Good)](channels/riley-brown/2026-12-04-i-finally-figured-out-chatgpt-dots-(it’s-scary-good)-djB-2L5STiA.md)
+- 2026-12-03 · [The New ChatGPT App Is WAY More Powerful Than You Think](channels/riley-brown/2026-12-03-the-new-chatgpt-app-is-way-more-powerful-than-you-think-d9DXwtHdqgw.md)
+- 2026-12-02 · [How Smart People Will Use AI in 2027 (9 Insane Use Cases)](channels/riley-brown/2026-12-02-how-smart-people-will-use-ai-in-2027-(9-insane-use-cases)-bkPkPmwCaU0.md)
 
 ### [Greg Isenberg](channels/greg-isenberg/README.md) · 96 notes
 
 - 2026-12-03 · [Voice AI is getting too good](channels/greg-isenberg/2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.md)
 - 2026-11-30 · [Open Source + AI is Creating Millionaires](channels/greg-isenberg/2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.md)
 - 2026-11-23 · [Robots are the new apps (and you’re early)](channels/greg-isenberg/2026-11-23-robots-are-the-new-apps-(and-you’re-early)-TXzJ4pGW59o.md)
-
-### [Riley Brown](channels/riley-brown/README.md) · 95 notes
-
-- 2026-12-02 · [How Smart People Will Use AI in 2027 (9 Insane Use Cases)](channels/riley-brown/2026-12-02-how-smart-people-will-use-ai-in-2027-(9-insane-use-cases)-bkPkPmwCaU0.md)
-- 2026-11-21 · [Is Claude Still Worth Paying 30x For? | Billion-Dollar Founder Suhail Doshi](channels/riley-brown/2026-11-21-is-claude-still-worth-paying-30x-for-billion-dollar-founder-suhail-doshi-K2UEMxBTu9M.md)
-- 2026-11-20 · [Google JUST Caught Up To Claude... And It’s HALF the Price](channels/riley-brown/2026-11-20-google-just-caught-up-to-claude...-and-it’s-half-the-price-LNIrmrZ_0gY.md)
 
 ### [Lenny's Podcast](channels/lenny's-podcast/README.md) · 70 notes
 
@@ -83,10 +83,18 @@ Each episode can include up to three versions:
 
 ## Latest Updates
 
+### 2026-12-04
+
+- [Why Bots are Hot](channels/latent-space/2026-12-04-why-bots-are-hot-wyM8cSv85hk.md) · Latent Space
+- [Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly](channels/latent-space/2026-12-04-inside-ode-with-anthropic's-$1.5b-ai-services-bet-eddie-siegel-&-hugh-wimberly-KpqDOP3YoTo.md) · Latent Space
+- [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](channels/latent-space/2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt-fJ9ikum0zaA.md) · Latent Space
+- [I Finally Figured Out ChatGPT Dots (It’s Scary Good)](channels/riley-brown/2026-12-04-i-finally-figured-out-chatgpt-dots-(it’s-scary-good)-djB-2L5STiA.md) · Riley Brown
+
 ### 2026-12-03
 
 - [Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.md) · Latent Space
 - [Voice AI is getting too good](channels/greg-isenberg/2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.md) · Greg Isenberg
+- [The New ChatGPT App Is WAY More Powerful Than You Think](channels/riley-brown/2026-12-03-the-new-chatgpt-app-is-way-more-powerful-than-you-think-d9DXwtHdqgw.md) · Riley Brown
 
 ### 2026-12-02
 
@@ -107,20 +115,6 @@ Each episode can include up to three versions:
 - [OpenAI, Anthropic, and the Race to Build a Lasting Advantage](channels/a16z/2026-11-30-openai,-anthropic,-and-the-race-to-build-a-lasting-advantage-F-mPAkW9QoE.md) · a16z
 - [Open Source + AI is Creating Millionaires](channels/greg-isenberg/2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.md) · Greg Isenberg
 - [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](channels/硅谷101/2026-11-30-e262-claude证明黎曼猜想背后-ai数学、lean验证、与数学研究之美-q8RMcxsaMeY.md) · 硅谷101
-- [Domu is AI that Negotiates](channels/y-combinator/2026-11-30-domu-is-ai-that-negotiates-UkFAmZdftcw.md) · Y Combinator
-
-### 2026-11-29
-
-- [⚡️Qwenputer: A Computer Inside an LLM — Yohei Nakajima, Untapped Capital](channels/latent-space/2026-11-29-⚡️qwenputer-a-computer-inside-an-llm-—-yohei-nakajima,-untapped-capital-FE8To1gW1Jw.md) · Latent Space
-- [Coding is solved: Now what do we do? | Simon Willison](channels/lenny's-podcast/2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison-izuAcwXLDso.md) · Lenny's Podcast
-
-### 2026-11-28
-
-- [Inside the AI Training Data Market — Gabe Greenberg, G2i](channels/latent-space/2026-11-28-inside-the-ai-training-data-market-—-gabe-greenberg,-g2i-lCtMq8jegvo.md) · Latent Space
-
-### 2026-11-27
-
-- [E261｜表演有效、组团出海，韩国美妆如何抢占美国市场？](channels/硅谷101/2026-11-27-e261-表演有效、组团出海,韩国美妆如何抢占美国市场-7uXtzRAf4PM.md) · 硅谷101
 
 ## Data
 

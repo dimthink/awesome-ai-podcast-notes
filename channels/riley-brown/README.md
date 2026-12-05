@@ -1,9 +1,11 @@
 # Riley Brown
 
-95 notes in this channel.
+97 notes in this channel.
 
-本频道共 95 篇。
+本频道共 97 篇。
 
+- 2026-12-04 · [I Finally Figured Out ChatGPT Dots (It’s Scary Good)](2026-12-04-i-finally-figured-out-chatgpt-dots-(it’s-scary-good)-djB-2L5STiA.md)
+- 2026-12-03 · [The New ChatGPT App Is WAY More Powerful Than You Think](2026-12-03-the-new-chatgpt-app-is-way-more-powerful-than-you-think-d9DXwtHdqgw.md)
 - 2026-12-02 · [How Smart People Will Use AI in 2027 (9 Insane Use Cases)](2026-12-02-how-smart-people-will-use-ai-in-2027-(9-insane-use-cases)-bkPkPmwCaU0.md)
 - 2026-11-21 · [Is Claude Still Worth Paying 30x For? | Billion-Dollar Founder Suhail Doshi](2026-11-21-is-claude-still-worth-paying-30x-for-billion-dollar-founder-suhail-doshi-K2UEMxBTu9M.md)
 - 2026-11-20 · [Google JUST Caught Up To Claude... And It’s HALF the Price](2026-11-20-google-just-caught-up-to-claude...-and-it’s-half-the-price-LNIrmrZ_0gY.md)
