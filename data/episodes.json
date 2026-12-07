@@ -1,5 +1,85 @@
 [
   {
+    "id": "oXqDllZfe5g",
+    "video_id": "oXqDllZfe5g",
+    "title": "Sam Altman on Why The Future is Getting Harder to Predict",
+    "channel": "a16z",
+    "published": "2026-12-06",
+    "source_url": "https://www.youtube.com/watch?v=oXqDllZfe5g",
+    "notion_url": "",
+    "tags": [
+      "AI",
+      "奇点",
+      "加密",
+      "递归自我改进",
+      "人类控制权",
+      "时间压缩",
+      "投资",
+      "机器人"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 19245,
+    "duration": "46:30",
+    "duration_seconds": 2790,
+    "path": "channels/a16z/2026-12-06-sam-altman-on-why-the-future-is-getting-harder-to-predict-oXqDllZfe5g.md",
+    "structured_path": "channels/a16z/2026-12-06-sam-altman-on-why-the-future-is-getting-harder-to-predict-oXqDllZfe5g.structured.md",
+    "transcript_path": "channels/a16z/2026-12-06-sam-altman-on-why-the-future-is-getting-harder-to-predict-oXqDllZfe5g.transcript.md"
+  },
+  {
+    "id": "w-qJVSKI0zk",
+    "video_id": "w-qJVSKI0zk",
+    "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+    "channel": "Latent Space",
+    "published": "2026-12-06",
+    "source_url": "https://www.youtube.com/watch?v=w-qJVSKI0zk",
+    "notion_url": "",
+    "tags": [
+      "AI研究趋势",
+      "NeurIPS 2026",
+      "AlphaXiv Top 100",
+      "多智能体蜂群",
+      "RLM",
+      "自蒸馏",
+      "可解释性",
+      "架构创新",
+      "预训练复兴",
+      "扩散模型加速"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 18874,
+    "duration": "1:27:58",
+    "duration_seconds": 5278,
+    "path": "channels/latent-space/2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.md",
+    "structured_path": "channels/latent-space/2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.structured.md",
+    "transcript_path": "channels/latent-space/2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.transcript.md"
+  },
+  {
+    "id": "Xa6rrKzNTIg",
+    "video_id": "Xa6rrKzNTIg",
+    "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers",
+    "channel": "Lenny's Podcast",
+    "published": "2026-12-06",
+    "source_url": "https://www.youtube.com/watch?v=Xa6rrKzNTIg",
+    "notion_url": "",
+    "tags": [
+      "Forward Deployed Engineer",
+      "AI 产品开发",
+      "职业转型",
+      "B2B SaaS",
+      "产品管理"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 20132,
+    "duration": "1:33:45",
+    "duration_seconds": 5625,
+    "path": "channels/lenny's-podcast/2026-12-06-inside-tech’s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-Xa6rrKzNTIg.md",
+    "structured_path": "channels/lenny's-podcast/2026-12-06-inside-tech’s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-Xa6rrKzNTIg.structured.md",
+    "transcript_path": "channels/lenny's-podcast/2026-12-06-inside-tech’s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-Xa6rrKzNTIg.transcript.md"
+  },
+  {
     "id": "wyM8cSv85hk",
     "video_id": "wyM8cSv85hk",
     "title": "Why Bots are Hot",
@@ -104,6 +184,31 @@
     "transcript_path": "channels/riley-brown/2026-12-04-i-finally-figured-out-chatgpt-dots-(it’s-scary-good)-djB-2L5STiA.transcript.md"
   },
   {
+    "id": "vbLFDuAKZE0",
+    "video_id": "vbLFDuAKZE0",
+    "title": "How Covenant Plans to Mass-Produce Long-Range Missiles",
+    "channel": "a16z",
+    "published": "2026-12-04",
+    "source_url": "https://www.youtube.com/watch?v=vbLFDuAKZE0",
+    "notion_url": "",
+    "tags": [
+      "国防科技",
+      "精确打击",
+      "供应链",
+      "风投",
+      "北约",
+      "创业"
+    ],
+    "rating": 4,
+    "language": "英文",
+    "word_count": 12952,
+    "duration": "43:24",
+    "duration_seconds": 2604,
+    "path": "channels/a16z/2026-12-04-how-covenant-plans-to-mass-produce-long-range-missiles-vbLFDuAKZE0.md",
+    "structured_path": "channels/a16z/2026-12-04-how-covenant-plans-to-mass-produce-long-range-missiles-vbLFDuAKZE0.structured.md",
+    "transcript_path": "channels/a16z/2026-12-04-how-covenant-plans-to-mass-produce-long-range-missiles-vbLFDuAKZE0.transcript.md"
+  },
+  {
     "id": "lOqm7UGEbwo",
     "video_id": "lOqm7UGEbwo",
     "title": "Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
@@ -126,6 +231,30 @@
     "path": "channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.md",
     "structured_path": "channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.structured.md",
     "transcript_path": "channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.transcript.md"
+  },
+  {
+    "id": "2q3hhDDmgpQ",
+    "video_id": "2q3hhDDmgpQ",
+    "title": "Why ChatGPT and Claude Still Don’t Write Like Humans",
+    "channel": "a16z",
+    "published": "2026-12-03",
+    "source_url": "https://www.youtube.com/watch?v=2q3hhDDmgpQ",
+    "notion_url": "",
+    "tags": [
+      "AI检测",
+      "内容创作",
+      "写作",
+      "互联网治理",
+      "LLM"
+    ],
+    "rating": 4,
+    "language": "英文",
+    "word_count": 17152,
+    "duration": "50:44",
+    "duration_seconds": 3044,
+    "path": "channels/a16z/2026-12-03-why-chatgpt-and-claude-still-don’t-write-like-humans-2q3hhDDmgpQ.md",
+    "structured_path": "channels/a16z/2026-12-03-why-chatgpt-and-claude-still-don’t-write-like-humans-2q3hhDDmgpQ.structured.md",
+    "transcript_path": "channels/a16z/2026-12-03-why-chatgpt-and-claude-still-don’t-write-like-humans-2q3hhDDmgpQ.transcript.md"
   },
   {
     "id": "fEq_UxAnMVg",

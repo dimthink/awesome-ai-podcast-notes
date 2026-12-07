@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-![Notes](https://img.shields.io/badge/notes-1078-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
+![Notes](https://img.shields.io/badge/notes-1083-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
 
 一个面向 AI 从业者、产品经理、研究者和独立开发者的 AI 长播客 / YouTube 深度笔记开放资料库。
 
@@ -12,13 +12,13 @@
 
 | 指标 | 数量 |
 | --- | ---: |
-| 笔记 | 1078 |
+| 笔记 | 1083 |
 | 频道 / 播客 | 16 |
-| 结构化文稿 | 751 |
-| 原始文稿 | 1038 |
+| 结构化文稿 | 756 |
+| 原始文稿 | 1043 |
 | 最早来源日期 | 2016-10-07 |
-| 最新来源日期 | 2026-12-04 |
-| 仓库更新日期 | 2026-12-05 |
+| 最新来源日期 | 2026-12-06 |
+| 仓库更新日期 | 2026-12-07 |
 
 ## 适合谁
 
@@ -50,17 +50,17 @@
 - 2026-04-25 · [AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理](channels/李弘毅/2026-04-25-ai-能自我修正嗎-從-decoding、workflow-到-reasoning-的技術發展整理-m3i2mk5hs8U.md)
 - 2026-04-12 · [Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導](channels/李弘毅/2026-04-12-harness-engineering-有時候語言模型不是不夠聰明,只是沒有人類好好引導-R6fZR_9kmIw.md)
 
-### [a16z](channels/a16z/README.md) · 129 篇
+### [a16z](channels/a16z/README.md) · 132 篇
 
-- 2026-12-01 · [Why AI Could Help Players Build the Next Minecraft?](channels/a16z/2026-12-01-why-ai-could-help-players-build-the-next-minecraft-5SLCzk56hb8.md)
-- 2026-11-30 · [OpenAI, Anthropic, and the Race to Build a Lasting Advantage](channels/a16z/2026-11-30-openai,-anthropic,-and-the-race-to-build-a-lasting-advantage-F-mPAkW9QoE.md)
-- 2026-11-23 · [Why OpenAI Acquired a Biotech Startup](channels/a16z/2026-11-23-why-openai-acquired-a-biotech-startup-RwYz8XhZiu0.md)
+- 2026-12-06 · [Sam Altman on Why The Future is Getting Harder to Predict](channels/a16z/2026-12-06-sam-altman-on-why-the-future-is-getting-harder-to-predict-oXqDllZfe5g.md)
+- 2026-12-04 · [How Covenant Plans to Mass-Produce Long-Range Missiles](channels/a16z/2026-12-04-how-covenant-plans-to-mass-produce-long-range-missiles-vbLFDuAKZE0.md)
+- 2026-12-03 · [Why ChatGPT and Claude Still Don’t Write Like Humans](channels/a16z/2026-12-03-why-chatgpt-and-claude-still-don’t-write-like-humans-2q3hhDDmgpQ.md)
 
-### [Latent Space](channels/latent-space/README.md) · 127 篇
+### [Latent Space](channels/latent-space/README.md) · 128 篇
 
+- 2026-12-06 · [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](channels/latent-space/2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.md)
 - 2026-12-04 · [Why Bots are Hot](channels/latent-space/2026-12-04-why-bots-are-hot-wyM8cSv85hk.md)
 - 2026-12-04 · [Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly](channels/latent-space/2026-12-04-inside-ode-with-anthropic's-$1.5b-ai-services-bet-eddie-siegel-&-hugh-wimberly-KpqDOP3YoTo.md)
-- 2026-12-04 · [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](channels/latent-space/2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt-fJ9ikum0zaA.md)
 
 ### [Riley Brown](channels/riley-brown/README.md) · 97 篇
 
@@ -74,11 +74,11 @@
 - 2026-11-30 · [Open Source + AI is Creating Millionaires](channels/greg-isenberg/2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.md)
 - 2026-11-23 · [Robots are the new apps (and you’re early)](channels/greg-isenberg/2026-11-23-robots-are-the-new-apps-(and-you’re-early)-TXzJ4pGW59o.md)
 
-### [Lenny's Podcast](channels/lenny's-podcast/README.md) · 70 篇
+### [Lenny's Podcast](channels/lenny's-podcast/README.md) · 71 篇
 
+- 2026-12-06 · [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers](channels/lenny's-podcast/2026-12-06-inside-tech’s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-Xa6rrKzNTIg.md)
 - 2026-11-29 · [Coding is solved: Now what do we do? | Simon Willison](channels/lenny's-podcast/2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison-izuAcwXLDso.md)
 - 2026-11-22 · [Why “everyone’s a builder” isn’t working | A reality check with Sherif Mansour](channels/lenny's-podcast/2026-11-22-why-“everyone’s-a-builder”-isn’t-working-a-reality-check-with-sherif-mansour-hRtmV1mCBSE.md)
-- 2026-11-15 · [Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos](channels/lenny's-podcast/2026-11-15-meta’s-muse-how-we-launched-the-most-successful-consumer-product-this-year-mona-sarantakos-WY0cdD4gNoQ.md)
 
 ### [Y Combinator](channels/y-combinator/README.md) · 63 篇
 
@@ -94,16 +94,24 @@
 
 ## 最新更新
 
+### 2026-12-06
+
+- [Sam Altman on Why The Future is Getting Harder to Predict](channels/a16z/2026-12-06-sam-altman-on-why-the-future-is-getting-harder-to-predict-oXqDllZfe5g.md) · a16z
+- [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](channels/latent-space/2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.md) · Latent Space
+- [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers](channels/lenny's-podcast/2026-12-06-inside-tech’s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-Xa6rrKzNTIg.md) · Lenny's Podcast
+
 ### 2026-12-04
 
 - [Why Bots are Hot](channels/latent-space/2026-12-04-why-bots-are-hot-wyM8cSv85hk.md) · Latent Space
 - [Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly](channels/latent-space/2026-12-04-inside-ode-with-anthropic's-$1.5b-ai-services-bet-eddie-siegel-&-hugh-wimberly-KpqDOP3YoTo.md) · Latent Space
 - [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](channels/latent-space/2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt-fJ9ikum0zaA.md) · Latent Space
 - [I Finally Figured Out ChatGPT Dots (It’s Scary Good)](channels/riley-brown/2026-12-04-i-finally-figured-out-chatgpt-dots-(it’s-scary-good)-djB-2L5STiA.md) · Riley Brown
+- [How Covenant Plans to Mass-Produce Long-Range Missiles](channels/a16z/2026-12-04-how-covenant-plans-to-mass-produce-long-range-missiles-vbLFDuAKZE0.md) · a16z
 
 ### 2026-12-03
 
 - [Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.md) · Latent Space
+- [Why ChatGPT and Claude Still Don’t Write Like Humans](channels/a16z/2026-12-03-why-chatgpt-and-claude-still-don’t-write-like-humans-2q3hhDDmgpQ.md) · a16z
 - [Voice AI is getting too good](channels/greg-isenberg/2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.md) · Greg Isenberg
 - [The New ChatGPT App Is WAY More Powerful Than You Think](channels/riley-brown/2026-12-03-the-new-chatgpt-app-is-way-more-powerful-than-you-think-d9DXwtHdqgw.md) · Riley Brown
 
@@ -118,14 +126,6 @@
 - [Why AI Could Help Players Build the Next Minecraft?](channels/a16z/2026-12-01-why-ai-could-help-players-build-the-next-minecraft-5SLCzk56hb8.md) · a16z
 - [Threat of Superintelligent AI | Lex Fridman Podcast #506](channels/lex-fridman/2026-12-01-threat-of-superintelligent-ai-lex-fridman-podcast-506-69lmLakvDdE.md) · Lex Fridman
 - [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero](channels/latent-space/2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-frontier-—-melvin-johnson-&-omar-sanseviero-RxhG9QCs7bI.md) · Latent Space
-
-### 2026-11-30
-
-- [Yu Deng: Will You Be the Last “Purely Human” Fields Medalist? “I'm Afraid So.”](channels/张晓珺/2026-11-30-yu-deng-will-you-be-the-last-“purely-human”-fields-medalist-“i'm-afraid-so.”-WYq7e40YvRQ.md) · 张晓珺
-- [Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](channels/latent-space/2026-11-30-your-brain-is-not-ram-your-personality-is-in-the-wetware-—-viren-jain,-google-research-wxGF8K5Yk-0.md) · Latent Space
-- [OpenAI, Anthropic, and the Race to Build a Lasting Advantage](channels/a16z/2026-11-30-openai,-anthropic,-and-the-race-to-build-a-lasting-advantage-F-mPAkW9QoE.md) · a16z
-- [Open Source + AI is Creating Millionaires](channels/greg-isenberg/2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.md) · Greg Isenberg
-- [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](channels/硅谷101/2026-11-30-e262-claude证明黎曼猜想背后-ai数学、lean验证、与数学研究之美-q8RMcxsaMeY.md) · 硅谷101
 
 ## 数据与自动更新
 

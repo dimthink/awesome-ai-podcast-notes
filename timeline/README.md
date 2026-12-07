@@ -6,18 +6,26 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
-## [2026-12-04](2026/12/2026-12-04.md) · 4 篇
+## [2026-12-06](2026/12/2026-12-06.md) · 3 篇
+
+- [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](../channels/latent-space/2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.md) · Latent Space
+- [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers](../channels/lenny's-podcast/2026-12-06-inside-tech’s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-Xa6rrKzNTIg.md) · Lenny's Podcast
+- [Sam Altman on Why The Future is Getting Harder to Predict](../channels/a16z/2026-12-06-sam-altman-on-why-the-future-is-getting-harder-to-predict-oXqDllZfe5g.md) · a16z
+
+## [2026-12-04](2026/12/2026-12-04.md) · 5 篇
 
 - [Why Bots are Hot](../channels/latent-space/2026-12-04-why-bots-are-hot-wyM8cSv85hk.md) · Latent Space
 - [Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly](../channels/latent-space/2026-12-04-inside-ode-with-anthropic's-$1.5b-ai-services-bet-eddie-siegel-&-hugh-wimberly-KpqDOP3YoTo.md) · Latent Space
 - [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](../channels/latent-space/2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt-fJ9ikum0zaA.md) · Latent Space
 - [I Finally Figured Out ChatGPT Dots (It’s Scary Good)](../channels/riley-brown/2026-12-04-i-finally-figured-out-chatgpt-dots-(it’s-scary-good)-djB-2L5STiA.md) · Riley Brown
+- [How Covenant Plans to Mass-Produce Long-Range Missiles](../channels/a16z/2026-12-04-how-covenant-plans-to-mass-produce-long-range-missiles-vbLFDuAKZE0.md) · a16z
 
-## [2026-12-03](2026/12/2026-12-03.md) · 3 篇
+## [2026-12-03](2026/12/2026-12-03.md) · 4 篇
 
 - [Voice AI is getting too good](../channels/greg-isenberg/2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.md) · Greg Isenberg
 - [Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](../channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.md) · Latent Space
 - [The New ChatGPT App Is WAY More Powerful Than You Think](../channels/riley-brown/2026-12-03-the-new-chatgpt-app-is-way-more-powerful-than-you-think-d9DXwtHdqgw.md) · Riley Brown
+- [Why ChatGPT and Claude Still Don’t Write Like Humans](../channels/a16z/2026-12-03-why-chatgpt-and-claude-still-don’t-write-like-humans-2q3hhDDmgpQ.md) · a16z
 
 ## [2026-12-02](2026/12/2026-12-02.md) · 3 篇
 

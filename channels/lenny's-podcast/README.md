@@ -1,9 +1,10 @@
 # Lenny's Podcast
 
-70 notes in this channel.
+71 notes in this channel.
 
-本频道共 70 篇。
+本频道共 71 篇。
 
+- 2026-12-06 · [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers](2026-12-06-inside-tech’s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-Xa6rrKzNTIg.md)
 - 2026-11-29 · [Coding is solved: Now what do we do? | Simon Willison](2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison-izuAcwXLDso.md)
 - 2026-11-22 · [Why “everyone’s a builder” isn’t working | A reality check with Sherif Mansour](2026-11-22-why-“everyone’s-a-builder”-isn’t-working-a-reality-check-with-sherif-mansour-hRtmV1mCBSE.md)
 - 2026-11-15 · [Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos](2026-11-15-meta’s-muse-how-we-launched-the-most-successful-consumer-product-this-year-mona-sarantakos-WY0cdD4gNoQ.md)

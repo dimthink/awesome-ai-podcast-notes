@@ -1,9 +1,10 @@
 # Latent Space
 
-127 notes in this channel.
+128 notes in this channel.
 
-本频道共 127 篇。
+本频道共 128 篇。
 
+- 2026-12-06 · [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.md)
 - 2026-12-04 · [Why Bots are Hot](2026-12-04-why-bots-are-hot-wyM8cSv85hk.md)
 - 2026-12-04 · [Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly](2026-12-04-inside-ode-with-anthropic's-$1.5b-ai-services-bet-eddie-siegel-&-hugh-wimberly-KpqDOP3YoTo.md)
 - 2026-12-04 · [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt-fJ9ikum0zaA.md)

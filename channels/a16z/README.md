@@ -1,9 +1,12 @@
 # a16z
 
-129 notes in this channel.
+132 notes in this channel.
 
-本频道共 129 篇。
+本频道共 132 篇。
 
+- 2026-12-06 · [Sam Altman on Why The Future is Getting Harder to Predict](2026-12-06-sam-altman-on-why-the-future-is-getting-harder-to-predict-oXqDllZfe5g.md)
+- 2026-12-04 · [How Covenant Plans to Mass-Produce Long-Range Missiles](2026-12-04-how-covenant-plans-to-mass-produce-long-range-missiles-vbLFDuAKZE0.md)
+- 2026-12-03 · [Why ChatGPT and Claude Still Don’t Write Like Humans](2026-12-03-why-chatgpt-and-claude-still-don’t-write-like-humans-2q3hhDDmgpQ.md)
 - 2026-12-01 · [Why AI Could Help Players Build the Next Minecraft?](2026-12-01-why-ai-could-help-players-build-the-next-minecraft-5SLCzk56hb8.md)
 - 2026-11-30 · [OpenAI, Anthropic, and the Race to Build a Lasting Advantage](2026-11-30-openai,-anthropic,-and-the-race-to-build-a-lasting-advantage-F-mPAkW9QoE.md)
 - 2026-11-23 · [Why OpenAI Acquired a Biotech Startup](2026-11-23-why-openai-acquired-a-biotech-startup-RwYz8XhZiu0.md)
