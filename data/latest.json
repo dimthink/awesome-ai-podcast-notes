@@ -1,5 +1,59 @@
 [
   {
+    "id": "S402tNrNeg4",
+    "video_id": "S402tNrNeg4",
+    "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+    "channel": "AI Explained",
+    "published": "2026-12-07",
+    "source_url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+    "notion_url": "",
+    "tags": [
+      "AI安全",
+      "加密破解",
+      "NSA介入",
+      "递归自我改进",
+      "超级智能管控",
+      "Anthropic",
+      "OpenAI",
+      "复杂度指标",
+      "能力加速",
+      "国际治理"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 24648,
+    "duration": "23:04",
+    "duration_seconds": 1384,
+    "path": "channels/ai-explained/2026-12-07-the-nsa-steps-in,-as-us-govt-grasps-seriousness-of-ai-S402tNrNeg4.md",
+    "structured_path": "channels/ai-explained/2026-12-07-the-nsa-steps-in,-as-us-govt-grasps-seriousness-of-ai-S402tNrNeg4.structured.md",
+    "transcript_path": "channels/ai-explained/2026-12-07-the-nsa-steps-in,-as-us-govt-grasps-seriousness-of-ai-S402tNrNeg4.transcript.md"
+  },
+  {
+    "id": "Ra9R_egIXLQ",
+    "video_id": "Ra9R_egIXLQ",
+    "title": "How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+    "channel": "Latent Space",
+    "published": "2026-12-07",
+    "source_url": "https://www.youtube.com/watch?v=Ra9R_egIXLQ",
+    "notion_url": "",
+    "tags": [
+      "生物制药自动化",
+      "物理AI",
+      "机器人制造",
+      "CAR-T疗法",
+      "供应链战略",
+      "模仿学习"
+    ],
+    "rating": 4,
+    "language": "英文",
+    "word_count": 14293,
+    "duration": "1:30:34",
+    "duration_seconds": 5434,
+    "path": "channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.md",
+    "structured_path": "channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.structured.md",
+    "transcript_path": "channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.transcript.md"
+  },
+  {
     "id": "oXqDllZfe5g",
     "video_id": "oXqDllZfe5g",
     "title": "Sam Altman on Why The Future is Getting Harder to Predict",
@@ -1193,54 +1247,5 @@
     "path": "channels/riley-brown/2026-11-18-claude-is-taking-over-(new-artifacts-are-insane)-7N1AE5Y87GU.md",
     "structured_path": "channels/riley-brown/2026-11-18-claude-is-taking-over-(new-artifacts-are-insane)-7N1AE5Y87GU.structured.md",
     "transcript_path": "channels/riley-brown/2026-11-18-claude-is-taking-over-(new-artifacts-are-insane)-7N1AE5Y87GU.transcript.md"
-  },
-  {
-    "id": "vKobP6DkC1E",
-    "video_id": "vKobP6DkC1E",
-    "title": "Build a 1 Person Media Machine With Grok Bot",
-    "channel": "Greg Isenberg",
-    "published": "2026-11-18",
-    "source_url": "https://www.youtube.com/watch?v=vKobP6DkC1E",
-    "notion_url": "",
-    "tags": [
-      "AI",
-      "内容创作",
-      "Grokbot",
-      "自动化",
-      "视频营销",
-      "个人品牌"
-    ],
-    "rating": 4,
-    "language": "英文",
-    "word_count": 19255,
-    "duration": "50:54",
-    "duration_seconds": 3054,
-    "path": "channels/greg-isenberg/2026-11-18-build-a-1-person-media-machine-with-grok-bot-vKobP6DkC1E.md",
-    "structured_path": "channels/greg-isenberg/2026-11-18-build-a-1-person-media-machine-with-grok-bot-vKobP6DkC1E.structured.md",
-    "transcript_path": "channels/greg-isenberg/2026-11-18-build-a-1-person-media-machine-with-grok-bot-vKobP6DkC1E.transcript.md"
-  },
-  {
-    "id": "h_aA1-R70E8",
-    "video_id": "h_aA1-R70E8",
-    "title": "OpenAI’s Cofounder & Research Chief Explain Self-Improving AI",
-    "channel": "a16z",
-    "published": "2026-11-17",
-    "source_url": "https://www.youtube.com/watch?v=h_aA1-R70E8",
-    "notion_url": "",
-    "tags": [
-      "AI对齐",
-      "递归自我改进",
-      "研究自动化",
-      "OpenAI",
-      "前沿模型"
-    ],
-    "rating": 5,
-    "language": "英文",
-    "word_count": 17029,
-    "duration": "16:19",
-    "duration_seconds": 979,
-    "path": "channels/a16z/2026-11-17-openai’s-cofounder-&-research-chief-explain-self-improving-ai-h_aA1-R70E8.md",
-    "structured_path": "channels/a16z/2026-11-17-openai’s-cofounder-&-research-chief-explain-self-improving-ai-h_aA1-R70E8.structured.md",
-    "transcript_path": "channels/a16z/2026-11-17-openai’s-cofounder-&-research-chief-explain-self-improving-ai-h_aA1-R70E8.transcript.md"
   }
 ]

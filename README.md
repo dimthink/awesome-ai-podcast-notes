@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-![Notes](https://img.shields.io/badge/notes-1083-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
+![Notes](https://img.shields.io/badge/notes-1085-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
 
 一个面向 AI 从业者、产品经理、研究者和独立开发者的 AI 长播客 / YouTube 深度笔记开放资料库。
 
@@ -12,13 +12,13 @@
 
 | 指标 | 数量 |
 | --- | ---: |
-| 笔记 | 1083 |
+| 笔记 | 1085 |
 | 频道 / 播客 | 16 |
-| 结构化文稿 | 756 |
-| 原始文稿 | 1043 |
+| 结构化文稿 | 758 |
+| 原始文稿 | 1045 |
 | 最早来源日期 | 2016-10-07 |
-| 最新来源日期 | 2026-12-06 |
-| 仓库更新日期 | 2026-12-07 |
+| 最新来源日期 | 2026-12-07 |
+| 仓库更新日期 | 2026-12-08 |
 
 ## 适合谁
 
@@ -56,11 +56,11 @@
 - 2026-12-04 · [How Covenant Plans to Mass-Produce Long-Range Missiles](channels/a16z/2026-12-04-how-covenant-plans-to-mass-produce-long-range-missiles-vbLFDuAKZE0.md)
 - 2026-12-03 · [Why ChatGPT and Claude Still Don’t Write Like Humans](channels/a16z/2026-12-03-why-chatgpt-and-claude-still-don’t-write-like-humans-2q3hhDDmgpQ.md)
 
-### [Latent Space](channels/latent-space/README.md) · 128 篇
+### [Latent Space](channels/latent-space/README.md) · 129 篇
 
+- 2026-12-07 · [How to Build a Factory for One Patient — Fred Parietti, Multiply Labs](channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.md)
 - 2026-12-06 · [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](channels/latent-space/2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.md)
 - 2026-12-04 · [Why Bots are Hot](channels/latent-space/2026-12-04-why-bots-are-hot-wyM8cSv85hk.md)
-- 2026-12-04 · [Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly](channels/latent-space/2026-12-04-inside-ode-with-anthropic's-$1.5b-ai-services-bet-eddie-siegel-&-hugh-wimberly-KpqDOP3YoTo.md)
 
 ### [Riley Brown](channels/riley-brown/README.md) · 97 篇
 
@@ -94,6 +94,11 @@
 
 ## 最新更新
 
+### 2026-12-07
+
+- [The NSA Steps In, as US Govt Grasps Seriousness of AI](channels/ai-explained/2026-12-07-the-nsa-steps-in,-as-us-govt-grasps-seriousness-of-ai-S402tNrNeg4.md) · AI Explained
+- [How to Build a Factory for One Patient — Fred Parietti, Multiply Labs](channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.md) · Latent Space
+
 ### 2026-12-06
 
 - [Sam Altman on Why The Future is Getting Harder to Predict](channels/a16z/2026-12-06-sam-altman-on-why-the-future-is-getting-harder-to-predict-oXqDllZfe5g.md) · a16z
@@ -124,8 +129,6 @@
 ### 2026-12-01
 
 - [Why AI Could Help Players Build the Next Minecraft?](channels/a16z/2026-12-01-why-ai-could-help-players-build-the-next-minecraft-5SLCzk56hb8.md) · a16z
-- [Threat of Superintelligent AI | Lex Fridman Podcast #506](channels/lex-fridman/2026-12-01-threat-of-superintelligent-ai-lex-fridman-podcast-506-69lmLakvDdE.md) · Lex Fridman
-- [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero](channels/latent-space/2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-frontier-—-melvin-johnson-&-omar-sanseviero-RxhG9QCs7bI.md) · Latent Space
 
 ## 数据与自动更新
 

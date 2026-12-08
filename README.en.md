@@ -10,13 +10,13 @@ This is not a podcast ranking list. It is a public knowledge archive that turns 
 
 | Metric | Value |
 | --- | ---: |
-| Notes | 1083 |
+| Notes | 1085 |
 | Channels | 16 |
-| Structured notes | 756 |
-| Raw transcripts | 1043 |
+| Structured notes | 758 |
+| Raw transcripts | 1045 |
 | Earliest source date | 2016-10-07 |
-| Latest source date | 2026-12-06 |
-| Archive updated | 2026-12-07 |
+| Latest source date | 2026-12-07 |
+| Archive updated | 2026-12-08 |
 
 Each episode can include up to three versions:
 
@@ -45,11 +45,11 @@ Each episode can include up to three versions:
 - 2026-12-04 · [How Covenant Plans to Mass-Produce Long-Range Missiles](channels/a16z/2026-12-04-how-covenant-plans-to-mass-produce-long-range-missiles-vbLFDuAKZE0.md)
 - 2026-12-03 · [Why ChatGPT and Claude Still Don’t Write Like Humans](channels/a16z/2026-12-03-why-chatgpt-and-claude-still-don’t-write-like-humans-2q3hhDDmgpQ.md)
 
-### [Latent Space](channels/latent-space/README.md) · 128 notes
+### [Latent Space](channels/latent-space/README.md) · 129 notes
 
+- 2026-12-07 · [How to Build a Factory for One Patient — Fred Parietti, Multiply Labs](channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.md)
 - 2026-12-06 · [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](channels/latent-space/2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.md)
 - 2026-12-04 · [Why Bots are Hot](channels/latent-space/2026-12-04-why-bots-are-hot-wyM8cSv85hk.md)
-- 2026-12-04 · [Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly](channels/latent-space/2026-12-04-inside-ode-with-anthropic's-$1.5b-ai-services-bet-eddie-siegel-&-hugh-wimberly-KpqDOP3YoTo.md)
 
 ### [Riley Brown](channels/riley-brown/README.md) · 97 notes
 
@@ -83,6 +83,11 @@ Each episode can include up to three versions:
 
 ## Latest Updates
 
+### 2026-12-07
+
+- [The NSA Steps In, as US Govt Grasps Seriousness of AI](channels/ai-explained/2026-12-07-the-nsa-steps-in,-as-us-govt-grasps-seriousness-of-ai-S402tNrNeg4.md) · AI Explained
+- [How to Build a Factory for One Patient — Fred Parietti, Multiply Labs](channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.md) · Latent Space
+
 ### 2026-12-06
 
 - [Sam Altman on Why The Future is Getting Harder to Predict](channels/a16z/2026-12-06-sam-altman-on-why-the-future-is-getting-harder-to-predict-oXqDllZfe5g.md) · a16z
@@ -113,8 +118,6 @@ Each episode can include up to three versions:
 ### 2026-12-01
 
 - [Why AI Could Help Players Build the Next Minecraft?](channels/a16z/2026-12-01-why-ai-could-help-players-build-the-next-minecraft-5SLCzk56hb8.md) · a16z
-- [Threat of Superintelligent AI | Lex Fridman Podcast #506](channels/lex-fridman/2026-12-01-threat-of-superintelligent-ai-lex-fridman-podcast-506-69lmLakvDdE.md) · Lex Fridman
-- [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero](channels/latent-space/2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-frontier-—-melvin-johnson-&-omar-sanseviero-RxhG9QCs7bI.md) · Latent Space
 
 ## Data
 

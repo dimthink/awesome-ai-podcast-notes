@@ -1,9 +1,10 @@
 # Latent Space
 
-128 notes in this channel.
+129 notes in this channel.
 
-本频道共 128 篇。
+本频道共 129 篇。
 
+- 2026-12-07 · [How to Build a Factory for One Patient — Fred Parietti, Multiply Labs](2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.md)
 - 2026-12-06 · [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.md)
 - 2026-12-04 · [Why Bots are Hot](2026-12-04-why-bots-are-hot-wyM8cSv85hk.md)
 - 2026-12-04 · [Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly](2026-12-04-inside-ode-with-anthropic's-$1.5b-ai-services-bet-eddie-siegel-&-hugh-wimberly-KpqDOP3YoTo.md)

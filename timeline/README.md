@@ -6,6 +6,11 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
+## [2026-12-07](2026/12/2026-12-07.md) · 2 篇
+
+- [The NSA Steps In, as US Govt Grasps Seriousness of AI](../channels/ai-explained/2026-12-07-the-nsa-steps-in,-as-us-govt-grasps-seriousness-of-ai-S402tNrNeg4.md) · AI Explained
+- [How to Build a Factory for One Patient — Fred Parietti, Multiply Labs](../channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.md) · Latent Space
+
 ## [2026-12-06](2026/12/2026-12-06.md) · 3 篇
 
 - [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](../channels/latent-space/2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.md) · Latent Space
