@@ -1,9 +1,10 @@
 # Latent Space
 
-129 notes in this channel.
+130 notes in this channel.
 
-本频道共 129 篇。
+本频道共 130 篇。
 
+- 2026-12-08 · [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](2026-12-08-⚡️-the-state-of-agentic-commerce-—-jan-čurn,-ceo-of-apify-RgKcyG61-3Y.md)
 - 2026-12-07 · [How to Build a Factory for One Patient — Fred Parietti, Multiply Labs](2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.md)
 - 2026-12-06 · [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.md)
 - 2026-12-04 · [Why Bots are Hot](2026-12-04-why-bots-are-hot-wyM8cSv85hk.md)

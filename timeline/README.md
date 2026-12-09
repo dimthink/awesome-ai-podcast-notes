@@ -6,10 +6,19 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
-## [2026-12-07](2026/12/2026-12-07.md) · 2 篇
+## [2026-12-08](2026/12/2026-12-08.md) · 4 篇
+
+- [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](../channels/latent-space/2026-12-08-⚡️-the-state-of-agentic-commerce-—-jan-čurn,-ceo-of-apify-RgKcyG61-3Y.md) · Latent Space
+- [He Spent $1M Testing Video & Image Models (Here’s What Wins)](../channels/riley-brown/2026-12-08-he-spent-$1m-testing-video-&-image-models-(here’s-what-wins)-Gx6o1LyyjQo.md) · Riley Brown
+- [The AI Helping America’s Biggest Homebuilders Build Faster](../channels/y-combinator/2026-12-08-the-ai-helping-america’s-biggest-homebuilders-build-faster-GIVoUb5nvVI.md) · Y Combinator
+- [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](../channels/硅谷101/2026-12-08-e264-密码破译、模型成精、操控人类,聊聊ai安全与人机共存的未来-0JDvKMRKRaM.md) · 硅谷101
+
+## [2026-12-07](2026/12/2026-12-07.md) · 4 篇
 
 - [The NSA Steps In, as US Govt Grasps Seriousness of AI](../channels/ai-explained/2026-12-07-the-nsa-steps-in,-as-us-govt-grasps-seriousness-of-ai-S402tNrNeg4.md) · AI Explained
+- [How to go viral (without getting lucky)](../channels/greg-isenberg/2026-12-07-how-to-go-viral-(without-getting-lucky)-_EoL9DN3Bx8.md) · Greg Isenberg
 - [How to Build a Factory for One Patient — Fred Parietti, Multiply Labs](../channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.md) · Latent Space
+- [I Put All My AI Agents into One App... I'm Never Going Back](../channels/riley-brown/2026-12-07-i-put-all-my-ai-agents-into-one-app...-i'm-never-going-back-cj1KIJu9-LI.md) · Riley Brown
 
 ## [2026-12-06](2026/12/2026-12-06.md) · 3 篇
 

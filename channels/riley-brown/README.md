@@ -1,9 +1,11 @@
 # Riley Brown
 
-97 notes in this channel.
+99 notes in this channel.
 
-本频道共 97 篇。
+本频道共 99 篇。
 
+- 2026-12-08 · [He Spent $1M Testing Video & Image Models (Here’s What Wins)](2026-12-08-he-spent-$1m-testing-video-&-image-models-(here’s-what-wins)-Gx6o1LyyjQo.md)
+- 2026-12-07 · [I Put All My AI Agents into One App... I'm Never Going Back](2026-12-07-i-put-all-my-ai-agents-into-one-app...-i'm-never-going-back-cj1KIJu9-LI.md)
 - 2026-12-04 · [I Finally Figured Out ChatGPT Dots (It’s Scary Good)](2026-12-04-i-finally-figured-out-chatgpt-dots-(it’s-scary-good)-djB-2L5STiA.md)
 - 2026-12-03 · [The New ChatGPT App Is WAY More Powerful Than You Think](2026-12-03-the-new-chatgpt-app-is-way-more-powerful-than-you-think-d9DXwtHdqgw.md)
 - 2026-12-02 · [How Smart People Will Use AI in 2027 (9 Insane Use Cases)](2026-12-02-how-smart-people-will-use-ai-in-2027-(9-insane-use-cases)-bkPkPmwCaU0.md)

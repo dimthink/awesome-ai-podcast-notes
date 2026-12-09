@@ -1,9 +1,10 @@
 # Y Combinator
 
-63 notes in this channel.
+64 notes in this channel.
 
-本频道共 63 篇。
+本频道共 64 篇。
 
+- 2026-12-08 · [The AI Helping America’s Biggest Homebuilders Build Faster](2026-12-08-the-ai-helping-america’s-biggest-homebuilders-build-faster-GIVoUb5nvVI.md)
 - 2026-11-30 · [Domu is AI that Negotiates](2026-11-30-domu-is-ai-that-negotiates-UkFAmZdftcw.md)
 - 2026-11-23 · [Tennr is AI that Gets Patients Seen](2026-11-23-tennr-is-ai-that-gets-patients-seen-IEJM55NIY0Y.md)
 - 2026-11-17 · [Building the AI Platform for Enterprise Software Implementations](2026-11-17-building-the-ai-platform-for-enterprise-software-implementations-FmvRhxq2oHE.md)

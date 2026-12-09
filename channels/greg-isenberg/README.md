@@ -1,9 +1,10 @@
 # Greg Isenberg
 
-96 notes in this channel.
+97 notes in this channel.
 
-本频道共 96 篇。
+本频道共 97 篇。
 
+- 2026-12-07 · [How to go viral (without getting lucky)](2026-12-07-how-to-go-viral-(without-getting-lucky)-_EoL9DN3Bx8.md)
 - 2026-12-03 · [Voice AI is getting too good](2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.md)
 - 2026-11-30 · [Open Source + AI is Creating Millionaires](2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.md)
 - 2026-11-23 · [Robots are the new apps (and you’re early)](2026-11-23-robots-are-the-new-apps-(and-you’re-early)-TXzJ4pGW59o.md)

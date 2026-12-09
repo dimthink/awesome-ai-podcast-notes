@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-![Notes](https://img.shields.io/badge/notes-1085-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
+![Notes](https://img.shields.io/badge/notes-1091-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
 
 一个面向 AI 从业者、产品经理、研究者和独立开发者的 AI 长播客 / YouTube 深度笔记开放资料库。
 
@@ -12,13 +12,13 @@
 
 | 指标 | 数量 |
 | --- | ---: |
-| 笔记 | 1085 |
+| 笔记 | 1091 |
 | 频道 / 播客 | 16 |
-| 结构化文稿 | 758 |
-| 原始文稿 | 1045 |
+| 结构化文稿 | 764 |
+| 原始文稿 | 1051 |
 | 最早来源日期 | 2016-10-07 |
-| 最新来源日期 | 2026-12-07 |
-| 仓库更新日期 | 2026-12-08 |
+| 最新来源日期 | 2026-12-08 |
+| 仓库更新日期 | 2026-12-09 |
 
 ## 适合谁
 
@@ -56,23 +56,23 @@
 - 2026-12-04 · [How Covenant Plans to Mass-Produce Long-Range Missiles](channels/a16z/2026-12-04-how-covenant-plans-to-mass-produce-long-range-missiles-vbLFDuAKZE0.md)
 - 2026-12-03 · [Why ChatGPT and Claude Still Don’t Write Like Humans](channels/a16z/2026-12-03-why-chatgpt-and-claude-still-don’t-write-like-humans-2q3hhDDmgpQ.md)
 
-### [Latent Space](channels/latent-space/README.md) · 129 篇
+### [Latent Space](channels/latent-space/README.md) · 130 篇
 
+- 2026-12-08 · [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](channels/latent-space/2026-12-08-⚡️-the-state-of-agentic-commerce-—-jan-čurn,-ceo-of-apify-RgKcyG61-3Y.md)
 - 2026-12-07 · [How to Build a Factory for One Patient — Fred Parietti, Multiply Labs](channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.md)
 - 2026-12-06 · [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](channels/latent-space/2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.md)
-- 2026-12-04 · [Why Bots are Hot](channels/latent-space/2026-12-04-why-bots-are-hot-wyM8cSv85hk.md)
 
-### [Riley Brown](channels/riley-brown/README.md) · 97 篇
+### [Riley Brown](channels/riley-brown/README.md) · 99 篇
 
+- 2026-12-08 · [He Spent $1M Testing Video & Image Models (Here’s What Wins)](channels/riley-brown/2026-12-08-he-spent-$1m-testing-video-&-image-models-(here’s-what-wins)-Gx6o1LyyjQo.md)
+- 2026-12-07 · [I Put All My AI Agents into One App... I'm Never Going Back](channels/riley-brown/2026-12-07-i-put-all-my-ai-agents-into-one-app...-i'm-never-going-back-cj1KIJu9-LI.md)
 - 2026-12-04 · [I Finally Figured Out ChatGPT Dots (It’s Scary Good)](channels/riley-brown/2026-12-04-i-finally-figured-out-chatgpt-dots-(it’s-scary-good)-djB-2L5STiA.md)
-- 2026-12-03 · [The New ChatGPT App Is WAY More Powerful Than You Think](channels/riley-brown/2026-12-03-the-new-chatgpt-app-is-way-more-powerful-than-you-think-d9DXwtHdqgw.md)
-- 2026-12-02 · [How Smart People Will Use AI in 2027 (9 Insane Use Cases)](channels/riley-brown/2026-12-02-how-smart-people-will-use-ai-in-2027-(9-insane-use-cases)-bkPkPmwCaU0.md)
 
-### [Greg Isenberg](channels/greg-isenberg/README.md) · 96 篇
+### [Greg Isenberg](channels/greg-isenberg/README.md) · 97 篇
 
+- 2026-12-07 · [How to go viral (without getting lucky)](channels/greg-isenberg/2026-12-07-how-to-go-viral-(without-getting-lucky)-_EoL9DN3Bx8.md)
 - 2026-12-03 · [Voice AI is getting too good](channels/greg-isenberg/2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.md)
 - 2026-11-30 · [Open Source + AI is Creating Millionaires](channels/greg-isenberg/2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.md)
-- 2026-11-23 · [Robots are the new apps (and you’re early)](channels/greg-isenberg/2026-11-23-robots-are-the-new-apps-(and-you’re-early)-TXzJ4pGW59o.md)
 
 ### [Lenny's Podcast](channels/lenny's-podcast/README.md) · 71 篇
 
@@ -80,23 +80,32 @@
 - 2026-11-29 · [Coding is solved: Now what do we do? | Simon Willison](channels/lenny's-podcast/2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison-izuAcwXLDso.md)
 - 2026-11-22 · [Why “everyone’s a builder” isn’t working | A reality check with Sherif Mansour](channels/lenny's-podcast/2026-11-22-why-“everyone’s-a-builder”-isn’t-working-a-reality-check-with-sherif-mansour-hRtmV1mCBSE.md)
 
-### [Y Combinator](channels/y-combinator/README.md) · 63 篇
+### [Y Combinator](channels/y-combinator/README.md) · 64 篇
 
+- 2026-12-08 · [The AI Helping America’s Biggest Homebuilders Build Faster](channels/y-combinator/2026-12-08-the-ai-helping-america’s-biggest-homebuilders-build-faster-GIVoUb5nvVI.md)
 - 2026-11-30 · [Domu is AI that Negotiates](channels/y-combinator/2026-11-30-domu-is-ai-that-negotiates-UkFAmZdftcw.md)
 - 2026-11-23 · [Tennr is AI that Gets Patients Seen](channels/y-combinator/2026-11-23-tennr-is-ai-that-gets-patients-seen-IEJM55NIY0Y.md)
-- 2026-11-17 · [Building the AI Platform for Enterprise Software Implementations](channels/y-combinator/2026-11-17-building-the-ai-platform-for-enterprise-software-implementations-FmvRhxq2oHE.md)
 
-### [张晓珺](channels/张晓珺/README.md) · 49 篇
+### [硅谷101](channels/硅谷101/README.md) · 50 篇
 
-- 2026-11-30 · [Yu Deng: Will You Be the Last “Purely Human” Fields Medalist? “I'm Afraid So.”](channels/张晓珺/2026-11-30-yu-deng-will-you-be-the-last-“purely-human”-fields-medalist-“i'm-afraid-so.”-WYq7e40YvRQ.md)
-- 2026-11-13 · ["Xia" | A 6-Hour Interview with Soulframe Liang, Producer of Phantom Blade Zero](channels/张晓珺/2026-11-13-xia-a-6-hour-interview-with-soulframe-liang,-producer-of-phantom-blade-zero-4roDSFRJ1Aw.md)
-- 2026-10-21 · [David Qian / ECOVACS: Father & Son, Inside Business Succession, Robotics, and My Search for Meaning](channels/张晓珺/2026-10-21-david-qian-ecovacs-father-&-son,-inside-business-succession,-robotics,-and-my-search-for-meaning-86wFCPat2GY.md)
+- 2026-12-08 · [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](channels/硅谷101/2026-12-08-e264-密码破译、模型成精、操控人类,聊聊ai安全与人机共存的未来-0JDvKMRKRaM.md)
+- 2026-12-02 · [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](channels/硅谷101/2026-12-02-e263-数据成为ai投资新焦点-数据库如何被agent重做-对话oceanbase-cto-杨传辉--sd5uRJ3Gv4.md)
+- 2026-11-30 · [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](channels/硅谷101/2026-11-30-e262-claude证明黎曼猜想背后-ai数学、lean验证、与数学研究之美-q8RMcxsaMeY.md)
 
 ## 最新更新
+
+### 2026-12-08
+
+- [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](channels/latent-space/2026-12-08-⚡️-the-state-of-agentic-commerce-—-jan-čurn,-ceo-of-apify-RgKcyG61-3Y.md) · Latent Space
+- [The AI Helping America’s Biggest Homebuilders Build Faster](channels/y-combinator/2026-12-08-the-ai-helping-america’s-biggest-homebuilders-build-faster-GIVoUb5nvVI.md) · Y Combinator
+- [He Spent $1M Testing Video & Image Models (Here’s What Wins)](channels/riley-brown/2026-12-08-he-spent-$1m-testing-video-&-image-models-(here’s-what-wins)-Gx6o1LyyjQo.md) · Riley Brown
+- [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](channels/硅谷101/2026-12-08-e264-密码破译、模型成精、操控人类,聊聊ai安全与人机共存的未来-0JDvKMRKRaM.md) · 硅谷101
 
 ### 2026-12-07
 
 - [The NSA Steps In, as US Govt Grasps Seriousness of AI](channels/ai-explained/2026-12-07-the-nsa-steps-in,-as-us-govt-grasps-seriousness-of-ai-S402tNrNeg4.md) · AI Explained
+- [I Put All My AI Agents into One App... I'm Never Going Back](channels/riley-brown/2026-12-07-i-put-all-my-ai-agents-into-one-app...-i'm-never-going-back-cj1KIJu9-LI.md) · Riley Brown
+- [How to go viral (without getting lucky)](channels/greg-isenberg/2026-12-07-how-to-go-viral-(without-getting-lucky)-_EoL9DN3Bx8.md) · Greg Isenberg
 - [How to Build a Factory for One Patient — Fred Parietti, Multiply Labs](channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.md) · Latent Space
 
 ### 2026-12-06
@@ -117,18 +126,6 @@
 
 - [Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.md) · Latent Space
 - [Why ChatGPT and Claude Still Don’t Write Like Humans](channels/a16z/2026-12-03-why-chatgpt-and-claude-still-don’t-write-like-humans-2q3hhDDmgpQ.md) · a16z
-- [Voice AI is getting too good](channels/greg-isenberg/2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.md) · Greg Isenberg
-- [The New ChatGPT App Is WAY More Powerful Than You Think](channels/riley-brown/2026-12-03-the-new-chatgpt-app-is-way-more-powerful-than-you-think-d9DXwtHdqgw.md) · Riley Brown
-
-### 2026-12-02
-
-- [What's the Actual Plan to Control Superintelligence? – Paul Christiano](channels/dwarkesh-patel/2026-12-02-what's-the-actual-plan-to-control-superintelligence-–-paul-christiano-gSTyxlbpNtQ.md) · Dwarkesh Patel
-- [How Smart People Will Use AI in 2027 (9 Insane Use Cases)](channels/riley-brown/2026-12-02-how-smart-people-will-use-ai-in-2027-(9-insane-use-cases)-bkPkPmwCaU0.md) · Riley Brown
-- [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](channels/硅谷101/2026-12-02-e263-数据成为ai投资新焦点-数据库如何被agent重做-对话oceanbase-cto-杨传辉--sd5uRJ3Gv4.md) · 硅谷101
-
-### 2026-12-01
-
-- [Why AI Could Help Players Build the Next Minecraft?](channels/a16z/2026-12-01-why-ai-could-help-players-build-the-next-minecraft-5SLCzk56hb8.md) · a16z
 
 ## 数据与自动更新
 
