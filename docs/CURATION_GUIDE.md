@@ -15,11 +15,11 @@ Good sources are usually:
 
 - 李弘毅: 253 notes
 - a16z: 132 notes
-- Latent Space: 130 notes
-- Riley Brown: 99 notes
-- Greg Isenberg: 97 notes
+- Latent Space: 131 notes
+- Riley Brown: 100 notes
+- Greg Isenberg: 98 notes
 - Lenny's Podcast: 71 notes
-- Y Combinator: 64 notes
+- Y Combinator: 65 notes
 - 硅谷101: 50 notes
 - 张晓珺: 49 notes
 - Koji Yang: 43 notes

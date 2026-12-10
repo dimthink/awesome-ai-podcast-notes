@@ -1,9 +1,10 @@
 # Latent Space
 
-130 notes in this channel.
+131 notes in this channel.
 
-本频道共 130 篇。
+本频道共 131 篇。
 
+- 2026-12-10 · [How Clay Builds GTM Agents — Jeff Barg, Head of AI](2026-12-10-how-clay-builds-gtm-agents-—-jeff-barg,-head-of-ai-qjPcaZf_plo.md)
 - 2026-12-08 · [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](2026-12-08-⚡️-the-state-of-agentic-commerce-—-jan-čurn,-ceo-of-apify-RgKcyG61-3Y.md)
 - 2026-12-07 · [How to Build a Factory for One Patient — Fred Parietti, Multiply Labs](2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.md)
 - 2026-12-06 · [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.md)

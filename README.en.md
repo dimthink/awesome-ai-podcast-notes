@@ -10,13 +10,13 @@ This is not a podcast ranking list. It is a public knowledge archive that turns 
 
 | Metric | Value |
 | --- | ---: |
-| Notes | 1091 |
+| Notes | 1095 |
 | Channels | 16 |
-| Structured notes | 764 |
-| Raw transcripts | 1051 |
+| Structured notes | 768 |
+| Raw transcripts | 1055 |
 | Earliest source date | 2016-10-07 |
-| Latest source date | 2026-12-08 |
-| Archive updated | 2026-12-09 |
+| Latest source date | 2026-12-10 |
+| Archive updated | 2026-12-10 |
 
 Each episode can include up to three versions:
 
@@ -45,23 +45,23 @@ Each episode can include up to three versions:
 - 2026-12-04 · [How Covenant Plans to Mass-Produce Long-Range Missiles](channels/a16z/2026-12-04-how-covenant-plans-to-mass-produce-long-range-missiles-vbLFDuAKZE0.md)
 - 2026-12-03 · [Why ChatGPT and Claude Still Don’t Write Like Humans](channels/a16z/2026-12-03-why-chatgpt-and-claude-still-don’t-write-like-humans-2q3hhDDmgpQ.md)
 
-### [Latent Space](channels/latent-space/README.md) · 130 notes
+### [Latent Space](channels/latent-space/README.md) · 131 notes
 
+- 2026-12-10 · [How Clay Builds GTM Agents — Jeff Barg, Head of AI](channels/latent-space/2026-12-10-how-clay-builds-gtm-agents-—-jeff-barg,-head-of-ai-qjPcaZf_plo.md)
 - 2026-12-08 · [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](channels/latent-space/2026-12-08-⚡️-the-state-of-agentic-commerce-—-jan-čurn,-ceo-of-apify-RgKcyG61-3Y.md)
 - 2026-12-07 · [How to Build a Factory for One Patient — Fred Parietti, Multiply Labs](channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.md)
-- 2026-12-06 · [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](channels/latent-space/2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.md)
 
-### [Riley Brown](channels/riley-brown/README.md) · 99 notes
+### [Riley Brown](channels/riley-brown/README.md) · 100 notes
 
+- 2026-12-09 · [Gemini 4 Neon Changed His Company in a Week](channels/riley-brown/2026-12-09-gemini-4-neon-changed-his-company-in-a-week-VwKJVavqmqA.md)
 - 2026-12-08 · [He Spent $1M Testing Video & Image Models (Here’s What Wins)](channels/riley-brown/2026-12-08-he-spent-$1m-testing-video-&-image-models-(here’s-what-wins)-Gx6o1LyyjQo.md)
 - 2026-12-07 · [I Put All My AI Agents into One App... I'm Never Going Back](channels/riley-brown/2026-12-07-i-put-all-my-ai-agents-into-one-app...-i'm-never-going-back-cj1KIJu9-LI.md)
-- 2026-12-04 · [I Finally Figured Out ChatGPT Dots (It’s Scary Good)](channels/riley-brown/2026-12-04-i-finally-figured-out-chatgpt-dots-(it’s-scary-good)-djB-2L5STiA.md)
 
-### [Greg Isenberg](channels/greg-isenberg/README.md) · 97 notes
+### [Greg Isenberg](channels/greg-isenberg/README.md) · 98 notes
 
+- 2026-12-09 · [Build a 1-Person Business with AI Agents](channels/greg-isenberg/2026-12-09-build-a-1-person-business-with-ai-agents-oYPrhYiPaMY.md)
 - 2026-12-07 · [How to go viral (without getting lucky)](channels/greg-isenberg/2026-12-07-how-to-go-viral-(without-getting-lucky)-_EoL9DN3Bx8.md)
 - 2026-12-03 · [Voice AI is getting too good](channels/greg-isenberg/2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.md)
-- 2026-11-30 · [Open Source + AI is Creating Millionaires](channels/greg-isenberg/2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.md)
 
 ### [Lenny's Podcast](channels/lenny's-podcast/README.md) · 71 notes
 
@@ -69,11 +69,11 @@ Each episode can include up to three versions:
 - 2026-11-29 · [Coding is solved: Now what do we do? | Simon Willison](channels/lenny's-podcast/2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison-izuAcwXLDso.md)
 - 2026-11-22 · [Why “everyone’s a builder” isn’t working | A reality check with Sherif Mansour](channels/lenny's-podcast/2026-11-22-why-“everyone’s-a-builder”-isn’t-working-a-reality-check-with-sherif-mansour-hRtmV1mCBSE.md)
 
-### [Y Combinator](channels/y-combinator/README.md) · 64 notes
+### [Y Combinator](channels/y-combinator/README.md) · 65 notes
 
+- 2026-12-09 · [Formal: Building The Security Layer For AI Agents](channels/y-combinator/2026-12-09-formal-building-the-security-layer-for-ai-agents-wdxQsiol1Os.md)
 - 2026-12-08 · [The AI Helping America’s Biggest Homebuilders Build Faster](channels/y-combinator/2026-12-08-the-ai-helping-america’s-biggest-homebuilders-build-faster-GIVoUb5nvVI.md)
 - 2026-11-30 · [Domu is AI that Negotiates](channels/y-combinator/2026-11-30-domu-is-ai-that-negotiates-UkFAmZdftcw.md)
-- 2026-11-23 · [Tennr is AI that Gets Patients Seen](channels/y-combinator/2026-11-23-tennr-is-ai-that-gets-patients-seen-IEJM55NIY0Y.md)
 
 ### [硅谷101](channels/硅谷101/README.md) · 50 notes
 
@@ -82,6 +82,16 @@ Each episode can include up to three versions:
 - 2026-11-30 · [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](channels/硅谷101/2026-11-30-e262-claude证明黎曼猜想背后-ai数学、lean验证、与数学研究之美-q8RMcxsaMeY.md)
 
 ## Latest Updates
+
+### 2026-12-10
+
+- [How Clay Builds GTM Agents — Jeff Barg, Head of AI](channels/latent-space/2026-12-10-how-clay-builds-gtm-agents-—-jeff-barg,-head-of-ai-qjPcaZf_plo.md) · Latent Space
+
+### 2026-12-09
+
+- [Gemini 4 Neon Changed His Company in a Week](channels/riley-brown/2026-12-09-gemini-4-neon-changed-his-company-in-a-week-VwKJVavqmqA.md) · Riley Brown
+- [Formal: Building The Security Layer For AI Agents](channels/y-combinator/2026-12-09-formal-building-the-security-layer-for-ai-agents-wdxQsiol1Os.md) · Y Combinator
+- [Build a 1-Person Business with AI Agents](channels/greg-isenberg/2026-12-09-build-a-1-person-business-with-ai-agents-oYPrhYiPaMY.md) · Greg Isenberg
 
 ### 2026-12-08
 
@@ -108,13 +118,6 @@ Each episode can include up to three versions:
 - [Why Bots are Hot](channels/latent-space/2026-12-04-why-bots-are-hot-wyM8cSv85hk.md) · Latent Space
 - [Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly](channels/latent-space/2026-12-04-inside-ode-with-anthropic's-$1.5b-ai-services-bet-eddie-siegel-&-hugh-wimberly-KpqDOP3YoTo.md) · Latent Space
 - [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](channels/latent-space/2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt-fJ9ikum0zaA.md) · Latent Space
-- [I Finally Figured Out ChatGPT Dots (It’s Scary Good)](channels/riley-brown/2026-12-04-i-finally-figured-out-chatgpt-dots-(it’s-scary-good)-djB-2L5STiA.md) · Riley Brown
-- [How Covenant Plans to Mass-Produce Long-Range Missiles](channels/a16z/2026-12-04-how-covenant-plans-to-mass-produce-long-range-missiles-vbLFDuAKZE0.md) · a16z
-
-### 2026-12-03
-
-- [Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.md) · Latent Space
-- [Why ChatGPT and Claude Still Don’t Write Like Humans](channels/a16z/2026-12-03-why-chatgpt-and-claude-still-don’t-write-like-humans-2q3hhDDmgpQ.md) · a16z
 
 ## Data
 

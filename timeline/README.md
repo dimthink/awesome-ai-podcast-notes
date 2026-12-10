@@ -6,6 +6,16 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
+## [2026-12-10](2026/12/2026-12-10.md) · 1 篇
+
+- [How Clay Builds GTM Agents — Jeff Barg, Head of AI](../channels/latent-space/2026-12-10-how-clay-builds-gtm-agents-—-jeff-barg,-head-of-ai-qjPcaZf_plo.md) · Latent Space
+
+## [2026-12-09](2026/12/2026-12-09.md) · 3 篇
+
+- [Build a 1-Person Business with AI Agents](../channels/greg-isenberg/2026-12-09-build-a-1-person-business-with-ai-agents-oYPrhYiPaMY.md) · Greg Isenberg
+- [Gemini 4 Neon Changed His Company in a Week](../channels/riley-brown/2026-12-09-gemini-4-neon-changed-his-company-in-a-week-VwKJVavqmqA.md) · Riley Brown
+- [Formal: Building The Security Layer For AI Agents](../channels/y-combinator/2026-12-09-formal-building-the-security-layer-for-ai-agents-wdxQsiol1Os.md) · Y Combinator
+
 ## [2026-12-08](2026/12/2026-12-08.md) · 4 篇
 
 - [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](../channels/latent-space/2026-12-08-⚡️-the-state-of-agentic-commerce-—-jan-čurn,-ceo-of-apify-RgKcyG61-3Y.md) · Latent Space
