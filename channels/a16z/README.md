@@ -1,9 +1,11 @@
 # a16z
 
-132 notes in this channel.
+134 notes in this channel.
 
-本频道共 132 篇。
+本频道共 134 篇。
 
+- 2026-12-10 · [Why AI Labs Could Become Drug Companies](2026-12-10-why-ai-labs-could-become-drug-companies-MlasZDbo5YQ.md)
+- 2026-12-08 · [Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg](2026-12-08-why-ai-could-launch-a-new-generation-of-movie-studios-jeffrey-katzenberg-ly7cXmnB1-Y.md)
 - 2026-12-06 · [Sam Altman on Why The Future is Getting Harder to Predict](2026-12-06-sam-altman-on-why-the-future-is-getting-harder-to-predict-oXqDllZfe5g.md)
 - 2026-12-04 · [How Covenant Plans to Mass-Produce Long-Range Missiles](2026-12-04-how-covenant-plans-to-mass-produce-long-range-missiles-vbLFDuAKZE0.md)
 - 2026-12-03 · [Why ChatGPT and Claude Still Don’t Write Like Humans](2026-12-03-why-chatgpt-and-claude-still-don’t-write-like-humans-2q3hhDDmgpQ.md)

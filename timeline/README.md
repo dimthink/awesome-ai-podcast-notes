@@ -6,9 +6,16 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
-## [2026-12-10](2026/12/2026-12-10.md) · 1 篇
+## [2026-12-11](2026/12/2026-12-11.md) · 1 篇
 
+- [Junyuan Qi/Today AI: Racing, the Rise of Personal AI Agents, and a New Network](../channels/张晓珺/2026-12-11-junyuan-qi-today-ai-racing,-the-rise-of-personal-ai-agents,-and-a-new-network-97336cNvnwQ.md) · 张晓珺
+
+## [2026-12-10](2026/12/2026-12-10.md) · 4 篇
+
+- [Inside Lovable: Engineering the $13B Vibe Coding Machine](../channels/latent-space/2026-12-10-inside-lovable-engineering-the-$13b-vibe-coding-machine-BSh9_j5MtOA.md) · Latent Space
 - [How Clay Builds GTM Agents — Jeff Barg, Head of AI](../channels/latent-space/2026-12-10-how-clay-builds-gtm-agents-—-jeff-barg,-head-of-ai-qjPcaZf_plo.md) · Latent Space
+- [I Got Claude, Codex, and Gemini to Work Together](../channels/riley-brown/2026-12-10-i-got-claude,-codex,-and-gemini-to-work-together--5qp6Z8sEGM.md) · Riley Brown
+- [Why AI Labs Could Become Drug Companies](../channels/a16z/2026-12-10-why-ai-labs-could-become-drug-companies-MlasZDbo5YQ.md) · a16z
 
 ## [2026-12-09](2026/12/2026-12-09.md) · 3 篇
 
@@ -16,11 +23,12 @@ Browse notes by source publish date. Date headings open daily detail pages, and 
 - [Gemini 4 Neon Changed His Company in a Week](../channels/riley-brown/2026-12-09-gemini-4-neon-changed-his-company-in-a-week-VwKJVavqmqA.md) · Riley Brown
 - [Formal: Building The Security Layer For AI Agents](../channels/y-combinator/2026-12-09-formal-building-the-security-layer-for-ai-agents-wdxQsiol1Os.md) · Y Combinator
 
-## [2026-12-08](2026/12/2026-12-08.md) · 4 篇
+## [2026-12-08](2026/12/2026-12-08.md) · 5 篇
 
 - [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](../channels/latent-space/2026-12-08-⚡️-the-state-of-agentic-commerce-—-jan-čurn,-ceo-of-apify-RgKcyG61-3Y.md) · Latent Space
 - [He Spent $1M Testing Video & Image Models (Here’s What Wins)](../channels/riley-brown/2026-12-08-he-spent-$1m-testing-video-&-image-models-(here’s-what-wins)-Gx6o1LyyjQo.md) · Riley Brown
 - [The AI Helping America’s Biggest Homebuilders Build Faster](../channels/y-combinator/2026-12-08-the-ai-helping-america’s-biggest-homebuilders-build-faster-GIVoUb5nvVI.md) · Y Combinator
+- [Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg](../channels/a16z/2026-12-08-why-ai-could-launch-a-new-generation-of-movie-studios-jeffrey-katzenberg-ly7cXmnB1-Y.md) · a16z
 - [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](../channels/硅谷101/2026-12-08-e264-密码破译、模型成精、操控人类,聊聊ai安全与人机共存的未来-0JDvKMRKRaM.md) · 硅谷101
 
 ## [2026-12-07](2026/12/2026-12-07.md) · 4 篇

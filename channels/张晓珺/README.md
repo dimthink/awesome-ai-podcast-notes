@@ -1,9 +1,10 @@
 # 张晓珺
 
-49 notes in this channel.
+50 notes in this channel.
 
-本频道共 49 篇。
+本频道共 50 篇。
 
+- 2026-12-11 · [Junyuan Qi/Today AI: Racing, the Rise of Personal AI Agents, and a New Network](2026-12-11-junyuan-qi-today-ai-racing,-the-rise-of-personal-ai-agents,-and-a-new-network-97336cNvnwQ.md)
 - 2026-11-30 · [Yu Deng: Will You Be the Last “Purely Human” Fields Medalist? “I'm Afraid So.”](2026-11-30-yu-deng-will-you-be-the-last-“purely-human”-fields-medalist-“i'm-afraid-so.”-WYq7e40YvRQ.md)
 - 2026-11-13 · ["Xia" | A 6-Hour Interview with Soulframe Liang, Producer of Phantom Blade Zero](2026-11-13-xia-a-6-hour-interview-with-soulframe-liang,-producer-of-phantom-blade-zero-4roDSFRJ1Aw.md)
 - 2026-10-21 · [David Qian / ECOVACS: Father & Son, Inside Business Succession, Robotics, and My Search for Meaning](2026-10-21-david-qian-ecovacs-father-&-son,-inside-business-succession,-robotics,-and-my-search-for-meaning-86wFCPat2GY.md)
