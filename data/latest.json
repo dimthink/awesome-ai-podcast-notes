@@ -1,5 +1,29 @@
 [
   {
+    "id": "Y5j_E1g_5r8",
+    "video_id": "Y5j_E1g_5r8",
+    "title": "GPT-6.3 Astra: How I’d Make Money With It",
+    "channel": "Greg Isenberg",
+    "published": "2026-12-12",
+    "source_url": "https://www.youtube.com/watch?v=Y5j_E1g_5r8",
+    "notion_url": "",
+    "tags": [
+      "GPT-6.3",
+      "AI创业",
+      "创意AI",
+      "商业策略",
+      "异步工作流"
+    ],
+    "rating": 4,
+    "language": "英文",
+    "word_count": 14133,
+    "duration": "24:27",
+    "duration_seconds": 1467,
+    "path": "channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.md",
+    "structured_path": "channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.structured.md",
+    "transcript_path": "channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.transcript.md"
+  },
+  {
     "id": "97336cNvnwQ",
     "video_id": "97336cNvnwQ",
     "title": "Junyuan Qi/Today AI: Racing, the Rise of Personal AI Agents, and a New Network",
@@ -1228,31 +1252,5 @@
     "path": "channels/dwarkesh-patel/2026-11-24-why-superintelligence-will-learn-any-job-in-days-–-paul-christiano-yoSvuJKmKsI.md",
     "structured_path": "channels/dwarkesh-patel/2026-11-24-why-superintelligence-will-learn-any-job-in-days-–-paul-christiano-yoSvuJKmKsI.structured.md",
     "transcript_path": "channels/dwarkesh-patel/2026-11-24-why-superintelligence-will-learn-any-job-in-days-–-paul-christiano-yoSvuJKmKsI.transcript.md"
-  },
-  {
-    "id": "RwYz8XhZiu0",
-    "video_id": "RwYz8XhZiu0",
-    "title": "Why OpenAI Acquired a Biotech Startup",
-    "channel": "a16z",
-    "published": "2026-11-23",
-    "source_url": "https://www.youtube.com/watch?v=RwYz8XhZiu0",
-    "notion_url": "",
-    "tags": [
-      "OpenAI",
-      "生命科学",
-      "AI制药",
-      "药物发现",
-      "a16z",
-      "生物科技",
-      "大语言模型"
-    ],
-    "rating": 4,
-    "language": "英文",
-    "word_count": 25577,
-    "duration": "1:05:34",
-    "duration_seconds": 3934,
-    "path": "channels/a16z/2026-11-23-why-openai-acquired-a-biotech-startup-RwYz8XhZiu0.md",
-    "structured_path": "channels/a16z/2026-11-23-why-openai-acquired-a-biotech-startup-RwYz8XhZiu0.structured.md",
-    "transcript_path": "channels/a16z/2026-11-23-why-openai-acquired-a-biotech-startup-RwYz8XhZiu0.transcript.md"
   }
 ]

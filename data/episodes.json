@@ -1,5 +1,29 @@
 [
   {
+    "id": "Y5j_E1g_5r8",
+    "video_id": "Y5j_E1g_5r8",
+    "title": "GPT-6.3 Astra: How I’d Make Money With It",
+    "channel": "Greg Isenberg",
+    "published": "2026-12-12",
+    "source_url": "https://www.youtube.com/watch?v=Y5j_E1g_5r8",
+    "notion_url": "",
+    "tags": [
+      "GPT-6.3",
+      "AI创业",
+      "创意AI",
+      "商业策略",
+      "异步工作流"
+    ],
+    "rating": 4,
+    "language": "英文",
+    "word_count": 14133,
+    "duration": "24:27",
+    "duration_seconds": 1467,
+    "path": "channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.md",
+    "structured_path": "channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.structured.md",
+    "transcript_path": "channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.transcript.md"
+  },
+  {
     "id": "97336cNvnwQ",
     "video_id": "97336cNvnwQ",
     "title": "Junyuan Qi/Today AI: Racing, the Rise of Personal AI Agents, and a New Network",

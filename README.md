@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-![Notes](https://img.shields.io/badge/notes-1100-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
+![Notes](https://img.shields.io/badge/notes-1101-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
 
 一个面向 AI 从业者、产品经理、研究者和独立开发者的 AI 长播客 / YouTube 深度笔记开放资料库。
 
@@ -12,13 +12,13 @@
 
 | 指标 | 数量 |
 | --- | ---: |
-| 笔记 | 1100 |
+| 笔记 | 1101 |
 | 频道 / 播客 | 16 |
-| 结构化文稿 | 773 |
-| 原始文稿 | 1060 |
+| 结构化文稿 | 774 |
+| 原始文稿 | 1061 |
 | 最早来源日期 | 2016-10-07 |
-| 最新来源日期 | 2026-12-11 |
-| 仓库更新日期 | 2026-12-11 |
+| 最新来源日期 | 2026-12-12 |
+| 仓库更新日期 | 2026-12-12 |
 
 ## 适合谁
 
@@ -68,11 +68,11 @@
 - 2026-12-09 · [Gemini 4 Neon Changed His Company in a Week](channels/riley-brown/2026-12-09-gemini-4-neon-changed-his-company-in-a-week-VwKJVavqmqA.md)
 - 2026-12-08 · [He Spent $1M Testing Video & Image Models (Here’s What Wins)](channels/riley-brown/2026-12-08-he-spent-$1m-testing-video-&-image-models-(here’s-what-wins)-Gx6o1LyyjQo.md)
 
-### [Greg Isenberg](channels/greg-isenberg/README.md) · 98 篇
+### [Greg Isenberg](channels/greg-isenberg/README.md) · 99 篇
 
+- 2026-12-12 · [GPT-6.3 Astra: How I’d Make Money With It](channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.md)
 - 2026-12-09 · [Build a 1-Person Business with AI Agents](channels/greg-isenberg/2026-12-09-build-a-1-person-business-with-ai-agents-oYPrhYiPaMY.md)
 - 2026-12-07 · [How to go viral (without getting lucky)](channels/greg-isenberg/2026-12-07-how-to-go-viral-(without-getting-lucky)-_EoL9DN3Bx8.md)
-- 2026-12-03 · [Voice AI is getting too good](channels/greg-isenberg/2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.md)
 
 ### [Lenny's Podcast](channels/lenny's-podcast/README.md) · 71 篇
 
@@ -93,6 +93,10 @@
 - 2026-11-13 · ["Xia" | A 6-Hour Interview with Soulframe Liang, Producer of Phantom Blade Zero](channels/张晓珺/2026-11-13-xia-a-6-hour-interview-with-soulframe-liang,-producer-of-phantom-blade-zero-4roDSFRJ1Aw.md)
 
 ## 最新更新
+
+### 2026-12-12
+
+- [GPT-6.3 Astra: How I’d Make Money With It](channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.md) · Greg Isenberg
 
 ### 2026-12-11
 
@@ -125,10 +129,6 @@
 - [I Put All My AI Agents into One App... I'm Never Going Back](channels/riley-brown/2026-12-07-i-put-all-my-ai-agents-into-one-app...-i'm-never-going-back-cj1KIJu9-LI.md) · Riley Brown
 - [How to go viral (without getting lucky)](channels/greg-isenberg/2026-12-07-how-to-go-viral-(without-getting-lucky)-_EoL9DN3Bx8.md) · Greg Isenberg
 - [How to Build a Factory for One Patient — Fred Parietti, Multiply Labs](channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.md) · Latent Space
-
-### 2026-12-06
-
-- [Sam Altman on Why The Future is Getting Harder to Predict](channels/a16z/2026-12-06-sam-altman-on-why-the-future-is-getting-harder-to-predict-oXqDllZfe5g.md) · a16z
 
 ## 数据与自动更新
 

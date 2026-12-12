@@ -10,13 +10,13 @@ This is not a podcast ranking list. It is a public knowledge archive that turns 
 
 | Metric | Value |
 | --- | ---: |
-| Notes | 1100 |
+| Notes | 1101 |
 | Channels | 16 |
-| Structured notes | 773 |
-| Raw transcripts | 1060 |
+| Structured notes | 774 |
+| Raw transcripts | 1061 |
 | Earliest source date | 2016-10-07 |
-| Latest source date | 2026-12-11 |
-| Archive updated | 2026-12-11 |
+| Latest source date | 2026-12-12 |
+| Archive updated | 2026-12-12 |
 
 Each episode can include up to three versions:
 
@@ -57,11 +57,11 @@ Each episode can include up to three versions:
 - 2026-12-09 · [Gemini 4 Neon Changed His Company in a Week](channels/riley-brown/2026-12-09-gemini-4-neon-changed-his-company-in-a-week-VwKJVavqmqA.md)
 - 2026-12-08 · [He Spent $1M Testing Video & Image Models (Here’s What Wins)](channels/riley-brown/2026-12-08-he-spent-$1m-testing-video-&-image-models-(here’s-what-wins)-Gx6o1LyyjQo.md)
 
-### [Greg Isenberg](channels/greg-isenberg/README.md) · 98 notes
+### [Greg Isenberg](channels/greg-isenberg/README.md) · 99 notes
 
+- 2026-12-12 · [GPT-6.3 Astra: How I’d Make Money With It](channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.md)
 - 2026-12-09 · [Build a 1-Person Business with AI Agents](channels/greg-isenberg/2026-12-09-build-a-1-person-business-with-ai-agents-oYPrhYiPaMY.md)
 - 2026-12-07 · [How to go viral (without getting lucky)](channels/greg-isenberg/2026-12-07-how-to-go-viral-(without-getting-lucky)-_EoL9DN3Bx8.md)
-- 2026-12-03 · [Voice AI is getting too good](channels/greg-isenberg/2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.md)
 
 ### [Lenny's Podcast](channels/lenny's-podcast/README.md) · 71 notes
 
@@ -82,6 +82,10 @@ Each episode can include up to three versions:
 - 2026-11-13 · ["Xia" | A 6-Hour Interview with Soulframe Liang, Producer of Phantom Blade Zero](channels/张晓珺/2026-11-13-xia-a-6-hour-interview-with-soulframe-liang,-producer-of-phantom-blade-zero-4roDSFRJ1Aw.md)
 
 ## Latest Updates
+
+### 2026-12-12
+
+- [GPT-6.3 Astra: How I’d Make Money With It](channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.md) · Greg Isenberg
 
 ### 2026-12-11
 
@@ -114,10 +118,6 @@ Each episode can include up to three versions:
 - [I Put All My AI Agents into One App... I'm Never Going Back](channels/riley-brown/2026-12-07-i-put-all-my-ai-agents-into-one-app...-i'm-never-going-back-cj1KIJu9-LI.md) · Riley Brown
 - [How to go viral (without getting lucky)](channels/greg-isenberg/2026-12-07-how-to-go-viral-(without-getting-lucky)-_EoL9DN3Bx8.md) · Greg Isenberg
 - [How to Build a Factory for One Patient — Fred Parietti, Multiply Labs](channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.md) · Latent Space
-
-### 2026-12-06
-
-- [Sam Altman on Why The Future is Getting Harder to Predict](channels/a16z/2026-12-06-sam-altman-on-why-the-future-is-getting-harder-to-predict-oXqDllZfe5g.md) · a16z
 
 ## Data
 

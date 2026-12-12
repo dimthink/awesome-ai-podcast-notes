@@ -6,6 +6,10 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
+## [2026-12-12](2026/12/2026-12-12.md) · 1 篇
+
+- [GPT-6.3 Astra: How I’d Make Money With It](../channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.md) · Greg Isenberg
+
 ## [2026-12-11](2026/12/2026-12-11.md) · 1 篇
 
 - [Junyuan Qi/Today AI: Racing, the Rise of Personal AI Agents, and a New Network](../channels/张晓珺/2026-12-11-junyuan-qi-today-ai-racing,-the-rise-of-personal-ai-agents,-and-a-new-network-97336cNvnwQ.md) · 张晓珺
