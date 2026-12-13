@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-![Notes](https://img.shields.io/badge/notes-1101-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
+![Notes](https://img.shields.io/badge/notes-1102-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
 
 一个面向 AI 从业者、产品经理、研究者和独立开发者的 AI 长播客 / YouTube 深度笔记开放资料库。
 
@@ -12,13 +12,13 @@
 
 | 指标 | 数量 |
 | --- | ---: |
-| 笔记 | 1101 |
+| 笔记 | 1102 |
 | 频道 / 播客 | 16 |
-| 结构化文稿 | 774 |
-| 原始文稿 | 1061 |
+| 结构化文稿 | 775 |
+| 原始文稿 | 1062 |
 | 最早来源日期 | 2016-10-07 |
 | 最新来源日期 | 2026-12-12 |
-| 仓库更新日期 | 2026-12-12 |
+| 仓库更新日期 | 2026-12-13 |
 
 ## 适合谁
 
@@ -62,11 +62,11 @@
 - 2026-12-10 · [How Clay Builds GTM Agents — Jeff Barg, Head of AI](channels/latent-space/2026-12-10-how-clay-builds-gtm-agents-—-jeff-barg,-head-of-ai-qjPcaZf_plo.md)
 - 2026-12-08 · [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](channels/latent-space/2026-12-08-⚡️-the-state-of-agentic-commerce-—-jan-čurn,-ceo-of-apify-RgKcyG61-3Y.md)
 
-### [Riley Brown](channels/riley-brown/README.md) · 101 篇
+### [Riley Brown](channels/riley-brown/README.md) · 102 篇
 
+- 2026-12-12 · [I Spent 100 Hours Using GPT-6.3 Astra (This is AGI)](channels/riley-brown/2026-12-12-i-spent-100-hours-using-gpt-6.3-astra-(this-is-agi)--V4VI0UIfO0.md)
 - 2026-12-10 · [I Got Claude, Codex, and Gemini to Work Together](channels/riley-brown/2026-12-10-i-got-claude,-codex,-and-gemini-to-work-together--5qp6Z8sEGM.md)
 - 2026-12-09 · [Gemini 4 Neon Changed His Company in a Week](channels/riley-brown/2026-12-09-gemini-4-neon-changed-his-company-in-a-week-VwKJVavqmqA.md)
-- 2026-12-08 · [He Spent $1M Testing Video & Image Models (Here’s What Wins)](channels/riley-brown/2026-12-08-he-spent-$1m-testing-video-&-image-models-(here’s-what-wins)-Gx6o1LyyjQo.md)
 
 ### [Greg Isenberg](channels/greg-isenberg/README.md) · 99 篇
 
@@ -96,6 +96,7 @@
 
 ### 2026-12-12
 
+- [I Spent 100 Hours Using GPT-6.3 Astra (This is AGI)](channels/riley-brown/2026-12-12-i-spent-100-hours-using-gpt-6.3-astra-(this-is-agi)--V4VI0UIfO0.md) · Riley Brown
 - [GPT-6.3 Astra: How I’d Make Money With It](channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.md) · Greg Isenberg
 
 ### 2026-12-11
@@ -128,7 +129,6 @@
 - [The NSA Steps In, as US Govt Grasps Seriousness of AI](channels/ai-explained/2026-12-07-the-nsa-steps-in,-as-us-govt-grasps-seriousness-of-ai-S402tNrNeg4.md) · AI Explained
 - [I Put All My AI Agents into One App... I'm Never Going Back](channels/riley-brown/2026-12-07-i-put-all-my-ai-agents-into-one-app...-i'm-never-going-back-cj1KIJu9-LI.md) · Riley Brown
 - [How to go viral (without getting lucky)](channels/greg-isenberg/2026-12-07-how-to-go-viral-(without-getting-lucky)-_EoL9DN3Bx8.md) · Greg Isenberg
-- [How to Build a Factory for One Patient — Fred Parietti, Multiply Labs](channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.md) · Latent Space
 
 ## 数据与自动更新
 

@@ -6,9 +6,10 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
-## [2026-12-12](2026/12/2026-12-12.md) · 1 篇
+## [2026-12-12](2026/12/2026-12-12.md) · 2 篇
 
 - [GPT-6.3 Astra: How I’d Make Money With It](../channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.md) · Greg Isenberg
+- [I Spent 100 Hours Using GPT-6.3 Astra (This is AGI)](../channels/riley-brown/2026-12-12-i-spent-100-hours-using-gpt-6.3-astra-(this-is-agi)--V4VI0UIfO0.md) · Riley Brown
 
 ## [2026-12-11](2026/12/2026-12-11.md) · 1 篇
 

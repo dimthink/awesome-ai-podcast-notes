@@ -10,13 +10,13 @@ This is not a podcast ranking list. It is a public knowledge archive that turns 
 
 | Metric | Value |
 | --- | ---: |
-| Notes | 1101 |
+| Notes | 1102 |
 | Channels | 16 |
-| Structured notes | 774 |
-| Raw transcripts | 1061 |
+| Structured notes | 775 |
+| Raw transcripts | 1062 |
 | Earliest source date | 2016-10-07 |
 | Latest source date | 2026-12-12 |
-| Archive updated | 2026-12-12 |
+| Archive updated | 2026-12-13 |
 
 Each episode can include up to three versions:
 
@@ -51,11 +51,11 @@ Each episode can include up to three versions:
 - 2026-12-10 · [How Clay Builds GTM Agents — Jeff Barg, Head of AI](channels/latent-space/2026-12-10-how-clay-builds-gtm-agents-—-jeff-barg,-head-of-ai-qjPcaZf_plo.md)
 - 2026-12-08 · [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](channels/latent-space/2026-12-08-⚡️-the-state-of-agentic-commerce-—-jan-čurn,-ceo-of-apify-RgKcyG61-3Y.md)
 
-### [Riley Brown](channels/riley-brown/README.md) · 101 notes
+### [Riley Brown](channels/riley-brown/README.md) · 102 notes
 
+- 2026-12-12 · [I Spent 100 Hours Using GPT-6.3 Astra (This is AGI)](channels/riley-brown/2026-12-12-i-spent-100-hours-using-gpt-6.3-astra-(this-is-agi)--V4VI0UIfO0.md)
 - 2026-12-10 · [I Got Claude, Codex, and Gemini to Work Together](channels/riley-brown/2026-12-10-i-got-claude,-codex,-and-gemini-to-work-together--5qp6Z8sEGM.md)
 - 2026-12-09 · [Gemini 4 Neon Changed His Company in a Week](channels/riley-brown/2026-12-09-gemini-4-neon-changed-his-company-in-a-week-VwKJVavqmqA.md)
-- 2026-12-08 · [He Spent $1M Testing Video & Image Models (Here’s What Wins)](channels/riley-brown/2026-12-08-he-spent-$1m-testing-video-&-image-models-(here’s-what-wins)-Gx6o1LyyjQo.md)
 
 ### [Greg Isenberg](channels/greg-isenberg/README.md) · 99 notes
 
@@ -85,6 +85,7 @@ Each episode can include up to three versions:
 
 ### 2026-12-12
 
+- [I Spent 100 Hours Using GPT-6.3 Astra (This is AGI)](channels/riley-brown/2026-12-12-i-spent-100-hours-using-gpt-6.3-astra-(this-is-agi)--V4VI0UIfO0.md) · Riley Brown
 - [GPT-6.3 Astra: How I’d Make Money With It](channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.md) · Greg Isenberg
 
 ### 2026-12-11
@@ -117,7 +118,6 @@ Each episode can include up to three versions:
 - [The NSA Steps In, as US Govt Grasps Seriousness of AI](channels/ai-explained/2026-12-07-the-nsa-steps-in,-as-us-govt-grasps-seriousness-of-ai-S402tNrNeg4.md) · AI Explained
 - [I Put All My AI Agents into One App... I'm Never Going Back](channels/riley-brown/2026-12-07-i-put-all-my-ai-agents-into-one-app...-i'm-never-going-back-cj1KIJu9-LI.md) · Riley Brown
 - [How to go viral (without getting lucky)](channels/greg-isenberg/2026-12-07-how-to-go-viral-(without-getting-lucky)-_EoL9DN3Bx8.md) · Greg Isenberg
-- [How to Build a Factory for One Patient — Fred Parietti, Multiply Labs](channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.md) · Latent Space
 
 ## Data
 
