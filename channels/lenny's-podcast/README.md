@@ -1,9 +1,10 @@
 # Lenny's Podcast
 
-71 notes in this channel.
+72 notes in this channel.
 
-本频道共 71 篇。
+本频道共 72 篇。
 
+- 2026-12-13 · [A grounding conversation on what AI is not changing | Jeff Patton](2026-12-13-a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton-asPA1ke_c8c.md)
 - 2026-12-06 · [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers](2026-12-06-inside-tech’s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-Xa6rrKzNTIg.md)
 - 2026-11-29 · [Coding is solved: Now what do we do? | Simon Willison](2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison-izuAcwXLDso.md)
 - 2026-11-22 · [Why “everyone’s a builder” isn’t working | A reality check with Sherif Mansour](2026-11-22-why-“everyone’s-a-builder”-isn’t-working-a-reality-check-with-sherif-mansour-hRtmV1mCBSE.md)

@@ -1,9 +1,10 @@
 # a16z
 
-134 notes in this channel.
+135 notes in this channel.
 
-本频道共 134 篇。
+本频道共 135 篇。
 
+- 2026-12-11 · [The Two Things That Changed in AI This Year](2026-12-11-the-two-things-that-changed-in-ai-this-year-RN0RgOeBXNE.md)
 - 2026-12-10 · [Why AI Labs Could Become Drug Companies](2026-12-10-why-ai-labs-could-become-drug-companies-MlasZDbo5YQ.md)
 - 2026-12-08 · [Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg](2026-12-08-why-ai-could-launch-a-new-generation-of-movie-studios-jeffrey-katzenberg-ly7cXmnB1-Y.md)
 - 2026-12-06 · [Sam Altman on Why The Future is Getting Harder to Predict](2026-12-06-sam-altman-on-why-the-future-is-getting-harder-to-predict-oXqDllZfe5g.md)

@@ -1,5 +1,57 @@
 [
   {
+    "id": "c6005rsvdAg",
+    "video_id": "c6005rsvdAg",
+    "title": "⚡ How Silicon Valley Fakes Its Numbers — Jessy Huang",
+    "channel": "Latent Space",
+    "published": "2026-12-13",
+    "source_url": "https://www.youtube.com/watch?v=c6005rsvdAg",
+    "notion_url": "",
+    "tags": [
+      "硅谷",
+      "创业",
+      "风投",
+      "职业选择",
+      "人工智能",
+      "权力动态",
+      "估值游戏"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 13648,
+    "duration": "32:54",
+    "duration_seconds": 1974,
+    "path": "channels/latent-space/2026-12-13-⚡-how-silicon-valley-fakes-its-numbers-—-jessy-huang-c6005rsvdAg.md",
+    "structured_path": "channels/latent-space/2026-12-13-⚡-how-silicon-valley-fakes-its-numbers-—-jessy-huang-c6005rsvdAg.structured.md",
+    "transcript_path": "channels/latent-space/2026-12-13-⚡-how-silicon-valley-fakes-its-numbers-—-jessy-huang-c6005rsvdAg.transcript.md"
+  },
+  {
+    "id": "asPA1ke_c8c",
+    "video_id": "asPA1ke_c8c",
+    "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+    "channel": "Lenny's Podcast",
+    "published": "2026-12-13",
+    "source_url": "https://www.youtube.com/watch?v=asPA1ke_c8c",
+    "notion_url": "",
+    "tags": [
+      "产品管理",
+      "AI",
+      "用户故事",
+      "敏捷方法论",
+      "产品思维",
+      "Jeff Patton",
+      "组织文化"
+    ],
+    "rating": 4,
+    "language": "英文",
+    "word_count": 32501,
+    "duration": "1:17:28",
+    "duration_seconds": 4648,
+    "path": "channels/lenny's-podcast/2026-12-13-a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton-asPA1ke_c8c.md",
+    "structured_path": "channels/lenny's-podcast/2026-12-13-a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton-asPA1ke_c8c.structured.md",
+    "transcript_path": "channels/lenny's-podcast/2026-12-13-a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton-asPA1ke_c8c.transcript.md"
+  },
+  {
     "id": "-V4VI0UIfO0",
     "video_id": "-V4VI0UIfO0",
     "title": "I Spent 100 Hours Using GPT-6.3 Astra (This is AGI)",
@@ -46,6 +98,33 @@
     "path": "channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.md",
     "structured_path": "channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.structured.md",
     "transcript_path": "channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.transcript.md"
+  },
+  {
+    "id": "RN0RgOeBXNE",
+    "video_id": "RN0RgOeBXNE",
+    "title": "The Two Things That Changed in AI This Year",
+    "channel": "a16z",
+    "published": "2026-12-11",
+    "source_url": "https://www.youtube.com/watch?v=RN0RgOeBXNE",
+    "notion_url": "",
+    "tags": [
+      "AI",
+      "技术变革",
+      "平台经济",
+      "创业策略",
+      "基础设施",
+      "商业模式",
+      "企业采用",
+      "抽象层级"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 37772,
+    "duration": "55:42",
+    "duration_seconds": 3342,
+    "path": "channels/a16z/2026-12-11-the-two-things-that-changed-in-ai-this-year-RN0RgOeBXNE.md",
+    "structured_path": "channels/a16z/2026-12-11-the-two-things-that-changed-in-ai-this-year-RN0RgOeBXNE.structured.md",
+    "transcript_path": "channels/a16z/2026-12-11-the-two-things-that-changed-in-ai-this-year-RN0RgOeBXNE.transcript.md"
   },
   {
     "id": "97336cNvnwQ",
@@ -1185,71 +1264,5 @@
     "path": "channels/硅谷101/2026-11-27-e261-表演有效、组团出海,韩国美妆如何抢占美国市场-7uXtzRAf4PM.md",
     "structured_path": "channels/硅谷101/2026-11-27-e261-表演有效、组团出海,韩国美妆如何抢占美国市场-7uXtzRAf4PM.structured.md",
     "transcript_path": "channels/硅谷101/2026-11-27-e261-表演有效、组团出海,韩国美妆如何抢占美国市场-7uXtzRAf4PM.transcript.md"
-  },
-  {
-    "id": "eirWZPxpUIs",
-    "video_id": "eirWZPxpUIs",
-    "title": "We Just Saw a Decade of Math Progress in One Month – Paul Christiano",
-    "channel": "Dwarkesh Patel",
-    "published": "2026-11-26",
-    "source_url": "https://www.youtube.com/watch?v=eirWZPxpUIs",
-    "notion_url": "",
-    "tags": [
-      "AI风险",
-      "超级对齐",
-      "递归自我改进",
-      "能力加速",
-      "权重泄露"
-    ],
-    "rating": 5,
-    "language": "英文",
-    "word_count": 13845,
-    "duration": "10:10",
-    "duration_seconds": 610,
-    "path": "channels/dwarkesh-patel/2026-11-26-we-just-saw-a-decade-of-math-progress-in-one-month-–-paul-christiano-eirWZPxpUIs.md",
-    "structured_path": "channels/dwarkesh-patel/2026-11-26-we-just-saw-a-decade-of-math-progress-in-one-month-–-paul-christiano-eirWZPxpUIs.structured.md",
-    "transcript_path": "channels/dwarkesh-patel/2026-11-26-we-just-saw-a-decade-of-math-progress-in-one-month-–-paul-christiano-eirWZPxpUIs.transcript.md"
-  },
-  {
-    "id": "Qe9d9dWyED0",
-    "video_id": "Qe9d9dWyED0",
-    "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
-    "channel": "Latent Space",
-    "published": "2026-11-25",
-    "source_url": "https://www.youtube.com/watch?v=Qe9d9dWyED0",
-    "notion_url": "",
-    "tags": [],
-    "rating": 0,
-    "language": "英文",
-    "word_count": 1283,
-    "duration": "54:00",
-    "duration_seconds": 3240,
-    "path": "channels/latent-space/2026-11-25-the-revolution-vs-the-renaissance-—-thariq-shihipar,-openai-Qe9d9dWyED0.md",
-    "structured_path": "channels/latent-space/2026-11-25-the-revolution-vs-the-renaissance-—-thariq-shihipar,-openai-Qe9d9dWyED0.structured.md",
-    "transcript_path": "channels/latent-space/2026-11-25-the-revolution-vs-the-renaissance-—-thariq-shihipar,-openai-Qe9d9dWyED0.transcript.md"
-  },
-  {
-    "id": "aZlaPfp_2-U",
-    "video_id": "aZlaPfp_2-U",
-    "title": "E260｜黄仁勋归来之际，深聊英伟达、CoreWeave和算力信用市场",
-    "channel": "硅谷101",
-    "published": "2026-11-25",
-    "source_url": "https://www.youtube.com/watch?v=aZlaPfp_2-U",
-    "notion_url": "",
-    "tags": [
-      "AI基建",
-      "算力融资",
-      "CoreWeave",
-      "英伟达",
-      "信用市场"
-    ],
-    "rating": 4,
-    "language": "中文",
-    "word_count": 17297,
-    "duration": "1:26:26",
-    "duration_seconds": 5186,
-    "path": "channels/硅谷101/2026-11-25-e260-黄仁勋归来之际,深聊英伟达、coreweave和算力信用市场-aZlaPfp_2-U.md",
-    "structured_path": "channels/硅谷101/2026-11-25-e260-黄仁勋归来之际,深聊英伟达、coreweave和算力信用市场-aZlaPfp_2-U.structured.md",
-    "transcript_path": "channels/硅谷101/2026-11-25-e260-黄仁勋归来之际,深聊英伟达、coreweave和算力信用市场-aZlaPfp_2-U.transcript.md"
   }
 ]
