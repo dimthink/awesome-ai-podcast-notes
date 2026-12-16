@@ -1,9 +1,10 @@
 # Lenny's Podcast
 
-72 notes in this channel.
+73 notes in this channel.
 
-本频道共 72 篇。
+本频道共 73 篇。
 
+- 2026-12-15 · [How on earth does Google keep taking the AI lead?](2026-12-15-how-on-earth-does-google-keep-taking-the-ai-lead-fWtz2rP38vs.md)
 - 2026-12-13 · [A grounding conversation on what AI is not changing | Jeff Patton](2026-12-13-a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton-asPA1ke_c8c.md)
 - 2026-12-06 · [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers](2026-12-06-inside-tech’s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-Xa6rrKzNTIg.md)
 - 2026-11-29 · [Coding is solved: Now what do we do? | Simon Willison](2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison-izuAcwXLDso.md)

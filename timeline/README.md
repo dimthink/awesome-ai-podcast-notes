@@ -6,6 +6,16 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
+## [2026-12-15](2026/12/2026-12-15.md) · 3 篇
+
+- [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](../channels/latent-space/2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-—-alex-shaw,-manifest-RCHv_id4yJU.md) · Latent Space
+- [How on earth does Google keep taking the AI lead?](../channels/lenny's-podcast/2026-12-15-how-on-earth-does-google-keep-taking-the-ai-lead-fWtz2rP38vs.md) · Lenny's Podcast
+- [Alan Waxman on Power, Chips, and the Capital Behind the AI Boom](../channels/a16z/2026-12-15-alan-waxman-on-power,-chips,-and-the-capital-behind-the-ai-boom-1VSE7szTivg.md) · a16z
+
+## [2026-12-14](2026/12/2026-12-14.md) · 1 篇
+
+- [Reid Hoffman on How AI Will Reach the Rest of the Economy](../channels/a16z/2026-12-14-reid-hoffman-on-how-ai-will-reach-the-rest-of-the-economy--UcrbIE1Mu0.md) · a16z
+
 ## [2026-12-13](2026/12/2026-12-13.md) · 2 篇
 
 - [⚡ How Silicon Valley Fakes Its Numbers — Jessy Huang](../channels/latent-space/2026-12-13-⚡-how-silicon-valley-fakes-its-numbers-—-jessy-huang-c6005rsvdAg.md) · Latent Space

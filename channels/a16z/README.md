@@ -1,9 +1,11 @@
 # a16z
 
-135 notes in this channel.
+137 notes in this channel.
 
-本频道共 135 篇。
+本频道共 137 篇。
 
+- 2026-12-15 · [Alan Waxman on Power, Chips, and the Capital Behind the AI Boom](2026-12-15-alan-waxman-on-power,-chips,-and-the-capital-behind-the-ai-boom-1VSE7szTivg.md)
+- 2026-12-14 · [Reid Hoffman on How AI Will Reach the Rest of the Economy](2026-12-14-reid-hoffman-on-how-ai-will-reach-the-rest-of-the-economy--UcrbIE1Mu0.md)
 - 2026-12-11 · [The Two Things That Changed in AI This Year](2026-12-11-the-two-things-that-changed-in-ai-this-year-RN0RgOeBXNE.md)
 - 2026-12-10 · [Why AI Labs Could Become Drug Companies](2026-12-10-why-ai-labs-could-become-drug-companies-MlasZDbo5YQ.md)
 - 2026-12-08 · [Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg](2026-12-08-why-ai-could-launch-a-new-generation-of-movie-studios-jeffrey-katzenberg-ly7cXmnB1-Y.md)

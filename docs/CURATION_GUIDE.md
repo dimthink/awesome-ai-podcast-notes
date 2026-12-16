@@ -14,11 +14,11 @@ Good sources are usually:
 ## Current Channel Coverage
 
 - 李弘毅: 253 notes
-- a16z: 135 notes
-- Latent Space: 133 notes
+- a16z: 137 notes
+- Latent Space: 134 notes
 - Riley Brown: 102 notes
 - Greg Isenberg: 99 notes
-- Lenny's Podcast: 72 notes
+- Lenny's Podcast: 73 notes
 - Y Combinator: 65 notes
 - 张晓珺: 50 notes
 - 硅谷101: 50 notes

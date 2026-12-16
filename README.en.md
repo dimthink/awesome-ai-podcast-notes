@@ -10,13 +10,13 @@ This is not a podcast ranking list. It is a public knowledge archive that turns 
 
 | Metric | Value |
 | --- | ---: |
-| Notes | 1105 |
+| Notes | 1109 |
 | Channels | 16 |
-| Structured notes | 778 |
-| Raw transcripts | 1065 |
+| Structured notes | 782 |
+| Raw transcripts | 1069 |
 | Earliest source date | 2016-10-07 |
-| Latest source date | 2026-12-13 |
-| Archive updated | 2026-12-14 |
+| Latest source date | 2026-12-15 |
+| Archive updated | 2026-12-16 |
 
 Each episode can include up to three versions:
 
@@ -39,17 +39,17 @@ Each episode can include up to three versions:
 - 2026-04-25 · [AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理](channels/李弘毅/2026-04-25-ai-能自我修正嗎-從-decoding、workflow-到-reasoning-的技術發展整理-m3i2mk5hs8U.md)
 - 2026-04-12 · [Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導](channels/李弘毅/2026-04-12-harness-engineering-有時候語言模型不是不夠聰明,只是沒有人類好好引導-R6fZR_9kmIw.md)
 
-### [a16z](channels/a16z/README.md) · 135 notes
+### [a16z](channels/a16z/README.md) · 137 notes
 
+- 2026-12-15 · [Alan Waxman on Power, Chips, and the Capital Behind the AI Boom](channels/a16z/2026-12-15-alan-waxman-on-power,-chips,-and-the-capital-behind-the-ai-boom-1VSE7szTivg.md)
+- 2026-12-14 · [Reid Hoffman on How AI Will Reach the Rest of the Economy](channels/a16z/2026-12-14-reid-hoffman-on-how-ai-will-reach-the-rest-of-the-economy--UcrbIE1Mu0.md)
 - 2026-12-11 · [The Two Things That Changed in AI This Year](channels/a16z/2026-12-11-the-two-things-that-changed-in-ai-this-year-RN0RgOeBXNE.md)
-- 2026-12-10 · [Why AI Labs Could Become Drug Companies](channels/a16z/2026-12-10-why-ai-labs-could-become-drug-companies-MlasZDbo5YQ.md)
-- 2026-12-08 · [Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg](channels/a16z/2026-12-08-why-ai-could-launch-a-new-generation-of-movie-studios-jeffrey-katzenberg-ly7cXmnB1-Y.md)
 
-### [Latent Space](channels/latent-space/README.md) · 133 notes
+### [Latent Space](channels/latent-space/README.md) · 134 notes
 
+- 2026-12-15 · [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](channels/latent-space/2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-—-alex-shaw,-manifest-RCHv_id4yJU.md)
 - 2026-12-13 · [⚡ How Silicon Valley Fakes Its Numbers — Jessy Huang](channels/latent-space/2026-12-13-⚡-how-silicon-valley-fakes-its-numbers-—-jessy-huang-c6005rsvdAg.md)
 - 2026-12-10 · [Inside Lovable: Engineering the $13B Vibe Coding Machine](channels/latent-space/2026-12-10-inside-lovable-engineering-the-$13b-vibe-coding-machine-BSh9_j5MtOA.md)
-- 2026-12-10 · [How Clay Builds GTM Agents — Jeff Barg, Head of AI](channels/latent-space/2026-12-10-how-clay-builds-gtm-agents-—-jeff-barg,-head-of-ai-qjPcaZf_plo.md)
 
 ### [Riley Brown](channels/riley-brown/README.md) · 102 notes
 
@@ -63,11 +63,11 @@ Each episode can include up to three versions:
 - 2026-12-09 · [Build a 1-Person Business with AI Agents](channels/greg-isenberg/2026-12-09-build-a-1-person-business-with-ai-agents-oYPrhYiPaMY.md)
 - 2026-12-07 · [How to go viral (without getting lucky)](channels/greg-isenberg/2026-12-07-how-to-go-viral-(without-getting-lucky)-_EoL9DN3Bx8.md)
 
-### [Lenny's Podcast](channels/lenny's-podcast/README.md) · 72 notes
+### [Lenny's Podcast](channels/lenny's-podcast/README.md) · 73 notes
 
+- 2026-12-15 · [How on earth does Google keep taking the AI lead?](channels/lenny's-podcast/2026-12-15-how-on-earth-does-google-keep-taking-the-ai-lead-fWtz2rP38vs.md)
 - 2026-12-13 · [A grounding conversation on what AI is not changing | Jeff Patton](channels/lenny's-podcast/2026-12-13-a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton-asPA1ke_c8c.md)
 - 2026-12-06 · [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers](channels/lenny's-podcast/2026-12-06-inside-tech’s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-Xa6rrKzNTIg.md)
-- 2026-11-29 · [Coding is solved: Now what do we do? | Simon Willison](channels/lenny's-podcast/2026-11-29-coding-is-solved-now-what-do-we-do-simon-willison-izuAcwXLDso.md)
 
 ### [Y Combinator](channels/y-combinator/README.md) · 65 notes
 
@@ -82,6 +82,16 @@ Each episode can include up to three versions:
 - 2026-11-13 · ["Xia" | A 6-Hour Interview with Soulframe Liang, Producer of Phantom Blade Zero](channels/张晓珺/2026-11-13-xia-a-6-hour-interview-with-soulframe-liang,-producer-of-phantom-blade-zero-4roDSFRJ1Aw.md)
 
 ## Latest Updates
+
+### 2026-12-15
+
+- [How on earth does Google keep taking the AI lead?](channels/lenny's-podcast/2026-12-15-how-on-earth-does-google-keep-taking-the-ai-lead-fWtz2rP38vs.md) · Lenny's Podcast
+- [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](channels/latent-space/2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-—-alex-shaw,-manifest-RCHv_id4yJU.md) · Latent Space
+- [Alan Waxman on Power, Chips, and the Capital Behind the AI Boom](channels/a16z/2026-12-15-alan-waxman-on-power,-chips,-and-the-capital-behind-the-ai-boom-1VSE7szTivg.md) · a16z
+
+### 2026-12-14
+
+- [Reid Hoffman on How AI Will Reach the Rest of the Economy](channels/a16z/2026-12-14-reid-hoffman-on-how-ai-will-reach-the-rest-of-the-economy--UcrbIE1Mu0.md) · a16z
 
 ### 2026-12-13
 
@@ -114,10 +124,6 @@ Each episode can include up to three versions:
 ### 2026-12-08
 
 - [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](channels/latent-space/2026-12-08-⚡️-the-state-of-agentic-commerce-—-jan-čurn,-ceo-of-apify-RgKcyG61-3Y.md) · Latent Space
-- [Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg](channels/a16z/2026-12-08-why-ai-could-launch-a-new-generation-of-movie-studios-jeffrey-katzenberg-ly7cXmnB1-Y.md) · a16z
-- [The AI Helping America’s Biggest Homebuilders Build Faster](channels/y-combinator/2026-12-08-the-ai-helping-america’s-biggest-homebuilders-build-faster-GIVoUb5nvVI.md) · Y Combinator
-- [He Spent $1M Testing Video & Image Models (Here’s What Wins)](channels/riley-brown/2026-12-08-he-spent-$1m-testing-video-&-image-models-(here’s-what-wins)-Gx6o1LyyjQo.md) · Riley Brown
-- [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](channels/硅谷101/2026-12-08-e264-密码破译、模型成精、操控人类,聊聊ai安全与人机共存的未来-0JDvKMRKRaM.md) · 硅谷101
 
 ## Data
 
