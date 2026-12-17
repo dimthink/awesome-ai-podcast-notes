@@ -10,13 +10,13 @@ This is not a podcast ranking list. It is a public knowledge archive that turns 
 
 | Metric | Value |
 | --- | ---: |
-| Notes | 1109 |
+| Notes | 1112 |
 | Channels | 16 |
-| Structured notes | 782 |
-| Raw transcripts | 1069 |
+| Structured notes | 785 |
+| Raw transcripts | 1072 |
 | Earliest source date | 2016-10-07 |
-| Latest source date | 2026-12-15 |
-| Archive updated | 2026-12-16 |
+| Latest source date | 2026-12-17 |
+| Archive updated | 2026-12-17 |
 
 Each episode can include up to three versions:
 
@@ -45,11 +45,11 @@ Each episode can include up to three versions:
 - 2026-12-14 · [Reid Hoffman on How AI Will Reach the Rest of the Economy](channels/a16z/2026-12-14-reid-hoffman-on-how-ai-will-reach-the-rest-of-the-economy--UcrbIE1Mu0.md)
 - 2026-12-11 · [The Two Things That Changed in AI This Year](channels/a16z/2026-12-11-the-two-things-that-changed-in-ai-this-year-RN0RgOeBXNE.md)
 
-### [Latent Space](channels/latent-space/README.md) · 134 notes
+### [Latent Space](channels/latent-space/README.md) · 135 notes
 
+- 2026-12-17 · [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](channels/latent-space/2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.md)
 - 2026-12-15 · [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](channels/latent-space/2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-—-alex-shaw,-manifest-RCHv_id4yJU.md)
 - 2026-12-13 · [⚡ How Silicon Valley Fakes Its Numbers — Jessy Huang](channels/latent-space/2026-12-13-⚡-how-silicon-valley-fakes-its-numbers-—-jessy-huang-c6005rsvdAg.md)
-- 2026-12-10 · [Inside Lovable: Engineering the $13B Vibe Coding Machine](channels/latent-space/2026-12-10-inside-lovable-engineering-the-$13b-vibe-coding-machine-BSh9_j5MtOA.md)
 
 ### [Riley Brown](channels/riley-brown/README.md) · 102 notes
 
@@ -57,11 +57,11 @@ Each episode can include up to three versions:
 - 2026-12-10 · [I Got Claude, Codex, and Gemini to Work Together](channels/riley-brown/2026-12-10-i-got-claude,-codex,-and-gemini-to-work-together--5qp6Z8sEGM.md)
 - 2026-12-09 · [Gemini 4 Neon Changed His Company in a Week](channels/riley-brown/2026-12-09-gemini-4-neon-changed-his-company-in-a-week-VwKJVavqmqA.md)
 
-### [Greg Isenberg](channels/greg-isenberg/README.md) · 99 notes
+### [Greg Isenberg](channels/greg-isenberg/README.md) · 101 notes
 
+- 2026-12-16 · [Self-Running AI Businesses Are Here with Grok Bot](channels/greg-isenberg/2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.md)
+- 2026-12-16 · [14 Days of Skydive in 18 Minutes (VERDICT)](channels/greg-isenberg/2026-12-16-14-days-of-skydive-in-18-minutes-(verdict)-7H-_TUMqiQA.md)
 - 2026-12-12 · [GPT-6.3 Astra: How I’d Make Money With It](channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.md)
-- 2026-12-09 · [Build a 1-Person Business with AI Agents](channels/greg-isenberg/2026-12-09-build-a-1-person-business-with-ai-agents-oYPrhYiPaMY.md)
-- 2026-12-07 · [How to go viral (without getting lucky)](channels/greg-isenberg/2026-12-07-how-to-go-viral-(without-getting-lucky)-_EoL9DN3Bx8.md)
 
 ### [Lenny's Podcast](channels/lenny's-podcast/README.md) · 73 notes
 
@@ -82,6 +82,15 @@ Each episode can include up to three versions:
 - 2026-11-13 · ["Xia" | A 6-Hour Interview with Soulframe Liang, Producer of Phantom Blade Zero](channels/张晓珺/2026-11-13-xia-a-6-hour-interview-with-soulframe-liang,-producer-of-phantom-blade-zero-4roDSFRJ1Aw.md)
 
 ## Latest Updates
+
+### 2026-12-17
+
+- [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](channels/latent-space/2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.md) · Latent Space
+
+### 2026-12-16
+
+- [Self-Running AI Businesses Are Here with Grok Bot](channels/greg-isenberg/2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.md) · Greg Isenberg
+- [14 Days of Skydive in 18 Minutes (VERDICT)](channels/greg-isenberg/2026-12-16-14-days-of-skydive-in-18-minutes-(verdict)-7H-_TUMqiQA.md) · Greg Isenberg
 
 ### 2026-12-15
 
@@ -118,12 +127,6 @@ Each episode can include up to three versions:
 ### 2026-12-09
 
 - [Gemini 4 Neon Changed His Company in a Week](channels/riley-brown/2026-12-09-gemini-4-neon-changed-his-company-in-a-week-VwKJVavqmqA.md) · Riley Brown
-- [Formal: Building The Security Layer For AI Agents](channels/y-combinator/2026-12-09-formal-building-the-security-layer-for-ai-agents-wdxQsiol1Os.md) · Y Combinator
-- [Build a 1-Person Business with AI Agents](channels/greg-isenberg/2026-12-09-build-a-1-person-business-with-ai-agents-oYPrhYiPaMY.md) · Greg Isenberg
-
-### 2026-12-08
-
-- [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](channels/latent-space/2026-12-08-⚡️-the-state-of-agentic-commerce-—-jan-čurn,-ceo-of-apify-RgKcyG61-3Y.md) · Latent Space
 
 ## Data
 

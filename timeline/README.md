@@ -6,6 +6,15 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
+## [2026-12-17](2026/12/2026-12-17.md) · 1 篇
+
+- [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](../channels/latent-space/2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.md) · Latent Space
+
+## [2026-12-16](2026/12/2026-12-16.md) · 2 篇
+
+- [Self-Running AI Businesses Are Here with Grok Bot](../channels/greg-isenberg/2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.md) · Greg Isenberg
+- [14 Days of Skydive in 18 Minutes (VERDICT)](../channels/greg-isenberg/2026-12-16-14-days-of-skydive-in-18-minutes-(verdict)-7H-_TUMqiQA.md) · Greg Isenberg
+
 ## [2026-12-15](2026/12/2026-12-15.md) · 3 篇
 
 - [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](../channels/latent-space/2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-—-alex-shaw,-manifest-RCHv_id4yJU.md) · Latent Space

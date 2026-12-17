@@ -1,5 +1,79 @@
 [
   {
+    "id": "2AP6Cdi0Csk",
+    "video_id": "2AP6Cdi0Csk",
+    "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+    "channel": "Latent Space",
+    "published": "2026-12-17",
+    "source_url": "https://www.youtube.com/watch?v=2AP6Cdi0Csk",
+    "notion_url": "",
+    "tags": [
+      "基因治疗",
+      "蛋白质设计",
+      "机器学习",
+      "多重化实验",
+      "AI生物安全",
+      "GPU并行计算"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 14864,
+    "duration": "1:55:45",
+    "duration_seconds": 6945,
+    "path": "channels/latent-space/2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.md",
+    "structured_path": "channels/latent-space/2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.structured.md",
+    "transcript_path": "channels/latent-space/2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.transcript.md"
+  },
+  {
+    "id": "14dHmsTnBpk",
+    "video_id": "14dHmsTnBpk",
+    "title": "Self-Running AI Businesses Are Here with Grok Bot",
+    "channel": "Greg Isenberg",
+    "published": "2026-12-16",
+    "source_url": "https://www.youtube.com/watch?v=14dHmsTnBpk",
+    "notion_url": "",
+    "tags": [
+      "AI代理",
+      "自主创业",
+      "Grokbot",
+      "微利基",
+      "自动化运营"
+    ],
+    "rating": 4,
+    "language": "英文",
+    "word_count": 12529,
+    "duration": "32:58",
+    "duration_seconds": 1978,
+    "path": "channels/greg-isenberg/2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.md",
+    "structured_path": "channels/greg-isenberg/2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.structured.md",
+    "transcript_path": "channels/greg-isenberg/2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.transcript.md"
+  },
+  {
+    "id": "7H-_TUMqiQA",
+    "video_id": "7H-_TUMqiQA",
+    "title": "14 Days of Skydive in 18 Minutes (VERDICT)",
+    "channel": "Greg Isenberg",
+    "published": "2026-12-16",
+    "source_url": "https://www.youtube.com/watch?v=7H-_TUMqiQA",
+    "notion_url": "",
+    "tags": [
+      "AI代理",
+      "计算机使用",
+      "语音交互",
+      "创业机会",
+      "人机协作",
+      "产品设计"
+    ],
+    "rating": 4,
+    "language": "英文",
+    "word_count": 13437,
+    "duration": "18:00",
+    "duration_seconds": 1080,
+    "path": "channels/greg-isenberg/2026-12-16-14-days-of-skydive-in-18-minutes-(verdict)-7H-_TUMqiQA.md",
+    "structured_path": "channels/greg-isenberg/2026-12-16-14-days-of-skydive-in-18-minutes-(verdict)-7H-_TUMqiQA.structured.md",
+    "transcript_path": "channels/greg-isenberg/2026-12-16-14-days-of-skydive-in-18-minutes-(verdict)-7H-_TUMqiQA.transcript.md"
+  },
+  {
     "id": "fWtz2rP38vs",
     "video_id": "fWtz2rP38vs",
     "title": "How on earth does Google keep taking the AI lead?",
@@ -1191,77 +1265,5 @@
     "path": "channels/a16z/2026-11-30-openai,-anthropic,-and-the-race-to-build-a-lasting-advantage-F-mPAkW9QoE.md",
     "structured_path": "channels/a16z/2026-11-30-openai,-anthropic,-and-the-race-to-build-a-lasting-advantage-F-mPAkW9QoE.structured.md",
     "transcript_path": "channels/a16z/2026-11-30-openai,-anthropic,-and-the-race-to-build-a-lasting-advantage-F-mPAkW9QoE.transcript.md"
-  },
-  {
-    "id": "MVUWsJIktdA",
-    "video_id": "MVUWsJIktdA",
-    "title": "Open Source + AI is Creating Millionaires",
-    "channel": "Greg Isenberg",
-    "published": "2026-11-30",
-    "source_url": "https://www.youtube.com/watch?v=MVUWsJIktdA",
-    "notion_url": "",
-    "tags": [
-      "开源商业模式",
-      "SaaS",
-      "AI编程",
-      "开发者创业",
-      "开源许可证"
-    ],
-    "rating": 4,
-    "language": "英文",
-    "word_count": 11352,
-    "duration": "37:39",
-    "duration_seconds": 2259,
-    "path": "channels/greg-isenberg/2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.md",
-    "structured_path": "channels/greg-isenberg/2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.structured.md",
-    "transcript_path": "channels/greg-isenberg/2026-11-30-open-source-+-ai-is-creating-millionaires-MVUWsJIktdA.transcript.md"
-  },
-  {
-    "id": "q8RMcxsaMeY",
-    "video_id": "q8RMcxsaMeY",
-    "title": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
-    "channel": "硅谷101",
-    "published": "2026-11-30",
-    "source_url": "https://www.youtube.com/watch?v=q8RMcxsaMeY",
-    "notion_url": "",
-    "tags": [
-      "AI数学",
-      "Lean形式化验证",
-      "黎曼猜想",
-      "数学哲学",
-      "AI推理"
-    ],
-    "rating": 4,
-    "language": "中文",
-    "word_count": 22762,
-    "duration": "1:47:57",
-    "duration_seconds": 6477,
-    "path": "channels/硅谷101/2026-11-30-e262-claude证明黎曼猜想背后-ai数学、lean验证、与数学研究之美-q8RMcxsaMeY.md",
-    "structured_path": "channels/硅谷101/2026-11-30-e262-claude证明黎曼猜想背后-ai数学、lean验证、与数学研究之美-q8RMcxsaMeY.structured.md",
-    "transcript_path": "channels/硅谷101/2026-11-30-e262-claude证明黎曼猜想背后-ai数学、lean验证、与数学研究之美-q8RMcxsaMeY.transcript.md"
-  },
-  {
-    "id": "UkFAmZdftcw",
-    "video_id": "UkFAmZdftcw",
-    "title": "Domu is AI that Negotiates",
-    "channel": "Y Combinator",
-    "published": "2026-11-30",
-    "source_url": "https://www.youtube.com/watch?v=UkFAmZdftcw",
-    "notion_url": "",
-    "tags": [
-      "AI代理",
-      "金融科技",
-      "催收科技",
-      "YC创业",
-      "对话式AI"
-    ],
-    "rating": 4,
-    "language": "英文",
-    "word_count": 11081,
-    "duration": "11:10",
-    "duration_seconds": 670,
-    "path": "channels/y-combinator/2026-11-30-domu-is-ai-that-negotiates-UkFAmZdftcw.md",
-    "structured_path": "channels/y-combinator/2026-11-30-domu-is-ai-that-negotiates-UkFAmZdftcw.structured.md",
-    "transcript_path": "channels/y-combinator/2026-11-30-domu-is-ai-that-negotiates-UkFAmZdftcw.transcript.md"
   }
 ]

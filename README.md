@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-![Notes](https://img.shields.io/badge/notes-1109-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
+![Notes](https://img.shields.io/badge/notes-1112-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
 
 一个面向 AI 从业者、产品经理、研究者和独立开发者的 AI 长播客 / YouTube 深度笔记开放资料库。
 
@@ -12,13 +12,13 @@
 
 | 指标 | 数量 |
 | --- | ---: |
-| 笔记 | 1109 |
+| 笔记 | 1112 |
 | 频道 / 播客 | 16 |
-| 结构化文稿 | 782 |
-| 原始文稿 | 1069 |
+| 结构化文稿 | 785 |
+| 原始文稿 | 1072 |
 | 最早来源日期 | 2016-10-07 |
-| 最新来源日期 | 2026-12-15 |
-| 仓库更新日期 | 2026-12-16 |
+| 最新来源日期 | 2026-12-17 |
+| 仓库更新日期 | 2026-12-17 |
 
 ## 适合谁
 
@@ -56,11 +56,11 @@
 - 2026-12-14 · [Reid Hoffman on How AI Will Reach the Rest of the Economy](channels/a16z/2026-12-14-reid-hoffman-on-how-ai-will-reach-the-rest-of-the-economy--UcrbIE1Mu0.md)
 - 2026-12-11 · [The Two Things That Changed in AI This Year](channels/a16z/2026-12-11-the-two-things-that-changed-in-ai-this-year-RN0RgOeBXNE.md)
 
-### [Latent Space](channels/latent-space/README.md) · 134 篇
+### [Latent Space](channels/latent-space/README.md) · 135 篇
 
+- 2026-12-17 · [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](channels/latent-space/2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.md)
 - 2026-12-15 · [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](channels/latent-space/2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-—-alex-shaw,-manifest-RCHv_id4yJU.md)
 - 2026-12-13 · [⚡ How Silicon Valley Fakes Its Numbers — Jessy Huang](channels/latent-space/2026-12-13-⚡-how-silicon-valley-fakes-its-numbers-—-jessy-huang-c6005rsvdAg.md)
-- 2026-12-10 · [Inside Lovable: Engineering the $13B Vibe Coding Machine](channels/latent-space/2026-12-10-inside-lovable-engineering-the-$13b-vibe-coding-machine-BSh9_j5MtOA.md)
 
 ### [Riley Brown](channels/riley-brown/README.md) · 102 篇
 
@@ -68,11 +68,11 @@
 - 2026-12-10 · [I Got Claude, Codex, and Gemini to Work Together](channels/riley-brown/2026-12-10-i-got-claude,-codex,-and-gemini-to-work-together--5qp6Z8sEGM.md)
 - 2026-12-09 · [Gemini 4 Neon Changed His Company in a Week](channels/riley-brown/2026-12-09-gemini-4-neon-changed-his-company-in-a-week-VwKJVavqmqA.md)
 
-### [Greg Isenberg](channels/greg-isenberg/README.md) · 99 篇
+### [Greg Isenberg](channels/greg-isenberg/README.md) · 101 篇
 
+- 2026-12-16 · [Self-Running AI Businesses Are Here with Grok Bot](channels/greg-isenberg/2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.md)
+- 2026-12-16 · [14 Days of Skydive in 18 Minutes (VERDICT)](channels/greg-isenberg/2026-12-16-14-days-of-skydive-in-18-minutes-(verdict)-7H-_TUMqiQA.md)
 - 2026-12-12 · [GPT-6.3 Astra: How I’d Make Money With It](channels/greg-isenberg/2026-12-12-gpt-6.3-astra-how-i’d-make-money-with-it-Y5j_E1g_5r8.md)
-- 2026-12-09 · [Build a 1-Person Business with AI Agents](channels/greg-isenberg/2026-12-09-build-a-1-person-business-with-ai-agents-oYPrhYiPaMY.md)
-- 2026-12-07 · [How to go viral (without getting lucky)](channels/greg-isenberg/2026-12-07-how-to-go-viral-(without-getting-lucky)-_EoL9DN3Bx8.md)
 
 ### [Lenny's Podcast](channels/lenny's-podcast/README.md) · 73 篇
 
@@ -93,6 +93,15 @@
 - 2026-11-13 · ["Xia" | A 6-Hour Interview with Soulframe Liang, Producer of Phantom Blade Zero](channels/张晓珺/2026-11-13-xia-a-6-hour-interview-with-soulframe-liang,-producer-of-phantom-blade-zero-4roDSFRJ1Aw.md)
 
 ## 最新更新
+
+### 2026-12-17
+
+- [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](channels/latent-space/2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.md) · Latent Space
+
+### 2026-12-16
+
+- [Self-Running AI Businesses Are Here with Grok Bot](channels/greg-isenberg/2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.md) · Greg Isenberg
+- [14 Days of Skydive in 18 Minutes (VERDICT)](channels/greg-isenberg/2026-12-16-14-days-of-skydive-in-18-minutes-(verdict)-7H-_TUMqiQA.md) · Greg Isenberg
 
 ### 2026-12-15
 
@@ -129,12 +138,6 @@
 ### 2026-12-09
 
 - [Gemini 4 Neon Changed His Company in a Week](channels/riley-brown/2026-12-09-gemini-4-neon-changed-his-company-in-a-week-VwKJVavqmqA.md) · Riley Brown
-- [Formal: Building The Security Layer For AI Agents](channels/y-combinator/2026-12-09-formal-building-the-security-layer-for-ai-agents-wdxQsiol1Os.md) · Y Combinator
-- [Build a 1-Person Business with AI Agents](channels/greg-isenberg/2026-12-09-build-a-1-person-business-with-ai-agents-oYPrhYiPaMY.md) · Greg Isenberg
-
-### 2026-12-08
-
-- [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](channels/latent-space/2026-12-08-⚡️-the-state-of-agentic-commerce-—-jan-čurn,-ceo-of-apify-RgKcyG61-3Y.md) · Latent Space
 
 ## 数据与自动更新
 
