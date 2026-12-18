@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-![Notes](https://img.shields.io/badge/notes-1112-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
+![Notes](https://img.shields.io/badge/notes-1116-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
 
 一个面向 AI 从业者、产品经理、研究者和独立开发者的 AI 长播客 / YouTube 深度笔记开放资料库。
 
@@ -12,13 +12,13 @@
 
 | 指标 | 数量 |
 | --- | ---: |
-| 笔记 | 1112 |
+| 笔记 | 1116 |
 | 频道 / 播客 | 16 |
-| 结构化文稿 | 785 |
-| 原始文稿 | 1072 |
+| 结构化文稿 | 789 |
+| 原始文稿 | 1076 |
 | 最早来源日期 | 2016-10-07 |
 | 最新来源日期 | 2026-12-17 |
-| 仓库更新日期 | 2026-12-17 |
+| 仓库更新日期 | 2026-12-18 |
 
 ## 适合谁
 
@@ -50,23 +50,23 @@
 - 2026-04-25 · [AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理](channels/李弘毅/2026-04-25-ai-能自我修正嗎-從-decoding、workflow-到-reasoning-的技術發展整理-m3i2mk5hs8U.md)
 - 2026-04-12 · [Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導](channels/李弘毅/2026-04-12-harness-engineering-有時候語言模型不是不夠聰明,只是沒有人類好好引導-R6fZR_9kmIw.md)
 
-### [a16z](channels/a16z/README.md) · 137 篇
+### [a16z](channels/a16z/README.md) · 138 篇
 
+- 2026-12-17 · [Why Venture Capital May Still Be Too Small](channels/a16z/2026-12-17-why-venture-capital-may-still-be-too-small-3lLpaKWWtYQ.md)
 - 2026-12-15 · [Alan Waxman on Power, Chips, and the Capital Behind the AI Boom](channels/a16z/2026-12-15-alan-waxman-on-power,-chips,-and-the-capital-behind-the-ai-boom-1VSE7szTivg.md)
 - 2026-12-14 · [Reid Hoffman on How AI Will Reach the Rest of the Economy](channels/a16z/2026-12-14-reid-hoffman-on-how-ai-will-reach-the-rest-of-the-economy--UcrbIE1Mu0.md)
-- 2026-12-11 · [The Two Things That Changed in AI This Year](channels/a16z/2026-12-11-the-two-things-that-changed-in-ai-this-year-RN0RgOeBXNE.md)
 
-### [Latent Space](channels/latent-space/README.md) · 135 篇
+### [Latent Space](channels/latent-space/README.md) · 136 篇
 
 - 2026-12-17 · [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](channels/latent-space/2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.md)
+- 2026-12-17 · [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](channels/latent-space/2026-12-17-the-state-of-agent-engineering-—-harrison-chase-&-julia-schottenstein,-langchain-SX1e13JPYvA.md)
 - 2026-12-15 · [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](channels/latent-space/2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-—-alex-shaw,-manifest-RCHv_id4yJU.md)
-- 2026-12-13 · [⚡ How Silicon Valley Fakes Its Numbers — Jessy Huang](channels/latent-space/2026-12-13-⚡-how-silicon-valley-fakes-its-numbers-—-jessy-huang-c6005rsvdAg.md)
 
-### [Riley Brown](channels/riley-brown/README.md) · 102 篇
+### [Riley Brown](channels/riley-brown/README.md) · 103 篇
 
+- 2026-12-17 · [GPT-6.3 Astra FINALLY Solved Video Editing...](channels/riley-brown/2026-12-17-gpt-6.3-astra-finally-solved-video-editing-uKhoC9S5zMs.md)
 - 2026-12-12 · [I Spent 100 Hours Using GPT-6.3 Astra (This is AGI)](channels/riley-brown/2026-12-12-i-spent-100-hours-using-gpt-6.3-astra-(this-is-agi)--V4VI0UIfO0.md)
 - 2026-12-10 · [I Got Claude, Codex, and Gemini to Work Together](channels/riley-brown/2026-12-10-i-got-claude,-codex,-and-gemini-to-work-together--5qp6Z8sEGM.md)
-- 2026-12-09 · [Gemini 4 Neon Changed His Company in a Week](channels/riley-brown/2026-12-09-gemini-4-neon-changed-his-company-in-a-week-VwKJVavqmqA.md)
 
 ### [Greg Isenberg](channels/greg-isenberg/README.md) · 101 篇
 
@@ -97,6 +97,10 @@
 ### 2026-12-17
 
 - [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](channels/latent-space/2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.md) · Latent Space
+- [Why Venture Capital May Still Be Too Small](channels/a16z/2026-12-17-why-venture-capital-may-still-be-too-small-3lLpaKWWtYQ.md) · a16z
+- [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](channels/latent-space/2026-12-17-the-state-of-agent-engineering-—-harrison-chase-&-julia-schottenstein,-langchain-SX1e13JPYvA.md) · Latent Space
+- [GPT-6.3 Astra FINALLY Solved Video Editing...](channels/riley-brown/2026-12-17-gpt-6.3-astra-finally-solved-video-editing-uKhoC9S5zMs.md) · Riley Brown
+- [Astra-6.3, Model 7, and Hyper-Acceleration](channels/ai-explained/2026-12-17-astra-6.3,-model-7,-and-hyper-acceleration-7GZkLqD6qJg.md) · AI Explained
 
 ### 2026-12-16
 
@@ -131,13 +135,6 @@
 ### 2026-12-10
 
 - [Why AI Labs Could Become Drug Companies](channels/a16z/2026-12-10-why-ai-labs-could-become-drug-companies-MlasZDbo5YQ.md) · a16z
-- [Inside Lovable: Engineering the $13B Vibe Coding Machine](channels/latent-space/2026-12-10-inside-lovable-engineering-the-$13b-vibe-coding-machine-BSh9_j5MtOA.md) · Latent Space
-- [I Got Claude, Codex, and Gemini to Work Together](channels/riley-brown/2026-12-10-i-got-claude,-codex,-and-gemini-to-work-together--5qp6Z8sEGM.md) · Riley Brown
-- [How Clay Builds GTM Agents — Jeff Barg, Head of AI](channels/latent-space/2026-12-10-how-clay-builds-gtm-agents-—-jeff-barg,-head-of-ai-qjPcaZf_plo.md) · Latent Space
-
-### 2026-12-09
-
-- [Gemini 4 Neon Changed His Company in a Week](channels/riley-brown/2026-12-09-gemini-4-neon-changed-his-company-in-a-week-VwKJVavqmqA.md) · Riley Brown
 
 ## 数据与自动更新
 

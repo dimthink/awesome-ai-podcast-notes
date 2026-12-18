@@ -1,9 +1,10 @@
 # a16z
 
-137 notes in this channel.
+138 notes in this channel.
 
-本频道共 137 篇。
+本频道共 138 篇。
 
+- 2026-12-17 · [Why Venture Capital May Still Be Too Small](2026-12-17-why-venture-capital-may-still-be-too-small-3lLpaKWWtYQ.md)
 - 2026-12-15 · [Alan Waxman on Power, Chips, and the Capital Behind the AI Boom](2026-12-15-alan-waxman-on-power,-chips,-and-the-capital-behind-the-ai-boom-1VSE7szTivg.md)
 - 2026-12-14 · [Reid Hoffman on How AI Will Reach the Rest of the Economy](2026-12-14-reid-hoffman-on-how-ai-will-reach-the-rest-of-the-economy--UcrbIE1Mu0.md)
 - 2026-12-11 · [The Two Things That Changed in AI This Year](2026-12-11-the-two-things-that-changed-in-ai-this-year-RN0RgOeBXNE.md)

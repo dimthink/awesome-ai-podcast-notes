@@ -1,9 +1,10 @@
 # AI Explained
 
-38 notes in this channel.
+39 notes in this channel.
 
-本频道共 38 篇。
+本频道共 39 篇。
 
+- 2026-12-17 · [Astra-6.3, Model 7, and Hyper-Acceleration](2026-12-17-astra-6.3,-model-7,-and-hyper-acceleration-7GZkLqD6qJg.md)
 - 2026-12-07 · [The NSA Steps In, as US Govt Grasps Seriousness of AI](2026-12-07-the-nsa-steps-in,-as-us-govt-grasps-seriousness-of-ai-S402tNrNeg4.md)
 - 2026-11-19 · [Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger Story](2026-11-19-anthropic-ipos,-gpt-6.2-astra-arrives,-but-there’s-a-bigger-story-KGA7B_c_S4s.md)
 - 2026-11-10 · [Fable 5.2: The Self-Improvement Loop Keeps Loopin’ … (plus Gemini Carbon)](2026-11-10-fable-5.2-the-self-improvement-loop-keeps-loopin’-...-(plus-gemini-carbon)-583ThJIqQ7k.md)

@@ -1,10 +1,11 @@
 # Latent Space
 
-135 notes in this channel.
+136 notes in this channel.
 
-本频道共 135 篇。
+本频道共 136 篇。
 
 - 2026-12-17 · [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.md)
+- 2026-12-17 · [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](2026-12-17-the-state-of-agent-engineering-—-harrison-chase-&-julia-schottenstein,-langchain-SX1e13JPYvA.md)
 - 2026-12-15 · [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-—-alex-shaw,-manifest-RCHv_id4yJU.md)
 - 2026-12-13 · [⚡ How Silicon Valley Fakes Its Numbers — Jessy Huang](2026-12-13-⚡-how-silicon-valley-fakes-its-numbers-—-jessy-huang-c6005rsvdAg.md)
 - 2026-12-10 · [Inside Lovable: Engineering the $13B Vibe Coding Machine](2026-12-10-inside-lovable-engineering-the-$13b-vibe-coding-machine-BSh9_j5MtOA.md)

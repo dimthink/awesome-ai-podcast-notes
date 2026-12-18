@@ -1,9 +1,10 @@
 # Riley Brown
 
-102 notes in this channel.
+103 notes in this channel.
 
-本频道共 102 篇。
+本频道共 103 篇。
 
+- 2026-12-17 · [GPT-6.3 Astra FINALLY Solved Video Editing...](2026-12-17-gpt-6.3-astra-finally-solved-video-editing-uKhoC9S5zMs.md)
 - 2026-12-12 · [I Spent 100 Hours Using GPT-6.3 Astra (This is AGI)](2026-12-12-i-spent-100-hours-using-gpt-6.3-astra-(this-is-agi)--V4VI0UIfO0.md)
 - 2026-12-10 · [I Got Claude, Codex, and Gemini to Work Together](2026-12-10-i-got-claude,-codex,-and-gemini-to-work-together--5qp6Z8sEGM.md)
 - 2026-12-09 · [Gemini 4 Neon Changed His Company in a Week](2026-12-09-gemini-4-neon-changed-his-company-in-a-week-VwKJVavqmqA.md)
