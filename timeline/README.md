@@ -6,6 +6,16 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
+## [2026-12-19](2026/12/2026-12-19.md) · 2 篇
+
+- [AI Is About to Go Insane (6 Predictions for 2027)](../channels/riley-brown/2026-12-19-ai-is-about-to-go-insane-(6-predictions-for-2027)-Uw8L2R6Mrbo.md) · Riley Brown
+- [Why Airtable’s Founder Is Back at YC After a $1B Exit](../channels/y-combinator/2026-12-19-why-airtable’s-founder-is-back-at-yc-after-a-$1b-exit-Al3Qfuib04I.md) · Y Combinator
+
+## [2026-12-18](2026/12/2026-12-18.md) · 2 篇
+
+- [Grok Bot is scary good at marketing](../channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md) · Greg Isenberg
+- [Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes](../channels/latent-space/2026-12-18-would-you-send-an-ai-agent-to-a-meeting-in-your-place-—-atlassian-ceo-mike-cannon-brookes-5AC_gIAjrtg.md) · Latent Space
+
 ## [2026-12-17](2026/12/2026-12-17.md) · 5 篇
 
 - [Astra-6.3, Model 7, and Hyper-Acceleration](../channels/ai-explained/2026-12-17-astra-6.3,-model-7,-and-hyper-acceleration-7GZkLqD6qJg.md) · AI Explained

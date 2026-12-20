@@ -1,9 +1,10 @@
 # Latent Space
 
-136 notes in this channel.
+137 notes in this channel.
 
-本频道共 136 篇。
+本频道共 137 篇。
 
+- 2026-12-18 · [Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes](2026-12-18-would-you-send-an-ai-agent-to-a-meeting-in-your-place-—-atlassian-ceo-mike-cannon-brookes-5AC_gIAjrtg.md)
 - 2026-12-17 · [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.md)
 - 2026-12-17 · [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](2026-12-17-the-state-of-agent-engineering-—-harrison-chase-&-julia-schottenstein,-langchain-SX1e13JPYvA.md)
 - 2026-12-15 · [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-—-alex-shaw,-manifest-RCHv_id4yJU.md)

@@ -1,9 +1,10 @@
 # Riley Brown
 
-103 notes in this channel.
+104 notes in this channel.
 
-本频道共 103 篇。
+本频道共 104 篇。
 
+- 2026-12-19 · [AI Is About to Go Insane (6 Predictions for 2027)](2026-12-19-ai-is-about-to-go-insane-(6-predictions-for-2027)-Uw8L2R6Mrbo.md)
 - 2026-12-17 · [GPT-6.3 Astra FINALLY Solved Video Editing...](2026-12-17-gpt-6.3-astra-finally-solved-video-editing-uKhoC9S5zMs.md)
 - 2026-12-12 · [I Spent 100 Hours Using GPT-6.3 Astra (This is AGI)](2026-12-12-i-spent-100-hours-using-gpt-6.3-astra-(this-is-agi)--V4VI0UIfO0.md)
 - 2026-12-10 · [I Got Claude, Codex, and Gemini to Work Together](2026-12-10-i-got-claude,-codex,-and-gemini-to-work-together--5qp6Z8sEGM.md)
