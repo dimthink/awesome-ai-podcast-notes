@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-![Notes](https://img.shields.io/badge/notes-1120-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
+![Notes](https://img.shields.io/badge/notes-1124-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
 
 一个面向 AI 从业者、产品经理、研究者和独立开发者的 AI 长播客 / YouTube 深度笔记开放资料库。
 
@@ -12,13 +12,13 @@
 
 | 指标 | 数量 |
 | --- | ---: |
-| 笔记 | 1120 |
+| 笔记 | 1124 |
 | 频道 / 播客 | 16 |
-| 结构化文稿 | 793 |
-| 原始文稿 | 1080 |
+| 结构化文稿 | 797 |
+| 原始文稿 | 1084 |
 | 最早来源日期 | 2016-10-07 |
-| 最新来源日期 | 2026-12-19 |
-| 仓库更新日期 | 2026-12-20 |
+| 最新来源日期 | 2026-12-21 |
+| 仓库更新日期 | 2026-12-21 |
 
 ## 适合谁
 
@@ -50,11 +50,11 @@
 - 2026-04-25 · [AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理](channels/李弘毅/2026-04-25-ai-能自我修正嗎-從-decoding、workflow-到-reasoning-的技術發展整理-m3i2mk5hs8U.md)
 - 2026-04-12 · [Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導](channels/李弘毅/2026-04-12-harness-engineering-有時候語言模型不是不夠聰明,只是沒有人類好好引導-R6fZR_9kmIw.md)
 
-### [a16z](channels/a16z/README.md) · 138 篇
+### [a16z](channels/a16z/README.md) · 140 篇
 
+- 2026-12-18 · [Blue Owl’s CEO on Where the Trillions to Build AI Will Come From](channels/a16z/2026-12-18-blue-owl’s-ceo-on-where-the-trillions-to-build-ai-will-come-from-TBuAG_EuwH4.md)
 - 2026-12-17 · [Why Venture Capital May Still Be Too Small](channels/a16z/2026-12-17-why-venture-capital-may-still-be-too-small-3lLpaKWWtYQ.md)
-- 2026-12-15 · [Alan Waxman on Power, Chips, and the Capital Behind the AI Boom](channels/a16z/2026-12-15-alan-waxman-on-power,-chips,-and-the-capital-behind-the-ai-boom-1VSE7szTivg.md)
-- 2026-12-14 · [Reid Hoffman on How AI Will Reach the Rest of the Economy](channels/a16z/2026-12-14-reid-hoffman-on-how-ai-will-reach-the-rest-of-the-economy--UcrbIE1Mu0.md)
+- 2026-12-16 · [Where 11 a16z Investors See the Biggest Opportunities in AI](channels/a16z/2026-12-16-where-11-a16z-investors-see-the-biggest-opportunities-in-ai-GYrXuzZLoP4.md)
 
 ### [Latent Space](channels/latent-space/README.md) · 137 篇
 
@@ -68,7 +68,7 @@
 - 2026-12-17 · [GPT-6.3 Astra FINALLY Solved Video Editing...](channels/riley-brown/2026-12-17-gpt-6.3-astra-finally-solved-video-editing-uKhoC9S5zMs.md)
 - 2026-12-12 · [I Spent 100 Hours Using GPT-6.3 Astra (This is AGI)](channels/riley-brown/2026-12-12-i-spent-100-hours-using-gpt-6.3-astra-(this-is-agi)--V4VI0UIfO0.md)
 
-### [Greg Isenberg](channels/greg-isenberg/README.md) · 102 篇
+### [Greg Isenberg](channels/greg-isenberg/README.md) · 103 篇
 
 - 2026-12-18 · [Grok Bot is scary good at marketing](channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md)
 - 2026-12-16 · [Self-Running AI Businesses Are Here with Grok Bot](channels/greg-isenberg/2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.md)
@@ -86,13 +86,17 @@
 - 2026-12-09 · [Formal: Building The Security Layer For AI Agents](channels/y-combinator/2026-12-09-formal-building-the-security-layer-for-ai-agents-wdxQsiol1Os.md)
 - 2026-12-08 · [The AI Helping America’s Biggest Homebuilders Build Faster](channels/y-combinator/2026-12-08-the-ai-helping-america’s-biggest-homebuilders-build-faster-GIVoUb5nvVI.md)
 
-### [张晓珺](channels/张晓珺/README.md) · 50 篇
+### [硅谷101](channels/硅谷101/README.md) · 51 篇
 
-- 2026-12-11 · [Junyuan Qi/Today AI: Racing, the Rise of Personal AI Agents, and a New Network](channels/张晓珺/2026-12-11-junyuan-qi-today-ai-racing,-the-rise-of-personal-ai-agents,-and-a-new-network-97336cNvnwQ.md)
-- 2026-11-30 · [Yu Deng: Will You Be the Last “Purely Human” Fields Medalist? “I'm Afraid So.”](channels/张晓珺/2026-11-30-yu-deng-will-you-be-the-last-“purely-human”-fields-medalist-“i'm-afraid-so.”-WYq7e40YvRQ.md)
-- 2026-11-13 · ["Xia" | A 6-Hour Interview with Soulframe Liang, Producer of Phantom Blade Zero](channels/张晓珺/2026-11-13-xia-a-6-hour-interview-with-soulframe-liang,-producer-of-phantom-blade-zero-4roDSFRJ1Aw.md)
+- 2026-12-21 · [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.md)
+- 2026-12-08 · [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](channels/硅谷101/2026-12-08-e264-密码破译、模型成精、操控人类,聊聊ai安全与人机共存的未来-0JDvKMRKRaM.md)
+- 2026-12-02 · [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](channels/硅谷101/2026-12-02-e263-数据成为ai投资新焦点-数据库如何被agent重做-对话oceanbase-cto-杨传辉--sd5uRJ3Gv4.md)
 
 ## 最新更新
+
+### 2026-12-21
+
+- [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.md) · 硅谷101
 
 ### 2026-12-19
 
@@ -103,6 +107,7 @@
 
 - [Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes](channels/latent-space/2026-12-18-would-you-send-an-ai-agent-to-a-meeting-in-your-place-—-atlassian-ceo-mike-cannon-brookes-5AC_gIAjrtg.md) · Latent Space
 - [Grok Bot is scary good at marketing](channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md) · Greg Isenberg
+- [Blue Owl’s CEO on Where the Trillions to Build AI Will Come From](channels/a16z/2026-12-18-blue-owl’s-ceo-on-where-the-trillions-to-build-ai-will-come-from-TBuAG_EuwH4.md) · a16z
 
 ### 2026-12-17
 
@@ -114,6 +119,7 @@
 
 ### 2026-12-16
 
+- [Where 11 a16z Investors See the Biggest Opportunities in AI](channels/a16z/2026-12-16-where-11-a16z-investors-see-the-biggest-opportunities-in-ai-GYrXuzZLoP4.md) · a16z
 - [Self-Running AI Businesses Are Here with Grok Bot](channels/greg-isenberg/2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.md) · Greg Isenberg
 - [14 Days of Skydive in 18 Minutes (VERDICT)](channels/greg-isenberg/2026-12-16-14-days-of-skydive-in-18-minutes-(verdict)-7H-_TUMqiQA.md) · Greg Isenberg
 
@@ -125,16 +131,7 @@
 
 ### 2026-12-14
 
-- [Reid Hoffman on How AI Will Reach the Rest of the Economy](channels/a16z/2026-12-14-reid-hoffman-on-how-ai-will-reach-the-rest-of-the-economy--UcrbIE1Mu0.md) · a16z
-
-### 2026-12-13
-
-- [⚡ How Silicon Valley Fakes Its Numbers — Jessy Huang](channels/latent-space/2026-12-13-⚡-how-silicon-valley-fakes-its-numbers-—-jessy-huang-c6005rsvdAg.md) · Latent Space
-- [A grounding conversation on what AI is not changing | Jeff Patton](channels/lenny's-podcast/2026-12-13-a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton-asPA1ke_c8c.md) · Lenny's Podcast
-
-### 2026-12-12
-
-- [I Spent 100 Hours Using GPT-6.3 Astra (This is AGI)](channels/riley-brown/2026-12-12-i-spent-100-hours-using-gpt-6.3-astra-(this-is-agi)--V4VI0UIfO0.md) · Riley Brown
+- [Start 1 Person AI Agency in 2027 ($100k/mo+)](channels/greg-isenberg/2026-12-14-start-1-person-ai-agency-in-2027-($100k-mo+)--TKvXpmISKE.md) · Greg Isenberg
 
 ## 数据与自动更新
 

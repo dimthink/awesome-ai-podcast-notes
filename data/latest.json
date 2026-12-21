@@ -1,5 +1,30 @@
 [
   {
+    "id": "mh9vt-T2h9I",
+    "video_id": "mh9vt-T2h9I",
+    "title": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
+    "channel": "硅谷101",
+    "published": "2026-12-21",
+    "source_url": "https://www.youtube.com/watch?v=mh9vt-T2h9I",
+    "notion_url": "",
+    "tags": [
+      "AI",
+      "OpenAI",
+      "Skydive",
+      "机器人",
+      "开源",
+      "视频生成"
+    ],
+    "rating": 4,
+    "language": "中文",
+    "word_count": 15936,
+    "duration": "1:29:59",
+    "duration_seconds": 5399,
+    "path": "channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.md",
+    "structured_path": "channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.structured.md",
+    "transcript_path": "channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.transcript.md"
+  },
+  {
     "id": "Al3Qfuib04I",
     "video_id": "Al3Qfuib04I",
     "title": "Why Airtable’s Founder Is Back at YC After a $1B Exit",
@@ -101,6 +126,33 @@
     "path": "channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md",
     "structured_path": "channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.structured.md",
     "transcript_path": "channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.transcript.md"
+  },
+  {
+    "id": "TBuAG_EuwH4",
+    "video_id": "TBuAG_EuwH4",
+    "title": "Blue Owl’s CEO on Where the Trillions to Build AI Will Come From",
+    "channel": "a16z",
+    "published": "2026-12-18",
+    "source_url": "https://www.youtube.com/watch?v=TBuAG_EuwH4",
+    "notion_url": "",
+    "tags": [
+      "另类资产",
+      "科技金融",
+      "私募信贷",
+      "AI基础设施",
+      "风险投资",
+      "数据中心",
+      "企业家精神",
+      "硅谷与华尔街"
+    ],
+    "rating": 4,
+    "language": "英文",
+    "word_count": 22402,
+    "duration": "49:44",
+    "duration_seconds": 2984,
+    "path": "channels/a16z/2026-12-18-blue-owl’s-ceo-on-where-the-trillions-to-build-ai-will-come-from-TBuAG_EuwH4.md",
+    "structured_path": "channels/a16z/2026-12-18-blue-owl’s-ceo-on-where-the-trillions-to-build-ai-will-come-from-TBuAG_EuwH4.structured.md",
+    "transcript_path": "channels/a16z/2026-12-18-blue-owl’s-ceo-on-where-the-trillions-to-build-ai-will-come-from-TBuAG_EuwH4.transcript.md"
   },
   {
     "id": "2AP6Cdi0Csk",
@@ -223,6 +275,32 @@
     "path": "channels/ai-explained/2026-12-17-astra-6.3,-model-7,-and-hyper-acceleration-7GZkLqD6qJg.md",
     "structured_path": "channels/ai-explained/2026-12-17-astra-6.3,-model-7,-and-hyper-acceleration-7GZkLqD6qJg.structured.md",
     "transcript_path": "channels/ai-explained/2026-12-17-astra-6.3,-model-7,-and-hyper-acceleration-7GZkLqD6qJg.transcript.md"
+  },
+  {
+    "id": "GYrXuzZLoP4",
+    "video_id": "GYrXuzZLoP4",
+    "title": "Where 11 a16z Investors See the Biggest Opportunities in AI",
+    "channel": "a16z",
+    "published": "2026-12-16",
+    "source_url": "https://www.youtube.com/watch?v=GYrXuzZLoP4",
+    "notion_url": "",
+    "tags": [
+      "AI",
+      "硬件制造",
+      "医疗机器人",
+      "安全",
+      "风险投资",
+      "a16z",
+      "生物计算"
+    ],
+    "rating": 4,
+    "language": "英文",
+    "word_count": 26812,
+    "duration": "24:10",
+    "duration_seconds": 1450,
+    "path": "channels/a16z/2026-12-16-where-11-a16z-investors-see-the-biggest-opportunities-in-ai-GYrXuzZLoP4.md",
+    "structured_path": "channels/a16z/2026-12-16-where-11-a16z-investors-see-the-biggest-opportunities-in-ai-GYrXuzZLoP4.structured.md",
+    "transcript_path": "channels/a16z/2026-12-16-where-11-a16z-investors-see-the-biggest-opportunities-in-ai-GYrXuzZLoP4.transcript.md"
   },
   {
     "id": "14dHmsTnBpk",
@@ -348,6 +426,30 @@
     "path": "channels/a16z/2026-12-15-alan-waxman-on-power,-chips,-and-the-capital-behind-the-ai-boom-1VSE7szTivg.md",
     "structured_path": "channels/a16z/2026-12-15-alan-waxman-on-power,-chips,-and-the-capital-behind-the-ai-boom-1VSE7szTivg.structured.md",
     "transcript_path": "channels/a16z/2026-12-15-alan-waxman-on-power,-chips,-and-the-capital-behind-the-ai-boom-1VSE7szTivg.transcript.md"
+  },
+  {
+    "id": "-TKvXpmISKE",
+    "video_id": "-TKvXpmISKE",
+    "title": "Start 1 Person AI Agency in 2027 ($100k/mo+)",
+    "channel": "Greg Isenberg",
+    "published": "2026-12-14",
+    "source_url": "https://www.youtube.com/watch?v=-TKvXpmISKE",
+    "notion_url": "",
+    "tags": [
+      "AI 创业",
+      "AI 代理",
+      "商业模式",
+      "服务软件",
+      "代理机构"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 19245,
+    "duration": "1:10:16",
+    "duration_seconds": 4216,
+    "path": "channels/greg-isenberg/2026-12-14-start-1-person-ai-agency-in-2027-($100k-mo+)--TKvXpmISKE.md",
+    "structured_path": "channels/greg-isenberg/2026-12-14-start-1-person-ai-agency-in-2027-($100k-mo+)--TKvXpmISKE.structured.md",
+    "transcript_path": "channels/greg-isenberg/2026-12-14-start-1-person-ai-agency-in-2027-($100k-mo+)--TKvXpmISKE.transcript.md"
   },
   {
     "id": "-UcrbIE1Mu0",
@@ -1170,103 +1272,5 @@
     "path": "channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.md",
     "structured_path": "channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.structured.md",
     "transcript_path": "channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.transcript.md"
-  },
-  {
-    "id": "2q3hhDDmgpQ",
-    "video_id": "2q3hhDDmgpQ",
-    "title": "Why ChatGPT and Claude Still Don’t Write Like Humans",
-    "channel": "a16z",
-    "published": "2026-12-03",
-    "source_url": "https://www.youtube.com/watch?v=2q3hhDDmgpQ",
-    "notion_url": "",
-    "tags": [
-      "AI检测",
-      "内容创作",
-      "写作",
-      "互联网治理",
-      "LLM"
-    ],
-    "rating": 4,
-    "language": "英文",
-    "word_count": 17152,
-    "duration": "50:44",
-    "duration_seconds": 3044,
-    "path": "channels/a16z/2026-12-03-why-chatgpt-and-claude-still-don’t-write-like-humans-2q3hhDDmgpQ.md",
-    "structured_path": "channels/a16z/2026-12-03-why-chatgpt-and-claude-still-don’t-write-like-humans-2q3hhDDmgpQ.structured.md",
-    "transcript_path": "channels/a16z/2026-12-03-why-chatgpt-and-claude-still-don’t-write-like-humans-2q3hhDDmgpQ.transcript.md"
-  },
-  {
-    "id": "fEq_UxAnMVg",
-    "video_id": "fEq_UxAnMVg",
-    "title": "Voice AI is getting too good",
-    "channel": "Greg Isenberg",
-    "published": "2026-12-03",
-    "source_url": "https://www.youtube.com/watch?v=fEq_UxAnMVg",
-    "notion_url": "",
-    "tags": [
-      "Voice AI",
-      "语音代理",
-      "创业机会",
-      "AI技术栈",
-      "商业自动化"
-    ],
-    "rating": 5,
-    "language": "英文",
-    "word_count": 29839,
-    "duration": "46:34",
-    "duration_seconds": 2794,
-    "path": "channels/greg-isenberg/2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.md",
-    "structured_path": "channels/greg-isenberg/2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.structured.md",
-    "transcript_path": "channels/greg-isenberg/2026-12-03-voice-ai-is-getting-too-good-fEq_UxAnMVg.transcript.md"
-  },
-  {
-    "id": "d9DXwtHdqgw",
-    "video_id": "d9DXwtHdqgw",
-    "title": "The New ChatGPT App Is WAY More Powerful Than You Think",
-    "channel": "Riley Brown",
-    "published": "2026-12-03",
-    "source_url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-    "notion_url": "",
-    "tags": [
-      "ChatGPT",
-      "AI代理",
-      "Dots",
-      "Codex",
-      "语音优先",
-      "任务自动化"
-    ],
-    "rating": 4,
-    "language": "英文",
-    "word_count": 17756,
-    "duration": "16:41",
-    "duration_seconds": 1001,
-    "path": "channels/riley-brown/2026-12-03-the-new-chatgpt-app-is-way-more-powerful-than-you-think-d9DXwtHdqgw.md",
-    "structured_path": "channels/riley-brown/2026-12-03-the-new-chatgpt-app-is-way-more-powerful-than-you-think-d9DXwtHdqgw.structured.md",
-    "transcript_path": "channels/riley-brown/2026-12-03-the-new-chatgpt-app-is-way-more-powerful-than-you-think-d9DXwtHdqgw.transcript.md"
-  },
-  {
-    "id": "gSTyxlbpNtQ",
-    "video_id": "gSTyxlbpNtQ",
-    "title": "What's the Actual Plan to Control Superintelligence? – Paul Christiano",
-    "channel": "Dwarkesh Patel",
-    "published": "2026-12-02",
-    "source_url": "https://www.youtube.com/watch?v=gSTyxlbpNtQ",
-    "notion_url": "",
-    "tags": [
-      "AI安全",
-      "超级智能",
-      "对齐问题",
-      "Paul Christiano",
-      "AI风险",
-      "技术治理"
-    ],
-    "rating": 5,
-    "language": "英文",
-    "word_count": 8952,
-    "duration": "10:45",
-    "duration_seconds": 645,
-    "path": "channels/dwarkesh-patel/2026-12-02-what's-the-actual-plan-to-control-superintelligence-–-paul-christiano-gSTyxlbpNtQ.md",
-    "structured_path": "channels/dwarkesh-patel/2026-12-02-what's-the-actual-plan-to-control-superintelligence-–-paul-christiano-gSTyxlbpNtQ.structured.md",
-    "transcript_path": "channels/dwarkesh-patel/2026-12-02-what's-the-actual-plan-to-control-superintelligence-–-paul-christiano-gSTyxlbpNtQ.transcript.md"
   }
 ]

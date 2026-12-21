@@ -1,5 +1,30 @@
 [
   {
+    "id": "mh9vt-T2h9I",
+    "video_id": "mh9vt-T2h9I",
+    "title": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
+    "channel": "硅谷101",
+    "published": "2026-12-21",
+    "source_url": "https://www.youtube.com/watch?v=mh9vt-T2h9I",
+    "notion_url": "",
+    "tags": [
+      "AI",
+      "OpenAI",
+      "Skydive",
+      "机器人",
+      "开源",
+      "视频生成"
+    ],
+    "rating": 4,
+    "language": "中文",
+    "word_count": 15936,
+    "duration": "1:29:59",
+    "duration_seconds": 5399,
+    "path": "channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.md",
+    "structured_path": "channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.structured.md",
+    "transcript_path": "channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.transcript.md"
+  },
+  {
     "id": "Al3Qfuib04I",
     "video_id": "Al3Qfuib04I",
     "title": "Why Airtable’s Founder Is Back at YC After a $1B Exit",
@@ -101,6 +126,33 @@
     "path": "channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md",
     "structured_path": "channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.structured.md",
     "transcript_path": "channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.transcript.md"
+  },
+  {
+    "id": "TBuAG_EuwH4",
+    "video_id": "TBuAG_EuwH4",
+    "title": "Blue Owl’s CEO on Where the Trillions to Build AI Will Come From",
+    "channel": "a16z",
+    "published": "2026-12-18",
+    "source_url": "https://www.youtube.com/watch?v=TBuAG_EuwH4",
+    "notion_url": "",
+    "tags": [
+      "另类资产",
+      "科技金融",
+      "私募信贷",
+      "AI基础设施",
+      "风险投资",
+      "数据中心",
+      "企业家精神",
+      "硅谷与华尔街"
+    ],
+    "rating": 4,
+    "language": "英文",
+    "word_count": 22402,
+    "duration": "49:44",
+    "duration_seconds": 2984,
+    "path": "channels/a16z/2026-12-18-blue-owl’s-ceo-on-where-the-trillions-to-build-ai-will-come-from-TBuAG_EuwH4.md",
+    "structured_path": "channels/a16z/2026-12-18-blue-owl’s-ceo-on-where-the-trillions-to-build-ai-will-come-from-TBuAG_EuwH4.structured.md",
+    "transcript_path": "channels/a16z/2026-12-18-blue-owl’s-ceo-on-where-the-trillions-to-build-ai-will-come-from-TBuAG_EuwH4.transcript.md"
   },
   {
     "id": "2AP6Cdi0Csk",
@@ -223,6 +275,32 @@
     "path": "channels/ai-explained/2026-12-17-astra-6.3,-model-7,-and-hyper-acceleration-7GZkLqD6qJg.md",
     "structured_path": "channels/ai-explained/2026-12-17-astra-6.3,-model-7,-and-hyper-acceleration-7GZkLqD6qJg.structured.md",
     "transcript_path": "channels/ai-explained/2026-12-17-astra-6.3,-model-7,-and-hyper-acceleration-7GZkLqD6qJg.transcript.md"
+  },
+  {
+    "id": "GYrXuzZLoP4",
+    "video_id": "GYrXuzZLoP4",
+    "title": "Where 11 a16z Investors See the Biggest Opportunities in AI",
+    "channel": "a16z",
+    "published": "2026-12-16",
+    "source_url": "https://www.youtube.com/watch?v=GYrXuzZLoP4",
+    "notion_url": "",
+    "tags": [
+      "AI",
+      "硬件制造",
+      "医疗机器人",
+      "安全",
+      "风险投资",
+      "a16z",
+      "生物计算"
+    ],
+    "rating": 4,
+    "language": "英文",
+    "word_count": 26812,
+    "duration": "24:10",
+    "duration_seconds": 1450,
+    "path": "channels/a16z/2026-12-16-where-11-a16z-investors-see-the-biggest-opportunities-in-ai-GYrXuzZLoP4.md",
+    "structured_path": "channels/a16z/2026-12-16-where-11-a16z-investors-see-the-biggest-opportunities-in-ai-GYrXuzZLoP4.structured.md",
+    "transcript_path": "channels/a16z/2026-12-16-where-11-a16z-investors-see-the-biggest-opportunities-in-ai-GYrXuzZLoP4.transcript.md"
   },
   {
     "id": "14dHmsTnBpk",
@@ -348,6 +426,30 @@
     "path": "channels/a16z/2026-12-15-alan-waxman-on-power,-chips,-and-the-capital-behind-the-ai-boom-1VSE7szTivg.md",
     "structured_path": "channels/a16z/2026-12-15-alan-waxman-on-power,-chips,-and-the-capital-behind-the-ai-boom-1VSE7szTivg.structured.md",
     "transcript_path": "channels/a16z/2026-12-15-alan-waxman-on-power,-chips,-and-the-capital-behind-the-ai-boom-1VSE7szTivg.transcript.md"
+  },
+  {
+    "id": "-TKvXpmISKE",
+    "video_id": "-TKvXpmISKE",
+    "title": "Start 1 Person AI Agency in 2027 ($100k/mo+)",
+    "channel": "Greg Isenberg",
+    "published": "2026-12-14",
+    "source_url": "https://www.youtube.com/watch?v=-TKvXpmISKE",
+    "notion_url": "",
+    "tags": [
+      "AI 创业",
+      "AI 代理",
+      "商业模式",
+      "服务软件",
+      "代理机构"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 19245,
+    "duration": "1:10:16",
+    "duration_seconds": 4216,
+    "path": "channels/greg-isenberg/2026-12-14-start-1-person-ai-agency-in-2027-($100k-mo+)--TKvXpmISKE.md",
+    "structured_path": "channels/greg-isenberg/2026-12-14-start-1-person-ai-agency-in-2027-($100k-mo+)--TKvXpmISKE.structured.md",
+    "transcript_path": "channels/greg-isenberg/2026-12-14-start-1-person-ai-agency-in-2027-($100k-mo+)--TKvXpmISKE.transcript.md"
   },
   {
     "id": "-UcrbIE1Mu0",

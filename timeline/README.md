@@ -6,15 +6,20 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
+## [2026-12-21](2026/12/2026-12-21.md) · 1 篇
+
+- [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](../channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.md) · 硅谷101
+
 ## [2026-12-19](2026/12/2026-12-19.md) · 2 篇
 
 - [AI Is About to Go Insane (6 Predictions for 2027)](../channels/riley-brown/2026-12-19-ai-is-about-to-go-insane-(6-predictions-for-2027)-Uw8L2R6Mrbo.md) · Riley Brown
 - [Why Airtable’s Founder Is Back at YC After a $1B Exit](../channels/y-combinator/2026-12-19-why-airtable’s-founder-is-back-at-yc-after-a-$1b-exit-Al3Qfuib04I.md) · Y Combinator
 
-## [2026-12-18](2026/12/2026-12-18.md) · 2 篇
+## [2026-12-18](2026/12/2026-12-18.md) · 3 篇
 
 - [Grok Bot is scary good at marketing](../channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md) · Greg Isenberg
 - [Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes](../channels/latent-space/2026-12-18-would-you-send-an-ai-agent-to-a-meeting-in-your-place-—-atlassian-ceo-mike-cannon-brookes-5AC_gIAjrtg.md) · Latent Space
+- [Blue Owl’s CEO on Where the Trillions to Build AI Will Come From](../channels/a16z/2026-12-18-blue-owl’s-ceo-on-where-the-trillions-to-build-ai-will-come-from-TBuAG_EuwH4.md) · a16z
 
 ## [2026-12-17](2026/12/2026-12-17.md) · 5 篇
 
@@ -24,10 +29,11 @@ Browse notes by source publish date. Date headings open daily detail pages, and 
 - [GPT-6.3 Astra FINALLY Solved Video Editing...](../channels/riley-brown/2026-12-17-gpt-6.3-astra-finally-solved-video-editing-uKhoC9S5zMs.md) · Riley Brown
 - [Why Venture Capital May Still Be Too Small](../channels/a16z/2026-12-17-why-venture-capital-may-still-be-too-small-3lLpaKWWtYQ.md) · a16z
 
-## [2026-12-16](2026/12/2026-12-16.md) · 2 篇
+## [2026-12-16](2026/12/2026-12-16.md) · 3 篇
 
 - [Self-Running AI Businesses Are Here with Grok Bot](../channels/greg-isenberg/2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.md) · Greg Isenberg
 - [14 Days of Skydive in 18 Minutes (VERDICT)](../channels/greg-isenberg/2026-12-16-14-days-of-skydive-in-18-minutes-(verdict)-7H-_TUMqiQA.md) · Greg Isenberg
+- [Where 11 a16z Investors See the Biggest Opportunities in AI](../channels/a16z/2026-12-16-where-11-a16z-investors-see-the-biggest-opportunities-in-ai-GYrXuzZLoP4.md) · a16z
 
 ## [2026-12-15](2026/12/2026-12-15.md) · 3 篇
 
@@ -35,8 +41,9 @@ Browse notes by source publish date. Date headings open daily detail pages, and 
 - [How on earth does Google keep taking the AI lead?](../channels/lenny's-podcast/2026-12-15-how-on-earth-does-google-keep-taking-the-ai-lead-fWtz2rP38vs.md) · Lenny's Podcast
 - [Alan Waxman on Power, Chips, and the Capital Behind the AI Boom](../channels/a16z/2026-12-15-alan-waxman-on-power,-chips,-and-the-capital-behind-the-ai-boom-1VSE7szTivg.md) · a16z
 
-## [2026-12-14](2026/12/2026-12-14.md) · 1 篇
+## [2026-12-14](2026/12/2026-12-14.md) · 2 篇
 
+- [Start 1 Person AI Agency in 2027 ($100k/mo+)](../channels/greg-isenberg/2026-12-14-start-1-person-ai-agency-in-2027-($100k-mo+)--TKvXpmISKE.md) · Greg Isenberg
 - [Reid Hoffman on How AI Will Reach the Rest of the Economy](../channels/a16z/2026-12-14-reid-hoffman-on-how-ai-will-reach-the-rest-of-the-economy--UcrbIE1Mu0.md) · a16z
 
 ## [2026-12-13](2026/12/2026-12-13.md) · 2 篇

@@ -14,14 +14,14 @@ Good sources are usually:
 ## Current Channel Coverage
 
 - 李弘毅: 253 notes
-- a16z: 138 notes
+- a16z: 140 notes
 - Latent Space: 137 notes
 - Riley Brown: 104 notes
-- Greg Isenberg: 102 notes
+- Greg Isenberg: 103 notes
 - Lenny's Podcast: 73 notes
 - Y Combinator: 66 notes
+- 硅谷101: 51 notes
 - 张晓珺: 50 notes
-- 硅谷101: 50 notes
 - Koji Yang: 43 notes
 - AI Explained: 39 notes
 - Lex Fridman: 33 notes
