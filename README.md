@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-![Notes](https://img.shields.io/badge/notes-1124-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
+![Notes](https://img.shields.io/badge/notes-1126-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
 
 一个面向 AI 从业者、产品经理、研究者和独立开发者的 AI 长播客 / YouTube 深度笔记开放资料库。
 
@@ -12,13 +12,13 @@
 
 | 指标 | 数量 |
 | --- | ---: |
-| 笔记 | 1124 |
+| 笔记 | 1126 |
 | 频道 / 播客 | 16 |
-| 结构化文稿 | 797 |
-| 原始文稿 | 1084 |
+| 结构化文稿 | 799 |
+| 原始文稿 | 1086 |
 | 最早来源日期 | 2016-10-07 |
 | 最新来源日期 | 2026-12-21 |
-| 仓库更新日期 | 2026-12-21 |
+| 仓库更新日期 | 2026-12-22 |
 
 ## 适合谁
 
@@ -56,23 +56,23 @@
 - 2026-12-17 · [Why Venture Capital May Still Be Too Small](channels/a16z/2026-12-17-why-venture-capital-may-still-be-too-small-3lLpaKWWtYQ.md)
 - 2026-12-16 · [Where 11 a16z Investors See the Biggest Opportunities in AI](channels/a16z/2026-12-16-where-11-a16z-investors-see-the-biggest-opportunities-in-ai-GYrXuzZLoP4.md)
 
-### [Latent Space](channels/latent-space/README.md) · 137 篇
+### [Latent Space](channels/latent-space/README.md) · 138 篇
 
+- 2026-12-21 · [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md)
 - 2026-12-18 · [Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes](channels/latent-space/2026-12-18-would-you-send-an-ai-agent-to-a-meeting-in-your-place-—-atlassian-ceo-mike-cannon-brookes-5AC_gIAjrtg.md)
 - 2026-12-17 · [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](channels/latent-space/2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.md)
-- 2026-12-17 · [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](channels/latent-space/2026-12-17-the-state-of-agent-engineering-—-harrison-chase-&-julia-schottenstein,-langchain-SX1e13JPYvA.md)
+
+### [Greg Isenberg](channels/greg-isenberg/README.md) · 104 篇
+
+- 2026-12-21 · [Most Valuable Skill of 2027: Using GitHub + AI Agents](channels/greg-isenberg/2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.md)
+- 2026-12-18 · [Grok Bot is scary good at marketing](channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md)
+- 2026-12-16 · [Self-Running AI Businesses Are Here with Grok Bot](channels/greg-isenberg/2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.md)
 
 ### [Riley Brown](channels/riley-brown/README.md) · 104 篇
 
 - 2026-12-19 · [AI Is About to Go Insane (6 Predictions for 2027)](channels/riley-brown/2026-12-19-ai-is-about-to-go-insane-(6-predictions-for-2027)-Uw8L2R6Mrbo.md)
 - 2026-12-17 · [GPT-6.3 Astra FINALLY Solved Video Editing...](channels/riley-brown/2026-12-17-gpt-6.3-astra-finally-solved-video-editing-uKhoC9S5zMs.md)
 - 2026-12-12 · [I Spent 100 Hours Using GPT-6.3 Astra (This is AGI)](channels/riley-brown/2026-12-12-i-spent-100-hours-using-gpt-6.3-astra-(this-is-agi)--V4VI0UIfO0.md)
-
-### [Greg Isenberg](channels/greg-isenberg/README.md) · 103 篇
-
-- 2026-12-18 · [Grok Bot is scary good at marketing](channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md)
-- 2026-12-16 · [Self-Running AI Businesses Are Here with Grok Bot](channels/greg-isenberg/2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.md)
-- 2026-12-16 · [14 Days of Skydive in 18 Minutes (VERDICT)](channels/greg-isenberg/2026-12-16-14-days-of-skydive-in-18-minutes-(verdict)-7H-_TUMqiQA.md)
 
 ### [Lenny's Podcast](channels/lenny's-podcast/README.md) · 73 篇
 
@@ -96,6 +96,8 @@
 
 ### 2026-12-21
 
+- [Most Valuable Skill of 2027: Using GitHub + AI Agents](channels/greg-isenberg/2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.md) · Greg Isenberg
+- [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md) · Latent Space
 - [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.md) · 硅谷101
 
 ### 2026-12-19
@@ -127,11 +129,6 @@
 
 - [How on earth does Google keep taking the AI lead?](channels/lenny's-podcast/2026-12-15-how-on-earth-does-google-keep-taking-the-ai-lead-fWtz2rP38vs.md) · Lenny's Podcast
 - [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](channels/latent-space/2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-—-alex-shaw,-manifest-RCHv_id4yJU.md) · Latent Space
-- [Alan Waxman on Power, Chips, and the Capital Behind the AI Boom](channels/a16z/2026-12-15-alan-waxman-on-power,-chips,-and-the-capital-behind-the-ai-boom-1VSE7szTivg.md) · a16z
-
-### 2026-12-14
-
-- [Start 1 Person AI Agency in 2027 ($100k/mo+)](channels/greg-isenberg/2026-12-14-start-1-person-ai-agency-in-2027-($100k-mo+)--TKvXpmISKE.md) · Greg Isenberg
 
 ## 数据与自动更新
 

@@ -10,13 +10,13 @@ This is not a podcast ranking list. It is a public knowledge archive that turns 
 
 | Metric | Value |
 | --- | ---: |
-| Notes | 1124 |
+| Notes | 1126 |
 | Channels | 16 |
-| Structured notes | 797 |
-| Raw transcripts | 1084 |
+| Structured notes | 799 |
+| Raw transcripts | 1086 |
 | Earliest source date | 2016-10-07 |
 | Latest source date | 2026-12-21 |
-| Archive updated | 2026-12-21 |
+| Archive updated | 2026-12-22 |
 
 Each episode can include up to three versions:
 
@@ -45,23 +45,23 @@ Each episode can include up to three versions:
 - 2026-12-17 · [Why Venture Capital May Still Be Too Small](channels/a16z/2026-12-17-why-venture-capital-may-still-be-too-small-3lLpaKWWtYQ.md)
 - 2026-12-16 · [Where 11 a16z Investors See the Biggest Opportunities in AI](channels/a16z/2026-12-16-where-11-a16z-investors-see-the-biggest-opportunities-in-ai-GYrXuzZLoP4.md)
 
-### [Latent Space](channels/latent-space/README.md) · 137 notes
+### [Latent Space](channels/latent-space/README.md) · 138 notes
 
+- 2026-12-21 · [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md)
 - 2026-12-18 · [Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes](channels/latent-space/2026-12-18-would-you-send-an-ai-agent-to-a-meeting-in-your-place-—-atlassian-ceo-mike-cannon-brookes-5AC_gIAjrtg.md)
 - 2026-12-17 · [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](channels/latent-space/2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.md)
-- 2026-12-17 · [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](channels/latent-space/2026-12-17-the-state-of-agent-engineering-—-harrison-chase-&-julia-schottenstein,-langchain-SX1e13JPYvA.md)
+
+### [Greg Isenberg](channels/greg-isenberg/README.md) · 104 notes
+
+- 2026-12-21 · [Most Valuable Skill of 2027: Using GitHub + AI Agents](channels/greg-isenberg/2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.md)
+- 2026-12-18 · [Grok Bot is scary good at marketing](channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md)
+- 2026-12-16 · [Self-Running AI Businesses Are Here with Grok Bot](channels/greg-isenberg/2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.md)
 
 ### [Riley Brown](channels/riley-brown/README.md) · 104 notes
 
 - 2026-12-19 · [AI Is About to Go Insane (6 Predictions for 2027)](channels/riley-brown/2026-12-19-ai-is-about-to-go-insane-(6-predictions-for-2027)-Uw8L2R6Mrbo.md)
 - 2026-12-17 · [GPT-6.3 Astra FINALLY Solved Video Editing...](channels/riley-brown/2026-12-17-gpt-6.3-astra-finally-solved-video-editing-uKhoC9S5zMs.md)
 - 2026-12-12 · [I Spent 100 Hours Using GPT-6.3 Astra (This is AGI)](channels/riley-brown/2026-12-12-i-spent-100-hours-using-gpt-6.3-astra-(this-is-agi)--V4VI0UIfO0.md)
-
-### [Greg Isenberg](channels/greg-isenberg/README.md) · 103 notes
-
-- 2026-12-18 · [Grok Bot is scary good at marketing](channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md)
-- 2026-12-16 · [Self-Running AI Businesses Are Here with Grok Bot](channels/greg-isenberg/2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.md)
-- 2026-12-16 · [14 Days of Skydive in 18 Minutes (VERDICT)](channels/greg-isenberg/2026-12-16-14-days-of-skydive-in-18-minutes-(verdict)-7H-_TUMqiQA.md)
 
 ### [Lenny's Podcast](channels/lenny's-podcast/README.md) · 73 notes
 
@@ -85,6 +85,8 @@ Each episode can include up to three versions:
 
 ### 2026-12-21
 
+- [Most Valuable Skill of 2027: Using GitHub + AI Agents](channels/greg-isenberg/2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.md) · Greg Isenberg
+- [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md) · Latent Space
 - [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.md) · 硅谷101
 
 ### 2026-12-19
@@ -116,11 +118,6 @@ Each episode can include up to three versions:
 
 - [How on earth does Google keep taking the AI lead?](channels/lenny's-podcast/2026-12-15-how-on-earth-does-google-keep-taking-the-ai-lead-fWtz2rP38vs.md) · Lenny's Podcast
 - [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](channels/latent-space/2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-—-alex-shaw,-manifest-RCHv_id4yJU.md) · Latent Space
-- [Alan Waxman on Power, Chips, and the Capital Behind the AI Boom](channels/a16z/2026-12-15-alan-waxman-on-power,-chips,-and-the-capital-behind-the-ai-boom-1VSE7szTivg.md) · a16z
-
-### 2026-12-14
-
-- [Start 1 Person AI Agency in 2027 ($100k/mo+)](channels/greg-isenberg/2026-12-14-start-1-person-ai-agency-in-2027-($100k-mo+)--TKvXpmISKE.md) · Greg Isenberg
 
 ## Data
 

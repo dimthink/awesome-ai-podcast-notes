@@ -1,9 +1,10 @@
 # Greg Isenberg
 
-103 notes in this channel.
+104 notes in this channel.
 
-本频道共 103 篇。
+本频道共 104 篇。
 
+- 2026-12-21 · [Most Valuable Skill of 2027: Using GitHub + AI Agents](2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.md)
 - 2026-12-18 · [Grok Bot is scary good at marketing](2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md)
 - 2026-12-16 · [Self-Running AI Businesses Are Here with Grok Bot](2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.md)
 - 2026-12-16 · [14 Days of Skydive in 18 Minutes (VERDICT)](2026-12-16-14-days-of-skydive-in-18-minutes-(verdict)-7H-_TUMqiQA.md)

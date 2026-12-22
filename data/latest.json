@@ -1,5 +1,56 @@
 [
   {
+    "id": "JUw0z5xuh14",
+    "video_id": "JUw0z5xuh14",
+    "title": "Most Valuable Skill of 2027: Using GitHub + AI Agents",
+    "channel": "Greg Isenberg",
+    "published": "2026-12-21",
+    "source_url": "https://www.youtube.com/watch?v=JUw0z5xuh14",
+    "notion_url": "",
+    "tags": [
+      "GitHub",
+      "AI Agents",
+      "开源技能",
+      "非技术人员",
+      "Claude Code",
+      "认知升级"
+    ],
+    "rating": 4,
+    "language": "英文",
+    "word_count": 24811,
+    "duration": "36:00",
+    "duration_seconds": 2160,
+    "path": "channels/greg-isenberg/2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.md",
+    "structured_path": "channels/greg-isenberg/2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.structured.md",
+    "transcript_path": "channels/greg-isenberg/2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.transcript.md"
+  },
+  {
+    "id": "Jb9useQG_TE",
+    "video_id": "Jb9useQG_TE",
+    "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+    "channel": "Latent Space",
+    "published": "2026-12-21",
+    "source_url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+    "notion_url": "",
+    "tags": [
+      "YC",
+      "AI 代理",
+      "后训练",
+      "算力瓶颈",
+      "硬科技",
+      "创业加速",
+      "基础设施"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 22603,
+    "duration": "1:08:41",
+    "duration_seconds": 4121,
+    "path": "channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md",
+    "structured_path": "channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.structured.md",
+    "transcript_path": "channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.transcript.md"
+  },
+  {
     "id": "mh9vt-T2h9I",
     "video_id": "mh9vt-T2h9I",
     "title": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
@@ -1223,54 +1274,5 @@
     "path": "channels/riley-brown/2026-12-04-i-finally-figured-out-chatgpt-dots-(it’s-scary-good)-djB-2L5STiA.md",
     "structured_path": "channels/riley-brown/2026-12-04-i-finally-figured-out-chatgpt-dots-(it’s-scary-good)-djB-2L5STiA.structured.md",
     "transcript_path": "channels/riley-brown/2026-12-04-i-finally-figured-out-chatgpt-dots-(it’s-scary-good)-djB-2L5STiA.transcript.md"
-  },
-  {
-    "id": "vbLFDuAKZE0",
-    "video_id": "vbLFDuAKZE0",
-    "title": "How Covenant Plans to Mass-Produce Long-Range Missiles",
-    "channel": "a16z",
-    "published": "2026-12-04",
-    "source_url": "https://www.youtube.com/watch?v=vbLFDuAKZE0",
-    "notion_url": "",
-    "tags": [
-      "国防科技",
-      "精确打击",
-      "供应链",
-      "风投",
-      "北约",
-      "创业"
-    ],
-    "rating": 4,
-    "language": "英文",
-    "word_count": 12952,
-    "duration": "43:24",
-    "duration_seconds": 2604,
-    "path": "channels/a16z/2026-12-04-how-covenant-plans-to-mass-produce-long-range-missiles-vbLFDuAKZE0.md",
-    "structured_path": "channels/a16z/2026-12-04-how-covenant-plans-to-mass-produce-long-range-missiles-vbLFDuAKZE0.structured.md",
-    "transcript_path": "channels/a16z/2026-12-04-how-covenant-plans-to-mass-produce-long-range-missiles-vbLFDuAKZE0.transcript.md"
-  },
-  {
-    "id": "lOqm7UGEbwo",
-    "video_id": "lOqm7UGEbwo",
-    "title": "Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-    "channel": "Latent Space",
-    "published": "2026-12-03",
-    "source_url": "https://www.youtube.com/watch?v=lOqm7UGEbwo",
-    "notion_url": "",
-    "tags": [
-      "AI与科学",
-      "药物发现",
-      "开放式竞赛",
-      "合成生物学",
-      "生物技术创业"
-    ],
-    "rating": 5,
-    "language": "英文",
-    "word_count": 10930,
-    "duration": "1:28:57",
-    "duration_seconds": 5337,
-    "path": "channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.md",
-    "structured_path": "channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.structured.md",
-    "transcript_path": "channels/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-—-sri-kosuri,-octant-lOqm7UGEbwo.transcript.md"
   }
 ]

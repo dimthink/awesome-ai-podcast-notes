@@ -1,5 +1,56 @@
 [
   {
+    "id": "JUw0z5xuh14",
+    "video_id": "JUw0z5xuh14",
+    "title": "Most Valuable Skill of 2027: Using GitHub + AI Agents",
+    "channel": "Greg Isenberg",
+    "published": "2026-12-21",
+    "source_url": "https://www.youtube.com/watch?v=JUw0z5xuh14",
+    "notion_url": "",
+    "tags": [
+      "GitHub",
+      "AI Agents",
+      "开源技能",
+      "非技术人员",
+      "Claude Code",
+      "认知升级"
+    ],
+    "rating": 4,
+    "language": "英文",
+    "word_count": 24811,
+    "duration": "36:00",
+    "duration_seconds": 2160,
+    "path": "channels/greg-isenberg/2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.md",
+    "structured_path": "channels/greg-isenberg/2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.structured.md",
+    "transcript_path": "channels/greg-isenberg/2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.transcript.md"
+  },
+  {
+    "id": "Jb9useQG_TE",
+    "video_id": "Jb9useQG_TE",
+    "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+    "channel": "Latent Space",
+    "published": "2026-12-21",
+    "source_url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+    "notion_url": "",
+    "tags": [
+      "YC",
+      "AI 代理",
+      "后训练",
+      "算力瓶颈",
+      "硬科技",
+      "创业加速",
+      "基础设施"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 22603,
+    "duration": "1:08:41",
+    "duration_seconds": 4121,
+    "path": "channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md",
+    "structured_path": "channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.structured.md",
+    "transcript_path": "channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.transcript.md"
+  },
+  {
     "id": "mh9vt-T2h9I",
     "video_id": "mh9vt-T2h9I",
     "title": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
