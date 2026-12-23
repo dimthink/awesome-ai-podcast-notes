@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-![Notes](https://img.shields.io/badge/notes-1126-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
+![Notes](https://img.shields.io/badge/notes-1129-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
 
 一个面向 AI 从业者、产品经理、研究者和独立开发者的 AI 长播客 / YouTube 深度笔记开放资料库。
 
@@ -12,13 +12,13 @@
 
 | 指标 | 数量 |
 | --- | ---: |
-| 笔记 | 1126 |
+| 笔记 | 1129 |
 | 频道 / 播客 | 16 |
-| 结构化文稿 | 799 |
-| 原始文稿 | 1086 |
+| 结构化文稿 | 802 |
+| 原始文稿 | 1089 |
 | 最早来源日期 | 2016-10-07 |
-| 最新来源日期 | 2026-12-21 |
-| 仓库更新日期 | 2026-12-22 |
+| 最新来源日期 | 2026-12-22 |
+| 仓库更新日期 | 2026-12-23 |
 
 ## 适合谁
 
@@ -50,11 +50,11 @@
 - 2026-04-25 · [AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理](channels/李弘毅/2026-04-25-ai-能自我修正嗎-從-decoding、workflow-到-reasoning-的技術發展整理-m3i2mk5hs8U.md)
 - 2026-04-12 · [Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導](channels/李弘毅/2026-04-12-harness-engineering-有時候語言模型不是不夠聰明,只是沒有人類好好引導-R6fZR_9kmIw.md)
 
-### [a16z](channels/a16z/README.md) · 140 篇
+### [a16z](channels/a16z/README.md) · 142 篇
 
+- 2026-12-22 · [Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs](channels/a16z/2026-12-22-gemini’s-post-training-vp-and-api-lead-on-how-google-accelerated-its-ai-breakthroughs-6XL5RtYNyTc.md)
+- 2026-12-21 · [What a Former Roblox CPO and YouTube VP Sees Coming in AI](channels/a16z/2026-12-21-what-a-former-roblox-cpo-and-youtube-vp-sees-coming-in-ai-8KrSnQMZtqY.md)
 - 2026-12-18 · [Blue Owl’s CEO on Where the Trillions to Build AI Will Come From](channels/a16z/2026-12-18-blue-owl’s-ceo-on-where-the-trillions-to-build-ai-will-come-from-TBuAG_EuwH4.md)
-- 2026-12-17 · [Why Venture Capital May Still Be Too Small](channels/a16z/2026-12-17-why-venture-capital-may-still-be-too-small-3lLpaKWWtYQ.md)
-- 2026-12-16 · [Where 11 a16z Investors See the Biggest Opportunities in AI](channels/a16z/2026-12-16-where-11-a16z-investors-see-the-biggest-opportunities-in-ai-GYrXuzZLoP4.md)
 
 ### [Latent Space](channels/latent-space/README.md) · 138 篇
 
@@ -74,11 +74,11 @@
 - 2026-12-17 · [GPT-6.3 Astra FINALLY Solved Video Editing...](channels/riley-brown/2026-12-17-gpt-6.3-astra-finally-solved-video-editing-uKhoC9S5zMs.md)
 - 2026-12-12 · [I Spent 100 Hours Using GPT-6.3 Astra (This is AGI)](channels/riley-brown/2026-12-12-i-spent-100-hours-using-gpt-6.3-astra-(this-is-agi)--V4VI0UIfO0.md)
 
-### [Lenny's Podcast](channels/lenny's-podcast/README.md) · 73 篇
+### [Lenny's Podcast](channels/lenny's-podcast/README.md) · 74 篇
 
+- 2026-12-22 · [Why AI is silently making everyone a creator | Inside the next creator economy](channels/lenny's-podcast/2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy-jYb8SDka3aw.md)
 - 2026-12-15 · [How on earth does Google keep taking the AI lead?](channels/lenny's-podcast/2026-12-15-how-on-earth-does-google-keep-taking-the-ai-lead-fWtz2rP38vs.md)
 - 2026-12-13 · [A grounding conversation on what AI is not changing | Jeff Patton](channels/lenny's-podcast/2026-12-13-a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton-asPA1ke_c8c.md)
-- 2026-12-06 · [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers](channels/lenny's-podcast/2026-12-06-inside-tech’s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-Xa6rrKzNTIg.md)
 
 ### [Y Combinator](channels/y-combinator/README.md) · 66 篇
 
@@ -94,8 +94,14 @@
 
 ## 最新更新
 
+### 2026-12-22
+
+- [Why AI is silently making everyone a creator | Inside the next creator economy](channels/lenny's-podcast/2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy-jYb8SDka3aw.md) · Lenny's Podcast
+- [Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs](channels/a16z/2026-12-22-gemini’s-post-training-vp-and-api-lead-on-how-google-accelerated-its-ai-breakthroughs-6XL5RtYNyTc.md) · a16z
+
 ### 2026-12-21
 
+- [What a Former Roblox CPO and YouTube VP Sees Coming in AI](channels/a16z/2026-12-21-what-a-former-roblox-cpo-and-youtube-vp-sees-coming-in-ai-8KrSnQMZtqY.md) · a16z
 - [Most Valuable Skill of 2027: Using GitHub + AI Agents](channels/greg-isenberg/2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.md) · Greg Isenberg
 - [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md) · Latent Space
 - [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.md) · 硅谷101
@@ -123,12 +129,6 @@
 
 - [Where 11 a16z Investors See the Biggest Opportunities in AI](channels/a16z/2026-12-16-where-11-a16z-investors-see-the-biggest-opportunities-in-ai-GYrXuzZLoP4.md) · a16z
 - [Self-Running AI Businesses Are Here with Grok Bot](channels/greg-isenberg/2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.md) · Greg Isenberg
-- [14 Days of Skydive in 18 Minutes (VERDICT)](channels/greg-isenberg/2026-12-16-14-days-of-skydive-in-18-minutes-(verdict)-7H-_TUMqiQA.md) · Greg Isenberg
-
-### 2026-12-15
-
-- [How on earth does Google keep taking the AI lead?](channels/lenny's-podcast/2026-12-15-how-on-earth-does-google-keep-taking-the-ai-lead-fWtz2rP38vs.md) · Lenny's Podcast
-- [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](channels/latent-space/2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-—-alex-shaw,-manifest-RCHv_id4yJU.md) · Latent Space
 
 ## 数据与自动更新
 

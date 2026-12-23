@@ -1,9 +1,10 @@
 # Lenny's Podcast
 
-73 notes in this channel.
+74 notes in this channel.
 
-本频道共 73 篇。
+本频道共 74 篇。
 
+- 2026-12-22 · [Why AI is silently making everyone a creator | Inside the next creator economy](2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy-jYb8SDka3aw.md)
 - 2026-12-15 · [How on earth does Google keep taking the AI lead?](2026-12-15-how-on-earth-does-google-keep-taking-the-ai-lead-fWtz2rP38vs.md)
 - 2026-12-13 · [A grounding conversation on what AI is not changing | Jeff Patton](2026-12-13-a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton-asPA1ke_c8c.md)
 - 2026-12-06 · [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers](2026-12-06-inside-tech’s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-Xa6rrKzNTIg.md)

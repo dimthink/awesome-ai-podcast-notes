@@ -6,10 +6,16 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
-## [2026-12-21](2026/12/2026-12-21.md) · 3 篇
+## [2026-12-22](2026/12/2026-12-22.md) · 2 篇
+
+- [Why AI is silently making everyone a creator | Inside the next creator economy](../channels/lenny's-podcast/2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy-jYb8SDka3aw.md) · Lenny's Podcast
+- [Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs](../channels/a16z/2026-12-22-gemini’s-post-training-vp-and-api-lead-on-how-google-accelerated-its-ai-breakthroughs-6XL5RtYNyTc.md) · a16z
+
+## [2026-12-21](2026/12/2026-12-21.md) · 4 篇
 
 - [Most Valuable Skill of 2027: Using GitHub + AI Agents](../channels/greg-isenberg/2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.md) · Greg Isenberg
 - [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](../channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md) · Latent Space
+- [What a Former Roblox CPO and YouTube VP Sees Coming in AI](../channels/a16z/2026-12-21-what-a-former-roblox-cpo-and-youtube-vp-sees-coming-in-ai-8KrSnQMZtqY.md) · a16z
 - [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](../channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.md) · 硅谷101
 
 ## [2026-12-19](2026/12/2026-12-19.md) · 2 篇
