@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-![Notes](https://img.shields.io/badge/notes-1129-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
+![Notes](https://img.shields.io/badge/notes-1131-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
 
 一个面向 AI 从业者、产品经理、研究者和独立开发者的 AI 长播客 / YouTube 深度笔记开放资料库。
 
@@ -12,13 +12,13 @@
 
 | 指标 | 数量 |
 | --- | ---: |
-| 笔记 | 1129 |
+| 笔记 | 1131 |
 | 频道 / 播客 | 16 |
-| 结构化文稿 | 802 |
-| 原始文稿 | 1089 |
+| 结构化文稿 | 804 |
+| 原始文稿 | 1091 |
 | 最早来源日期 | 2016-10-07 |
-| 最新来源日期 | 2026-12-22 |
-| 仓库更新日期 | 2026-12-23 |
+| 最新来源日期 | 2026-12-23 |
+| 仓库更新日期 | 2026-12-24 |
 
 ## 适合谁
 
@@ -62,11 +62,11 @@
 - 2026-12-18 · [Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes](channels/latent-space/2026-12-18-would-you-send-an-ai-agent-to-a-meeting-in-your-place-—-atlassian-ceo-mike-cannon-brookes-5AC_gIAjrtg.md)
 - 2026-12-17 · [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](channels/latent-space/2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.md)
 
-### [Greg Isenberg](channels/greg-isenberg/README.md) · 104 篇
+### [Greg Isenberg](channels/greg-isenberg/README.md) · 105 篇
 
+- 2026-12-23 · [Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)](channels/greg-isenberg/2026-12-23-get-dangerously-good-at-ai-agents-in-2027-(claude,-codex,-gemini)-UWYktifEeEc.md)
 - 2026-12-21 · [Most Valuable Skill of 2027: Using GitHub + AI Agents](channels/greg-isenberg/2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.md)
 - 2026-12-18 · [Grok Bot is scary good at marketing](channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md)
-- 2026-12-16 · [Self-Running AI Businesses Are Here with Grok Bot](channels/greg-isenberg/2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.md)
 
 ### [Riley Brown](channels/riley-brown/README.md) · 104 篇
 
@@ -86,17 +86,22 @@
 - 2026-12-09 · [Formal: Building The Security Layer For AI Agents](channels/y-combinator/2026-12-09-formal-building-the-security-layer-for-ai-agents-wdxQsiol1Os.md)
 - 2026-12-08 · [The AI Helping America’s Biggest Homebuilders Build Faster](channels/y-combinator/2026-12-08-the-ai-helping-america’s-biggest-homebuilders-build-faster-GIVoUb5nvVI.md)
 
-### [硅谷101](channels/硅谷101/README.md) · 51 篇
+### [张晓珺](channels/张晓珺/README.md) · 51 篇
 
-- 2026-12-21 · [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.md)
-- 2026-12-08 · [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](channels/硅谷101/2026-12-08-e264-密码破译、模型成精、操控人类,聊聊ai安全与人机共存的未来-0JDvKMRKRaM.md)
-- 2026-12-02 · [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](channels/硅谷101/2026-12-02-e263-数据成为ai投资新焦点-数据库如何被agent重做-对话oceanbase-cto-杨传辉--sd5uRJ3Gv4.md)
+- 2026-12-22 · [Le Cong / Stanford: AI4S, Decisive Moments in Science, Solitude, the Secrets of Genes & Education](channels/张晓珺/2026-12-22-le-cong-stanford-ai4s,-decisive-moments-in-science,-solitude,-the-secrets-of-genes-&-education-IJG4-QWRwEI.md)
+- 2026-12-11 · [Junyuan Qi/Today AI: Racing, the Rise of Personal AI Agents, and a New Network](channels/张晓珺/2026-12-11-junyuan-qi-today-ai-racing,-the-rise-of-personal-ai-agents,-and-a-new-network-97336cNvnwQ.md)
+- 2026-11-30 · [Yu Deng: Will You Be the Last “Purely Human” Fields Medalist? “I'm Afraid So.”](channels/张晓珺/2026-11-30-yu-deng-will-you-be-the-last-“purely-human”-fields-medalist-“i'm-afraid-so.”-WYq7e40YvRQ.md)
 
 ## 最新更新
+
+### 2026-12-23
+
+- [Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)](channels/greg-isenberg/2026-12-23-get-dangerously-good-at-ai-agents-in-2027-(claude,-codex,-gemini)-UWYktifEeEc.md) · Greg Isenberg
 
 ### 2026-12-22
 
 - [Why AI is silently making everyone a creator | Inside the next creator economy](channels/lenny's-podcast/2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy-jYb8SDka3aw.md) · Lenny's Podcast
+- [Le Cong / Stanford: AI4S, Decisive Moments in Science, Solitude, the Secrets of Genes & Education](channels/张晓珺/2026-12-22-le-cong-stanford-ai4s,-decisive-moments-in-science,-solitude,-the-secrets-of-genes-&-education-IJG4-QWRwEI.md) · 张晓珺
 - [Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs](channels/a16z/2026-12-22-gemini’s-post-training-vp-and-api-lead-on-how-google-accelerated-its-ai-breakthroughs-6XL5RtYNyTc.md) · a16z
 
 ### 2026-12-21
@@ -124,11 +129,6 @@
 - [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](channels/latent-space/2026-12-17-the-state-of-agent-engineering-—-harrison-chase-&-julia-schottenstein,-langchain-SX1e13JPYvA.md) · Latent Space
 - [GPT-6.3 Astra FINALLY Solved Video Editing...](channels/riley-brown/2026-12-17-gpt-6.3-astra-finally-solved-video-editing-uKhoC9S5zMs.md) · Riley Brown
 - [Astra-6.3, Model 7, and Hyper-Acceleration](channels/ai-explained/2026-12-17-astra-6.3,-model-7,-and-hyper-acceleration-7GZkLqD6qJg.md) · AI Explained
-
-### 2026-12-16
-
-- [Where 11 a16z Investors See the Biggest Opportunities in AI](channels/a16z/2026-12-16-where-11-a16z-investors-see-the-biggest-opportunities-in-ai-GYrXuzZLoP4.md) · a16z
-- [Self-Running AI Businesses Are Here with Grok Bot](channels/greg-isenberg/2026-12-16-self-running-ai-businesses-are-here-with-grok-bot-14dHmsTnBpk.md) · Greg Isenberg
 
 ## 数据与自动更新
 

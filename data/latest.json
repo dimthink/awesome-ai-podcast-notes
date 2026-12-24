@@ -1,5 +1,29 @@
 [
   {
+    "id": "UWYktifEeEc",
+    "video_id": "UWYktifEeEc",
+    "title": "Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)",
+    "channel": "Greg Isenberg",
+    "published": "2026-12-23",
+    "source_url": "https://www.youtube.com/watch?v=UWYktifEeEc",
+    "notion_url": "",
+    "tags": [
+      "AI Agents",
+      "提示工程",
+      "生产力",
+      "创业方法论",
+      "个人知识管理"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 26248,
+    "duration": "53:18",
+    "duration_seconds": 3198,
+    "path": "channels/greg-isenberg/2026-12-23-get-dangerously-good-at-ai-agents-in-2027-(claude,-codex,-gemini)-UWYktifEeEc.md",
+    "structured_path": "channels/greg-isenberg/2026-12-23-get-dangerously-good-at-ai-agents-in-2027-(claude,-codex,-gemini)-UWYktifEeEc.structured.md",
+    "transcript_path": "channels/greg-isenberg/2026-12-23-get-dangerously-good-at-ai-agents-in-2027-(claude,-codex,-gemini)-UWYktifEeEc.transcript.md"
+  },
+  {
     "id": "jYb8SDka3aw",
     "video_id": "jYb8SDka3aw",
     "title": "Why AI is silently making everyone a creator | Inside the next creator economy",
@@ -24,6 +48,33 @@
     "path": "channels/lenny's-podcast/2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy-jYb8SDka3aw.md",
     "structured_path": "channels/lenny's-podcast/2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy-jYb8SDka3aw.structured.md",
     "transcript_path": "channels/lenny's-podcast/2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy-jYb8SDka3aw.transcript.md"
+  },
+  {
+    "id": "IJG4-QWRwEI",
+    "video_id": "IJG4-QWRwEI",
+    "title": "Le Cong / Stanford: AI4S, Decisive Moments in Science, Solitude, the Secrets of Genes & Education",
+    "channel": "张晓珺",
+    "published": "2026-12-22",
+    "source_url": "https://www.youtube.com/watch?v=IJG4-QWRwEI",
+    "notion_url": "",
+    "tags": [
+      "AI for Science",
+      "基因编辑",
+      "CRISPR",
+      "科学发现",
+      "创业",
+      "教育变革",
+      "验证器",
+      "碳基硅基共进化"
+    ],
+    "rating": 4,
+    "language": "中文",
+    "word_count": 25765,
+    "duration": "6:07:37",
+    "duration_seconds": 22057,
+    "path": "channels/张晓珺/2026-12-22-le-cong-stanford-ai4s,-decisive-moments-in-science,-solitude,-the-secrets-of-genes-&-education-IJG4-QWRwEI.md",
+    "structured_path": "channels/张晓珺/2026-12-22-le-cong-stanford-ai4s,-decisive-moments-in-science,-solitude,-the-secrets-of-genes-&-education-IJG4-QWRwEI.structured.md",
+    "transcript_path": "channels/张晓珺/2026-12-22-le-cong-stanford-ai4s,-decisive-moments-in-science,-solitude,-the-secrets-of-genes-&-education-IJG4-QWRwEI.transcript.md"
   },
   {
     "id": "6XL5RtYNyTc",
@@ -1224,58 +1275,5 @@
     "path": "channels/latent-space/2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.md",
     "structured_path": "channels/latent-space/2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.structured.md",
     "transcript_path": "channels/latent-space/2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.transcript.md"
-  },
-  {
-    "id": "Xa6rrKzNTIg",
-    "video_id": "Xa6rrKzNTIg",
-    "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers",
-    "channel": "Lenny's Podcast",
-    "published": "2026-12-06",
-    "source_url": "https://www.youtube.com/watch?v=Xa6rrKzNTIg",
-    "notion_url": "",
-    "tags": [
-      "Forward Deployed Engineer",
-      "AI 产品开发",
-      "职业转型",
-      "B2B SaaS",
-      "产品管理"
-    ],
-    "rating": 5,
-    "language": "英文",
-    "word_count": 20132,
-    "duration": "1:33:45",
-    "duration_seconds": 5625,
-    "path": "channels/lenny's-podcast/2026-12-06-inside-tech’s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-Xa6rrKzNTIg.md",
-    "structured_path": "channels/lenny's-podcast/2026-12-06-inside-tech’s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-Xa6rrKzNTIg.structured.md",
-    "transcript_path": "channels/lenny's-podcast/2026-12-06-inside-tech’s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-Xa6rrKzNTIg.transcript.md"
-  },
-  {
-    "id": "wyM8cSv85hk",
-    "video_id": "wyM8cSv85hk",
-    "title": "Why Bots are Hot",
-    "channel": "Latent Space",
-    "published": "2026-12-04",
-    "source_url": "https://www.youtube.com/watch?v=wyM8cSv85hk",
-    "notion_url": "",
-    "tags": [
-      "AI工程",
-      "Grokbot",
-      "智能体",
-      "个人助理",
-      "技能系统",
-      "产品开发",
-      "Cursor",
-      "深度学习",
-      "代理",
-      "人人用户"
-    ],
-    "rating": 5,
-    "language": "英文",
-    "word_count": 31499,
-    "duration": "1:02:38",
-    "duration_seconds": 3758,
-    "path": "channels/latent-space/2026-12-04-why-bots-are-hot-wyM8cSv85hk.md",
-    "structured_path": "channels/latent-space/2026-12-04-why-bots-are-hot-wyM8cSv85hk.structured.md",
-    "transcript_path": "channels/latent-space/2026-12-04-why-bots-are-hot-wyM8cSv85hk.transcript.md"
   }
 ]

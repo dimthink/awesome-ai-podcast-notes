@@ -6,7 +6,7 @@ Browse notes by podcast, YouTube channel, creator, or publishing source.
 
 - [AI Explained](ai-explained/README.md) (39)
 - [Dwarkesh Patel](dwarkesh-patel/README.md) (25)
-- [Greg Isenberg](greg-isenberg/README.md) (104)
+- [Greg Isenberg](greg-isenberg/README.md) (105)
 - [Hung-yi Lee](hung-yi-lee/README.md) (5)
 - [Koji Yang](koji-yang/README.md) (43)
 - [Latent Space](latent-space/README.md) (138)
@@ -16,7 +16,7 @@ Browse notes by podcast, YouTube channel, creator, or publishing source.
 - [Riley Brown](riley-brown/README.md) (104)
 - [Y Combinator](y-combinator/README.md) (66)
 - [a16z](a16z/README.md) (142)
-- [张晓珺](张晓珺/README.md) (50)
+- [张晓珺](张晓珺/README.md) (51)
 - [李弘毅](李弘毅/README.md) (253)
 - [硅谷101](硅谷101/README.md) (51)
 - [硅谷101播客](硅谷101播客/README.md) (1)

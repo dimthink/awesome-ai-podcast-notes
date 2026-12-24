@@ -6,10 +6,15 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
-## [2026-12-22](2026/12/2026-12-22.md) · 2 篇
+## [2026-12-23](2026/12/2026-12-23.md) · 1 篇
+
+- [Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)](../channels/greg-isenberg/2026-12-23-get-dangerously-good-at-ai-agents-in-2027-(claude,-codex,-gemini)-UWYktifEeEc.md) · Greg Isenberg
+
+## [2026-12-22](2026/12/2026-12-22.md) · 3 篇
 
 - [Why AI is silently making everyone a creator | Inside the next creator economy](../channels/lenny's-podcast/2026-12-22-why-ai-is-silently-making-everyone-a-creator-inside-the-next-creator-economy-jYb8SDka3aw.md) · Lenny's Podcast
 - [Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs](../channels/a16z/2026-12-22-gemini’s-post-training-vp-and-api-lead-on-how-google-accelerated-its-ai-breakthroughs-6XL5RtYNyTc.md) · a16z
+- [Le Cong / Stanford: AI4S, Decisive Moments in Science, Solitude, the Secrets of Genes & Education](../channels/张晓珺/2026-12-22-le-cong-stanford-ai4s,-decisive-moments-in-science,-solitude,-the-secrets-of-genes-&-education-IJG4-QWRwEI.md) · 张晓珺
 
 ## [2026-12-21](2026/12/2026-12-21.md) · 4 篇
 
