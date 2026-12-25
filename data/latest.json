@@ -1,5 +1,30 @@
 [
   {
+    "id": "-qR0XiuQCDo",
+    "video_id": "-qR0XiuQCDo",
+    "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+    "channel": "Latent Space",
+    "published": "2026-12-24",
+    "source_url": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
+    "notion_url": "",
+    "tags": [
+      "代码验证",
+      "软件工程",
+      "人工智能基础设施",
+      "代码审查",
+      "创业",
+      "SDK/API 设计"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 12844,
+    "duration": "1:24:53",
+    "duration_seconds": 5093,
+    "path": "channels/latent-space/2026-12-24-the-death-of-human-code-review-—-greptile-ceo-daksh-gupta--qR0XiuQCDo.md",
+    "structured_path": "channels/latent-space/2026-12-24-the-death-of-human-code-review-—-greptile-ceo-daksh-gupta--qR0XiuQCDo.structured.md",
+    "transcript_path": "channels/latent-space/2026-12-24-the-death-of-human-code-review-—-greptile-ceo-daksh-gupta--qR0XiuQCDo.transcript.md"
+  },
+  {
     "id": "UWYktifEeEc",
     "video_id": "UWYktifEeEc",
     "title": "Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)",
@@ -1246,34 +1271,5 @@
     "path": "channels/a16z/2026-12-06-sam-altman-on-why-the-future-is-getting-harder-to-predict-oXqDllZfe5g.md",
     "structured_path": "channels/a16z/2026-12-06-sam-altman-on-why-the-future-is-getting-harder-to-predict-oXqDllZfe5g.structured.md",
     "transcript_path": "channels/a16z/2026-12-06-sam-altman-on-why-the-future-is-getting-harder-to-predict-oXqDllZfe5g.transcript.md"
-  },
-  {
-    "id": "w-qJVSKI0zk",
-    "video_id": "w-qJVSKI0zk",
-    "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-    "channel": "Latent Space",
-    "published": "2026-12-06",
-    "source_url": "https://www.youtube.com/watch?v=w-qJVSKI0zk",
-    "notion_url": "",
-    "tags": [
-      "AI研究趋势",
-      "NeurIPS 2026",
-      "AlphaXiv Top 100",
-      "多智能体蜂群",
-      "RLM",
-      "自蒸馏",
-      "可解释性",
-      "架构创新",
-      "预训练复兴",
-      "扩散模型加速"
-    ],
-    "rating": 5,
-    "language": "英文",
-    "word_count": 18874,
-    "duration": "1:27:58",
-    "duration_seconds": 5278,
-    "path": "channels/latent-space/2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.md",
-    "structured_path": "channels/latent-space/2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.structured.md",
-    "transcript_path": "channels/latent-space/2026-12-06-neurips-2026-preview-alphaxiv’s-top-100-papers-of-2026-w-qJVSKI0zk.transcript.md"
   }
 ]

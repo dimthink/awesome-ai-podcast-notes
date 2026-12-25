@@ -6,6 +6,10 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
+## [2026-12-24](2026/12/2026-12-24.md) · 1 篇
+
+- [The Death of Human Code Review? — Greptile CEO Daksh Gupta](../channels/latent-space/2026-12-24-the-death-of-human-code-review-—-greptile-ceo-daksh-gupta--qR0XiuQCDo.md) · Latent Space
+
 ## [2026-12-23](2026/12/2026-12-23.md) · 1 篇
 
 - [Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)](../channels/greg-isenberg/2026-12-23-get-dangerously-good-at-ai-agents-in-2027-(claude,-codex,-gemini)-UWYktifEeEc.md) · Greg Isenberg

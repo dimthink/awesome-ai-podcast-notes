@@ -1,9 +1,10 @@
 # Latent Space
 
-138 notes in this channel.
+139 notes in this channel.
 
-本频道共 138 篇。
+本频道共 139 篇。
 
+- 2026-12-24 · [The Death of Human Code Review? — Greptile CEO Daksh Gupta](2026-12-24-the-death-of-human-code-review-—-greptile-ceo-daksh-gupta--qR0XiuQCDo.md)
 - 2026-12-21 · [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md)
 - 2026-12-18 · [Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes](2026-12-18-would-you-send-an-ai-agent-to-a-meeting-in-your-place-—-atlassian-ceo-mike-cannon-brookes-5AC_gIAjrtg.md)
 - 2026-12-17 · [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.md)

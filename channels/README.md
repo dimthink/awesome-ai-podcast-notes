@@ -9,7 +9,7 @@ Browse notes by podcast, YouTube channel, creator, or publishing source.
 - [Greg Isenberg](greg-isenberg/README.md) (105)
 - [Hung-yi Lee](hung-yi-lee/README.md) (5)
 - [Koji Yang](koji-yang/README.md) (43)
-- [Latent Space](latent-space/README.md) (138)
+- [Latent Space](latent-space/README.md) (139)
 - [Lenny's Podcast](lenny's-podcast/README.md) (74)
 - [Lex Fridman](lex-fridman/README.md) (33)
 - [Matthew Berman](matthew-berman/README.md) (1)

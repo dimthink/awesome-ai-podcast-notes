@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-![Notes](https://img.shields.io/badge/notes-1131-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
+![Notes](https://img.shields.io/badge/notes-1132-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
 
 一个面向 AI 从业者、产品经理、研究者和独立开发者的 AI 长播客 / YouTube 深度笔记开放资料库。
 
@@ -12,13 +12,13 @@
 
 | 指标 | 数量 |
 | --- | ---: |
-| 笔记 | 1131 |
+| 笔记 | 1132 |
 | 频道 / 播客 | 16 |
-| 结构化文稿 | 804 |
-| 原始文稿 | 1091 |
+| 结构化文稿 | 805 |
+| 原始文稿 | 1092 |
 | 最早来源日期 | 2016-10-07 |
-| 最新来源日期 | 2026-12-23 |
-| 仓库更新日期 | 2026-12-24 |
+| 最新来源日期 | 2026-12-24 |
+| 仓库更新日期 | 2026-12-25 |
 
 ## 适合谁
 
@@ -56,11 +56,11 @@
 - 2026-12-21 · [What a Former Roblox CPO and YouTube VP Sees Coming in AI](channels/a16z/2026-12-21-what-a-former-roblox-cpo-and-youtube-vp-sees-coming-in-ai-8KrSnQMZtqY.md)
 - 2026-12-18 · [Blue Owl’s CEO on Where the Trillions to Build AI Will Come From](channels/a16z/2026-12-18-blue-owl’s-ceo-on-where-the-trillions-to-build-ai-will-come-from-TBuAG_EuwH4.md)
 
-### [Latent Space](channels/latent-space/README.md) · 138 篇
+### [Latent Space](channels/latent-space/README.md) · 139 篇
 
+- 2026-12-24 · [The Death of Human Code Review? — Greptile CEO Daksh Gupta](channels/latent-space/2026-12-24-the-death-of-human-code-review-—-greptile-ceo-daksh-gupta--qR0XiuQCDo.md)
 - 2026-12-21 · [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md)
 - 2026-12-18 · [Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes](channels/latent-space/2026-12-18-would-you-send-an-ai-agent-to-a-meeting-in-your-place-—-atlassian-ceo-mike-cannon-brookes-5AC_gIAjrtg.md)
-- 2026-12-17 · [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](channels/latent-space/2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.md)
 
 ### [Greg Isenberg](channels/greg-isenberg/README.md) · 105 篇
 
@@ -93,6 +93,10 @@
 - 2026-11-30 · [Yu Deng: Will You Be the Last “Purely Human” Fields Medalist? “I'm Afraid So.”](channels/张晓珺/2026-11-30-yu-deng-will-you-be-the-last-“purely-human”-fields-medalist-“i'm-afraid-so.”-WYq7e40YvRQ.md)
 
 ## 最新更新
+
+### 2026-12-24
+
+- [The Death of Human Code Review? — Greptile CEO Daksh Gupta](channels/latent-space/2026-12-24-the-death-of-human-code-review-—-greptile-ceo-daksh-gupta--qR0XiuQCDo.md) · Latent Space
 
 ### 2026-12-23
 
@@ -128,7 +132,6 @@
 - [Why Venture Capital May Still Be Too Small](channels/a16z/2026-12-17-why-venture-capital-may-still-be-too-small-3lLpaKWWtYQ.md) · a16z
 - [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](channels/latent-space/2026-12-17-the-state-of-agent-engineering-—-harrison-chase-&-julia-schottenstein,-langchain-SX1e13JPYvA.md) · Latent Space
 - [GPT-6.3 Astra FINALLY Solved Video Editing...](channels/riley-brown/2026-12-17-gpt-6.3-astra-finally-solved-video-editing-uKhoC9S5zMs.md) · Riley Brown
-- [Astra-6.3, Model 7, and Hyper-Acceleration](channels/ai-explained/2026-12-17-astra-6.3,-model-7,-and-hyper-acceleration-7GZkLqD6qJg.md) · AI Explained
 
 ## 数据与自动更新
 

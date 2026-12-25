@@ -1,5 +1,30 @@
 [
   {
+    "id": "-qR0XiuQCDo",
+    "video_id": "-qR0XiuQCDo",
+    "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+    "channel": "Latent Space",
+    "published": "2026-12-24",
+    "source_url": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
+    "notion_url": "",
+    "tags": [
+      "代码验证",
+      "软件工程",
+      "人工智能基础设施",
+      "代码审查",
+      "创业",
+      "SDK/API 设计"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 12844,
+    "duration": "1:24:53",
+    "duration_seconds": 5093,
+    "path": "channels/latent-space/2026-12-24-the-death-of-human-code-review-—-greptile-ceo-daksh-gupta--qR0XiuQCDo.md",
+    "structured_path": "channels/latent-space/2026-12-24-the-death-of-human-code-review-—-greptile-ceo-daksh-gupta--qR0XiuQCDo.structured.md",
+    "transcript_path": "channels/latent-space/2026-12-24-the-death-of-human-code-review-—-greptile-ceo-daksh-gupta--qR0XiuQCDo.transcript.md"
+  },
+  {
     "id": "UWYktifEeEc",
     "video_id": "UWYktifEeEc",
     "title": "Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)",
