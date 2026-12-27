@@ -1,9 +1,10 @@
 # Latent Space
 
-139 notes in this channel.
+140 notes in this channel.
 
-本频道共 139 篇。
+本频道共 140 篇。
 
+- 2026-12-26 · [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](2026-12-26-do-ai-models-know-when-they’re-cheating-—-daniel-balsam,-goodfire-cto-ftEec0Ein6E.md)
 - 2026-12-24 · [The Death of Human Code Review? — Greptile CEO Daksh Gupta](2026-12-24-the-death-of-human-code-review-—-greptile-ceo-daksh-gupta--qR0XiuQCDo.md)
 - 2026-12-21 · [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md)
 - 2026-12-18 · [Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes](2026-12-18-would-you-send-an-ai-agent-to-a-meeting-in-your-place-—-atlassian-ceo-mike-cannon-brookes-5AC_gIAjrtg.md)

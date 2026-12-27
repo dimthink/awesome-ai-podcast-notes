@@ -1,5 +1,29 @@
 [
   {
+    "id": "ftEec0Ein6E",
+    "video_id": "ftEec0Ein6E",
+    "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+    "channel": "Latent Space",
+    "published": "2026-12-26",
+    "source_url": "https://www.youtube.com/watch?v=ftEec0Ein6E",
+    "notion_url": "",
+    "tags": [
+      "AI可解释性",
+      "模型对齐",
+      "Goodfire",
+      "训练运行评估",
+      "神经几何学"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 26550,
+    "duration": "1:32:28",
+    "duration_seconds": 5548,
+    "path": "channels/latent-space/2026-12-26-do-ai-models-know-when-they’re-cheating-—-daniel-balsam,-goodfire-cto-ftEec0Ein6E.md",
+    "structured_path": "channels/latent-space/2026-12-26-do-ai-models-know-when-they’re-cheating-—-daniel-balsam,-goodfire-cto-ftEec0Ein6E.structured.md",
+    "transcript_path": "channels/latent-space/2026-12-26-do-ai-models-know-when-they’re-cheating-—-daniel-balsam,-goodfire-cto-ftEec0Ein6E.transcript.md"
+  },
+  {
     "id": "-qR0XiuQCDo",
     "video_id": "-qR0XiuQCDo",
     "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",

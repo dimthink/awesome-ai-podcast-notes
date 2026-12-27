@@ -6,6 +6,10 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
+## [2026-12-26](2026/12/2026-12-26.md) · 1 篇
+
+- [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](../channels/latent-space/2026-12-26-do-ai-models-know-when-they’re-cheating-—-daniel-balsam,-goodfire-cto-ftEec0Ein6E.md) · Latent Space
+
 ## [2026-12-24](2026/12/2026-12-24.md) · 1 篇
 
 - [The Death of Human Code Review? — Greptile CEO Daksh Gupta](../channels/latent-space/2026-12-24-the-death-of-human-code-review-—-greptile-ceo-daksh-gupta--qR0XiuQCDo.md) · Latent Space
