@@ -1,9 +1,10 @@
 # Greg Isenberg
 
-105 notes in this channel.
+106 notes in this channel.
 
-本频道共 105 篇。
+本频道共 106 篇。
 
+- 2026-12-27 · [Claude 3D Builds Will Create 1,000 Millionaires](2026-12-27-claude-3d-builds-will-create-1,000-millionaires-Y3W1Es5xiMo.md)
 - 2026-12-23 · [Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)](2026-12-23-get-dangerously-good-at-ai-agents-in-2027-(claude,-codex,-gemini)-UWYktifEeEc.md)
 - 2026-12-21 · [Most Valuable Skill of 2027: Using GitHub + AI Agents](2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.md)
 - 2026-12-18 · [Grok Bot is scary good at marketing](2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md)

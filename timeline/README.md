@@ -6,6 +6,14 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
+## [2026-12-29](2026/12/2026-12-29.md) · 1 篇
+
+- [What the SpaceX Playbook Could Unlock for American Manufacturing](../channels/a16z/2026-12-29-what-the-spacex-playbook-could-unlock-for-american-manufacturing-Hctv7c0tqoc.md) · a16z
+
+## [2026-12-27](2026/12/2026-12-27.md) · 1 篇
+
+- [Claude 3D Builds Will Create 1,000 Millionaires](../channels/greg-isenberg/2026-12-27-claude-3d-builds-will-create-1,000-millionaires-Y3W1Es5xiMo.md) · Greg Isenberg
+
 ## [2026-12-26](2026/12/2026-12-26.md) · 1 篇
 
 - [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](../channels/latent-space/2026-12-26-do-ai-models-know-when-they’re-cheating-—-daniel-balsam,-goodfire-cto-ftEec0Ein6E.md) · Latent Space
@@ -30,6 +38,10 @@ Browse notes by source publish date. Date headings open daily detail pages, and 
 - [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](../channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md) · Latent Space
 - [What a Former Roblox CPO and YouTube VP Sees Coming in AI](../channels/a16z/2026-12-21-what-a-former-roblox-cpo-and-youtube-vp-sees-coming-in-ai-8KrSnQMZtqY.md) · a16z
 - [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](../channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.md) · 硅谷101
+
+## [2026-12-20](2026/12/2026-12-20.md) · 1 篇
+
+- [Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507](../channels/lex-fridman/2026-12-20-anthropic,-claude,-claude-code,-ai-agents-&-the-future-of-programming-lex-fridman-podcast-507-Ghu6Od2nCuA.md) · Lex Fridman
 
 ## [2026-12-19](2026/12/2026-12-19.md) · 2 篇
 

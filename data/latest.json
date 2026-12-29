@@ -1,5 +1,57 @@
 [
   {
+    "id": "Hctv7c0tqoc",
+    "video_id": "Hctv7c0tqoc",
+    "title": "What the SpaceX Playbook Could Unlock for American Manufacturing",
+    "channel": "a16z",
+    "published": "2026-12-29",
+    "source_url": "https://www.youtube.com/watch?v=Hctv7c0tqoc",
+    "notion_url": "",
+    "tags": [
+      "美国制造业",
+      "风险投资",
+      "SpaceX模式",
+      "AI与硬件",
+      "可生产性",
+      "AMCA",
+      "美国国防工业基础"
+    ],
+    "rating": 4,
+    "language": "英文",
+    "word_count": 13635,
+    "duration": "42:58",
+    "duration_seconds": 2578,
+    "path": "channels/a16z/2026-12-29-what-the-spacex-playbook-could-unlock-for-american-manufacturing-Hctv7c0tqoc.md",
+    "structured_path": "channels/a16z/2026-12-29-what-the-spacex-playbook-could-unlock-for-american-manufacturing-Hctv7c0tqoc.structured.md",
+    "transcript_path": "channels/a16z/2026-12-29-what-the-spacex-playbook-could-unlock-for-american-manufacturing-Hctv7c0tqoc.transcript.md"
+  },
+  {
+    "id": "Y3W1Es5xiMo",
+    "video_id": "Y3W1Es5xiMo",
+    "title": "Claude 3D Builds Will Create 1,000 Millionaires",
+    "channel": "Greg Isenberg",
+    "published": "2026-12-27",
+    "source_url": "https://www.youtube.com/watch?v=Y3W1Es5xiMo",
+    "notion_url": "",
+    "tags": [
+      "创业",
+      "3D打印",
+      "Claude",
+      "AI工具",
+      "商业模式",
+      "长尾市场",
+      "Greg Isenberg"
+    ],
+    "rating": 4,
+    "language": "英文",
+    "word_count": 12708,
+    "duration": "22:54",
+    "duration_seconds": 1374,
+    "path": "channels/greg-isenberg/2026-12-27-claude-3d-builds-will-create-1,000-millionaires-Y3W1Es5xiMo.md",
+    "structured_path": "channels/greg-isenberg/2026-12-27-claude-3d-builds-will-create-1,000-millionaires-Y3W1Es5xiMo.structured.md",
+    "transcript_path": "channels/greg-isenberg/2026-12-27-claude-3d-builds-will-create-1,000-millionaires-Y3W1Es5xiMo.transcript.md"
+  },
+  {
     "id": "ftEec0Ein6E",
     "video_id": "ftEec0Ein6E",
     "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
@@ -252,6 +304,32 @@
     "path": "channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.md",
     "structured_path": "channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.structured.md",
     "transcript_path": "channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.transcript.md"
+  },
+  {
+    "id": "Ghu6Od2nCuA",
+    "video_id": "Ghu6Od2nCuA",
+    "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+    "channel": "Lex Fridman",
+    "published": "2026-12-20",
+    "source_url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+    "notion_url": "",
+    "tags": [
+      "Claude Code",
+      "多智能体系统",
+      "苦涩教训",
+      "编程抽象",
+      "AI 安全",
+      "软件工程未来",
+      "Anthropic"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 13592,
+    "duration": "2:33:49",
+    "duration_seconds": 9229,
+    "path": "channels/lex-fridman/2026-12-20-anthropic,-claude,-claude-code,-ai-agents-&-the-future-of-programming-lex-fridman-podcast-507-Ghu6Od2nCuA.md",
+    "structured_path": "channels/lex-fridman/2026-12-20-anthropic,-claude,-claude-code,-ai-agents-&-the-future-of-programming-lex-fridman-podcast-507-Ghu6Od2nCuA.structured.md",
+    "transcript_path": "channels/lex-fridman/2026-12-20-anthropic,-claude,-claude-code,-ai-agents-&-the-future-of-programming-lex-fridman-podcast-507-Ghu6Od2nCuA.transcript.md"
   },
   {
     "id": "Al3Qfuib04I",
@@ -1194,79 +1272,5 @@
     "path": "channels/ai-explained/2026-12-07-the-nsa-steps-in,-as-us-govt-grasps-seriousness-of-ai-S402tNrNeg4.md",
     "structured_path": "channels/ai-explained/2026-12-07-the-nsa-steps-in,-as-us-govt-grasps-seriousness-of-ai-S402tNrNeg4.structured.md",
     "transcript_path": "channels/ai-explained/2026-12-07-the-nsa-steps-in,-as-us-govt-grasps-seriousness-of-ai-S402tNrNeg4.transcript.md"
-  },
-  {
-    "id": "cj1KIJu9-LI",
-    "video_id": "cj1KIJu9-LI",
-    "title": "I Put All My AI Agents into One App... I'm Never Going Back",
-    "channel": "Riley Brown",
-    "published": "2026-12-07",
-    "source_url": "https://www.youtube.com/watch?v=cj1KIJu9-LI",
-    "notion_url": "",
-    "tags": [
-      "AI Agent",
-      "Lovable",
-      "MCP",
-      "无代码开发",
-      "产品构建",
-      "Agent 协作"
-    ],
-    "rating": 4,
-    "language": "英文",
-    "word_count": 24844,
-    "duration": "16:36",
-    "duration_seconds": 996,
-    "path": "channels/riley-brown/2026-12-07-i-put-all-my-ai-agents-into-one-app...-i'm-never-going-back-cj1KIJu9-LI.md",
-    "structured_path": "channels/riley-brown/2026-12-07-i-put-all-my-ai-agents-into-one-app...-i'm-never-going-back-cj1KIJu9-LI.structured.md",
-    "transcript_path": "channels/riley-brown/2026-12-07-i-put-all-my-ai-agents-into-one-app...-i'm-never-going-back-cj1KIJu9-LI.transcript.md"
-  },
-  {
-    "id": "_EoL9DN3Bx8",
-    "video_id": "_EoL9DN3Bx8",
-    "title": "How to go viral (without getting lucky)",
-    "channel": "Greg Isenberg",
-    "published": "2026-12-07",
-    "source_url": "https://www.youtube.com/watch?v=_EoL9DN3Bx8",
-    "notion_url": "",
-    "tags": [
-      "病毒式传播",
-      "UGC",
-      "AI工作流",
-      "内容营销",
-      "增长策略"
-    ],
-    "rating": 5,
-    "language": "英文",
-    "word_count": 16614,
-    "duration": "48:19",
-    "duration_seconds": 2899,
-    "path": "channels/greg-isenberg/2026-12-07-how-to-go-viral-(without-getting-lucky)-_EoL9DN3Bx8.md",
-    "structured_path": "channels/greg-isenberg/2026-12-07-how-to-go-viral-(without-getting-lucky)-_EoL9DN3Bx8.structured.md",
-    "transcript_path": "channels/greg-isenberg/2026-12-07-how-to-go-viral-(without-getting-lucky)-_EoL9DN3Bx8.transcript.md"
-  },
-  {
-    "id": "Ra9R_egIXLQ",
-    "video_id": "Ra9R_egIXLQ",
-    "title": "How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
-    "channel": "Latent Space",
-    "published": "2026-12-07",
-    "source_url": "https://www.youtube.com/watch?v=Ra9R_egIXLQ",
-    "notion_url": "",
-    "tags": [
-      "生物制药自动化",
-      "物理AI",
-      "机器人制造",
-      "CAR-T疗法",
-      "供应链战略",
-      "模仿学习"
-    ],
-    "rating": 4,
-    "language": "英文",
-    "word_count": 14293,
-    "duration": "1:30:34",
-    "duration_seconds": 5434,
-    "path": "channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.md",
-    "structured_path": "channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.structured.md",
-    "transcript_path": "channels/latent-space/2026-12-07-how-to-build-a-factory-for-one-patient-—-fred-parietti,-multiply-labs-Ra9R_egIXLQ.transcript.md"
   }
 ]

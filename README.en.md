@@ -10,13 +10,13 @@ This is not a podcast ranking list. It is a public knowledge archive that turns 
 
 | Metric | Value |
 | --- | ---: |
-| Notes | 1133 |
+| Notes | 1136 |
 | Channels | 16 |
-| Structured notes | 806 |
-| Raw transcripts | 1093 |
+| Structured notes | 809 |
+| Raw transcripts | 1096 |
 | Earliest source date | 2016-10-07 |
-| Latest source date | 2026-12-26 |
-| Archive updated | 2026-12-27 |
+| Latest source date | 2026-12-29 |
+| Archive updated | 2026-12-29 |
 
 Each episode can include up to three versions:
 
@@ -39,11 +39,11 @@ Each episode can include up to three versions:
 - 2026-04-25 · [AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理](channels/李弘毅/2026-04-25-ai-能自我修正嗎-從-decoding、workflow-到-reasoning-的技術發展整理-m3i2mk5hs8U.md)
 - 2026-04-12 · [Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導](channels/李弘毅/2026-04-12-harness-engineering-有時候語言模型不是不夠聰明,只是沒有人類好好引導-R6fZR_9kmIw.md)
 
-### [a16z](channels/a16z/README.md) · 142 notes
+### [a16z](channels/a16z/README.md) · 143 notes
 
+- 2026-12-29 · [What the SpaceX Playbook Could Unlock for American Manufacturing](channels/a16z/2026-12-29-what-the-spacex-playbook-could-unlock-for-american-manufacturing-Hctv7c0tqoc.md)
 - 2026-12-22 · [Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs](channels/a16z/2026-12-22-gemini’s-post-training-vp-and-api-lead-on-how-google-accelerated-its-ai-breakthroughs-6XL5RtYNyTc.md)
 - 2026-12-21 · [What a Former Roblox CPO and YouTube VP Sees Coming in AI](channels/a16z/2026-12-21-what-a-former-roblox-cpo-and-youtube-vp-sees-coming-in-ai-8KrSnQMZtqY.md)
-- 2026-12-18 · [Blue Owl’s CEO on Where the Trillions to Build AI Will Come From](channels/a16z/2026-12-18-blue-owl’s-ceo-on-where-the-trillions-to-build-ai-will-come-from-TBuAG_EuwH4.md)
 
 ### [Latent Space](channels/latent-space/README.md) · 140 notes
 
@@ -51,11 +51,11 @@ Each episode can include up to three versions:
 - 2026-12-24 · [The Death of Human Code Review? — Greptile CEO Daksh Gupta](channels/latent-space/2026-12-24-the-death-of-human-code-review-—-greptile-ceo-daksh-gupta--qR0XiuQCDo.md)
 - 2026-12-21 · [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md)
 
-### [Greg Isenberg](channels/greg-isenberg/README.md) · 105 notes
+### [Greg Isenberg](channels/greg-isenberg/README.md) · 106 notes
 
+- 2026-12-27 · [Claude 3D Builds Will Create 1,000 Millionaires](channels/greg-isenberg/2026-12-27-claude-3d-builds-will-create-1,000-millionaires-Y3W1Es5xiMo.md)
 - 2026-12-23 · [Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)](channels/greg-isenberg/2026-12-23-get-dangerously-good-at-ai-agents-in-2027-(claude,-codex,-gemini)-UWYktifEeEc.md)
 - 2026-12-21 · [Most Valuable Skill of 2027: Using GitHub + AI Agents](channels/greg-isenberg/2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.md)
-- 2026-12-18 · [Grok Bot is scary good at marketing](channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md)
 
 ### [Riley Brown](channels/riley-brown/README.md) · 104 notes
 
@@ -83,6 +83,14 @@ Each episode can include up to three versions:
 
 ## Latest Updates
 
+### 2026-12-29
+
+- [What the SpaceX Playbook Could Unlock for American Manufacturing](channels/a16z/2026-12-29-what-the-spacex-playbook-could-unlock-for-american-manufacturing-Hctv7c0tqoc.md) · a16z
+
+### 2026-12-27
+
+- [Claude 3D Builds Will Create 1,000 Millionaires](channels/greg-isenberg/2026-12-27-claude-3d-builds-will-create-1,000-millionaires-Y3W1Es5xiMo.md) · Greg Isenberg
+
 ### 2026-12-26
 
 - [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](channels/latent-space/2026-12-26-do-ai-models-know-when-they’re-cheating-—-daniel-balsam,-goodfire-cto-ftEec0Ein6E.md) · Latent Space
@@ -108,6 +116,10 @@ Each episode can include up to three versions:
 - [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md) · Latent Space
 - [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.md) · 硅谷101
 
+### 2026-12-20
+
+- [Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507](channels/lex-fridman/2026-12-20-anthropic,-claude,-claude-code,-ai-agents-&-the-future-of-programming-lex-fridman-podcast-507-Ghu6Od2nCuA.md) · Lex Fridman
+
 ### 2026-12-19
 
 - [Why Airtable’s Founder Is Back at YC After a $1B Exit](channels/y-combinator/2026-12-19-why-airtable’s-founder-is-back-at-yc-after-a-$1b-exit-Al3Qfuib04I.md) · Y Combinator
@@ -118,12 +130,6 @@ Each episode can include up to three versions:
 - [Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes](channels/latent-space/2026-12-18-would-you-send-an-ai-agent-to-a-meeting-in-your-place-—-atlassian-ceo-mike-cannon-brookes-5AC_gIAjrtg.md) · Latent Space
 - [Grok Bot is scary good at marketing](channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md) · Greg Isenberg
 - [Blue Owl’s CEO on Where the Trillions to Build AI Will Come From](channels/a16z/2026-12-18-blue-owl’s-ceo-on-where-the-trillions-to-build-ai-will-come-from-TBuAG_EuwH4.md) · a16z
-
-### 2026-12-17
-
-- [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](channels/latent-space/2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.md) · Latent Space
-- [Why Venture Capital May Still Be Too Small](channels/a16z/2026-12-17-why-venture-capital-may-still-be-too-small-3lLpaKWWtYQ.md) · a16z
-- [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](channels/latent-space/2026-12-17-the-state-of-agent-engineering-—-harrison-chase-&-julia-schottenstein,-langchain-SX1e13JPYvA.md) · Latent Space
 
 ## Data
 

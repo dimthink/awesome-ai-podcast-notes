@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-![Notes](https://img.shields.io/badge/notes-1133-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
+![Notes](https://img.shields.io/badge/notes-1136-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
 
 一个面向 AI 从业者、产品经理、研究者和独立开发者的 AI 长播客 / YouTube 深度笔记开放资料库。
 
@@ -12,13 +12,13 @@
 
 | 指标 | 数量 |
 | --- | ---: |
-| 笔记 | 1133 |
+| 笔记 | 1136 |
 | 频道 / 播客 | 16 |
-| 结构化文稿 | 806 |
-| 原始文稿 | 1093 |
+| 结构化文稿 | 809 |
+| 原始文稿 | 1096 |
 | 最早来源日期 | 2016-10-07 |
-| 最新来源日期 | 2026-12-26 |
-| 仓库更新日期 | 2026-12-27 |
+| 最新来源日期 | 2026-12-29 |
+| 仓库更新日期 | 2026-12-29 |
 
 ## 适合谁
 
@@ -50,11 +50,11 @@
 - 2026-04-25 · [AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理](channels/李弘毅/2026-04-25-ai-能自我修正嗎-從-decoding、workflow-到-reasoning-的技術發展整理-m3i2mk5hs8U.md)
 - 2026-04-12 · [Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導](channels/李弘毅/2026-04-12-harness-engineering-有時候語言模型不是不夠聰明,只是沒有人類好好引導-R6fZR_9kmIw.md)
 
-### [a16z](channels/a16z/README.md) · 142 篇
+### [a16z](channels/a16z/README.md) · 143 篇
 
+- 2026-12-29 · [What the SpaceX Playbook Could Unlock for American Manufacturing](channels/a16z/2026-12-29-what-the-spacex-playbook-could-unlock-for-american-manufacturing-Hctv7c0tqoc.md)
 - 2026-12-22 · [Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs](channels/a16z/2026-12-22-gemini’s-post-training-vp-and-api-lead-on-how-google-accelerated-its-ai-breakthroughs-6XL5RtYNyTc.md)
 - 2026-12-21 · [What a Former Roblox CPO and YouTube VP Sees Coming in AI](channels/a16z/2026-12-21-what-a-former-roblox-cpo-and-youtube-vp-sees-coming-in-ai-8KrSnQMZtqY.md)
-- 2026-12-18 · [Blue Owl’s CEO on Where the Trillions to Build AI Will Come From](channels/a16z/2026-12-18-blue-owl’s-ceo-on-where-the-trillions-to-build-ai-will-come-from-TBuAG_EuwH4.md)
 
 ### [Latent Space](channels/latent-space/README.md) · 140 篇
 
@@ -62,11 +62,11 @@
 - 2026-12-24 · [The Death of Human Code Review? — Greptile CEO Daksh Gupta](channels/latent-space/2026-12-24-the-death-of-human-code-review-—-greptile-ceo-daksh-gupta--qR0XiuQCDo.md)
 - 2026-12-21 · [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md)
 
-### [Greg Isenberg](channels/greg-isenberg/README.md) · 105 篇
+### [Greg Isenberg](channels/greg-isenberg/README.md) · 106 篇
 
+- 2026-12-27 · [Claude 3D Builds Will Create 1,000 Millionaires](channels/greg-isenberg/2026-12-27-claude-3d-builds-will-create-1,000-millionaires-Y3W1Es5xiMo.md)
 - 2026-12-23 · [Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)](channels/greg-isenberg/2026-12-23-get-dangerously-good-at-ai-agents-in-2027-(claude,-codex,-gemini)-UWYktifEeEc.md)
 - 2026-12-21 · [Most Valuable Skill of 2027: Using GitHub + AI Agents](channels/greg-isenberg/2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.md)
-- 2026-12-18 · [Grok Bot is scary good at marketing](channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md)
 
 ### [Riley Brown](channels/riley-brown/README.md) · 104 篇
 
@@ -94,6 +94,14 @@
 
 ## 最新更新
 
+### 2026-12-29
+
+- [What the SpaceX Playbook Could Unlock for American Manufacturing](channels/a16z/2026-12-29-what-the-spacex-playbook-could-unlock-for-american-manufacturing-Hctv7c0tqoc.md) · a16z
+
+### 2026-12-27
+
+- [Claude 3D Builds Will Create 1,000 Millionaires](channels/greg-isenberg/2026-12-27-claude-3d-builds-will-create-1,000-millionaires-Y3W1Es5xiMo.md) · Greg Isenberg
+
 ### 2026-12-26
 
 - [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](channels/latent-space/2026-12-26-do-ai-models-know-when-they’re-cheating-—-daniel-balsam,-goodfire-cto-ftEec0Ein6E.md) · Latent Space
@@ -119,6 +127,10 @@
 - [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md) · Latent Space
 - [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.md) · 硅谷101
 
+### 2026-12-20
+
+- [Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507](channels/lex-fridman/2026-12-20-anthropic,-claude,-claude-code,-ai-agents-&-the-future-of-programming-lex-fridman-podcast-507-Ghu6Od2nCuA.md) · Lex Fridman
+
 ### 2026-12-19
 
 - [Why Airtable’s Founder Is Back at YC After a $1B Exit](channels/y-combinator/2026-12-19-why-airtable’s-founder-is-back-at-yc-after-a-$1b-exit-Al3Qfuib04I.md) · Y Combinator
@@ -129,12 +141,6 @@
 - [Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes](channels/latent-space/2026-12-18-would-you-send-an-ai-agent-to-a-meeting-in-your-place-—-atlassian-ceo-mike-cannon-brookes-5AC_gIAjrtg.md) · Latent Space
 - [Grok Bot is scary good at marketing](channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md) · Greg Isenberg
 - [Blue Owl’s CEO on Where the Trillions to Build AI Will Come From](channels/a16z/2026-12-18-blue-owl’s-ceo-on-where-the-trillions-to-build-ai-will-come-from-TBuAG_EuwH4.md) · a16z
-
-### 2026-12-17
-
-- [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](channels/latent-space/2026-12-17-🔬-a-gpu-for-biology-—-adrian-veres-&-sam-sinai,-dyno-therapeutics-2AP6Cdi0Csk.md) · Latent Space
-- [Why Venture Capital May Still Be Too Small](channels/a16z/2026-12-17-why-venture-capital-may-still-be-too-small-3lLpaKWWtYQ.md) · a16z
-- [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](channels/latent-space/2026-12-17-the-state-of-agent-engineering-—-harrison-chase-&-julia-schottenstein,-langchain-SX1e13JPYvA.md) · Latent Space
 
 ## 数据与自动更新
 

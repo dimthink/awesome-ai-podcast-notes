@@ -1,9 +1,10 @@
 # a16z
 
-142 notes in this channel.
+143 notes in this channel.
 
-本频道共 142 篇。
+本频道共 143 篇。
 
+- 2026-12-29 · [What the SpaceX Playbook Could Unlock for American Manufacturing](2026-12-29-what-the-spacex-playbook-could-unlock-for-american-manufacturing-Hctv7c0tqoc.md)
 - 2026-12-22 · [Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs](2026-12-22-gemini’s-post-training-vp-and-api-lead-on-how-google-accelerated-its-ai-breakthroughs-6XL5RtYNyTc.md)
 - 2026-12-21 · [What a Former Roblox CPO and YouTube VP Sees Coming in AI](2026-12-21-what-a-former-roblox-cpo-and-youtube-vp-sees-coming-in-ai-8KrSnQMZtqY.md)
 - 2026-12-18 · [Blue Owl’s CEO on Where the Trillions to Build AI Will Come From](2026-12-18-blue-owl’s-ceo-on-where-the-trillions-to-build-ai-will-come-from-TBuAG_EuwH4.md)
