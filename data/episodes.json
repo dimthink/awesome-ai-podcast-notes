@@ -26,6 +26,30 @@
     "transcript_path": "channels/a16z/2026-12-29-what-the-spacex-playbook-could-unlock-for-american-manufacturing-Hctv7c0tqoc.transcript.md"
   },
   {
+    "id": "Qsw8ZwEOick",
+    "video_id": "Qsw8ZwEOick",
+    "title": "What Comes After Apps? The 5 Primitives of AI-Native Software — Deepgram’s Kwindla Kramer",
+    "channel": "Latent Space",
+    "published": "2026-12-29",
+    "source_url": "https://www.youtube.com/watch?v=Qsw8ZwEOick",
+    "notion_url": "",
+    "tags": [
+      "语音AI",
+      "Pipecat",
+      "AI基础设施",
+      "实时交互",
+      "生成式UI"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 19684,
+    "duration": "1:16:17",
+    "duration_seconds": 4577,
+    "path": "channels/latent-space/2026-12-29-what-comes-after-apps-the-5-primitives-of-ai-native-software-—-deepgram’s-kwindla-kramer-Qsw8ZwEOick.md",
+    "structured_path": "channels/latent-space/2026-12-29-what-comes-after-apps-the-5-primitives-of-ai-native-software-—-deepgram’s-kwindla-kramer-Qsw8ZwEOick.structured.md",
+    "transcript_path": "channels/latent-space/2026-12-29-what-comes-after-apps-the-5-primitives-of-ai-native-software-—-deepgram’s-kwindla-kramer-Qsw8ZwEOick.transcript.md"
+  },
+  {
     "id": "Y3W1Es5xiMo",
     "video_id": "Y3W1Es5xiMo",
     "title": "Claude 3D Builds Will Create 1,000 Millionaires",

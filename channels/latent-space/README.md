@@ -1,9 +1,10 @@
 # Latent Space
 
-140 notes in this channel.
+141 notes in this channel.
 
-本频道共 140 篇。
+本频道共 141 篇。
 
+- 2026-12-29 · [What Comes After Apps? The 5 Primitives of AI-Native Software — Deepgram’s Kwindla Kramer](2026-12-29-what-comes-after-apps-the-5-primitives-of-ai-native-software-—-deepgram’s-kwindla-kramer-Qsw8ZwEOick.md)
 - 2026-12-26 · [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](2026-12-26-do-ai-models-know-when-they’re-cheating-—-daniel-balsam,-goodfire-cto-ftEec0Ein6E.md)
 - 2026-12-24 · [The Death of Human Code Review? — Greptile CEO Daksh Gupta](2026-12-24-the-death-of-human-code-review-—-greptile-ceo-daksh-gupta--qR0XiuQCDo.md)
 - 2026-12-21 · [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md)

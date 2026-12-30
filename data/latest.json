@@ -26,6 +26,30 @@
     "transcript_path": "channels/a16z/2026-12-29-what-the-spacex-playbook-could-unlock-for-american-manufacturing-Hctv7c0tqoc.transcript.md"
   },
   {
+    "id": "Qsw8ZwEOick",
+    "video_id": "Qsw8ZwEOick",
+    "title": "What Comes After Apps? The 5 Primitives of AI-Native Software — Deepgram’s Kwindla Kramer",
+    "channel": "Latent Space",
+    "published": "2026-12-29",
+    "source_url": "https://www.youtube.com/watch?v=Qsw8ZwEOick",
+    "notion_url": "",
+    "tags": [
+      "语音AI",
+      "Pipecat",
+      "AI基础设施",
+      "实时交互",
+      "生成式UI"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 19684,
+    "duration": "1:16:17",
+    "duration_seconds": 4577,
+    "path": "channels/latent-space/2026-12-29-what-comes-after-apps-the-5-primitives-of-ai-native-software-—-deepgram’s-kwindla-kramer-Qsw8ZwEOick.md",
+    "structured_path": "channels/latent-space/2026-12-29-what-comes-after-apps-the-5-primitives-of-ai-native-software-—-deepgram’s-kwindla-kramer-Qsw8ZwEOick.structured.md",
+    "transcript_path": "channels/latent-space/2026-12-29-what-comes-after-apps-the-5-primitives-of-ai-native-software-—-deepgram’s-kwindla-kramer-Qsw8ZwEOick.transcript.md"
+  },
+  {
     "id": "Y3W1Es5xiMo",
     "video_id": "Y3W1Es5xiMo",
     "title": "Claude 3D Builds Will Create 1,000 Millionaires",
@@ -1243,34 +1267,5 @@
     "path": "channels/硅谷101/2026-12-08-e264-密码破译、模型成精、操控人类,聊聊ai安全与人机共存的未来-0JDvKMRKRaM.md",
     "structured_path": "channels/硅谷101/2026-12-08-e264-密码破译、模型成精、操控人类,聊聊ai安全与人机共存的未来-0JDvKMRKRaM.structured.md",
     "transcript_path": "channels/硅谷101/2026-12-08-e264-密码破译、模型成精、操控人类,聊聊ai安全与人机共存的未来-0JDvKMRKRaM.transcript.md"
-  },
-  {
-    "id": "S402tNrNeg4",
-    "video_id": "S402tNrNeg4",
-    "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
-    "channel": "AI Explained",
-    "published": "2026-12-07",
-    "source_url": "https://www.youtube.com/watch?v=S402tNrNeg4",
-    "notion_url": "",
-    "tags": [
-      "AI安全",
-      "加密破解",
-      "NSA介入",
-      "递归自我改进",
-      "超级智能管控",
-      "Anthropic",
-      "OpenAI",
-      "复杂度指标",
-      "能力加速",
-      "国际治理"
-    ],
-    "rating": 5,
-    "language": "英文",
-    "word_count": 24648,
-    "duration": "23:04",
-    "duration_seconds": 1384,
-    "path": "channels/ai-explained/2026-12-07-the-nsa-steps-in,-as-us-govt-grasps-seriousness-of-ai-S402tNrNeg4.md",
-    "structured_path": "channels/ai-explained/2026-12-07-the-nsa-steps-in,-as-us-govt-grasps-seriousness-of-ai-S402tNrNeg4.structured.md",
-    "transcript_path": "channels/ai-explained/2026-12-07-the-nsa-steps-in,-as-us-govt-grasps-seriousness-of-ai-S402tNrNeg4.transcript.md"
   }
 ]

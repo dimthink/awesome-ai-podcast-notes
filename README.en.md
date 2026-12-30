@@ -10,13 +10,13 @@ This is not a podcast ranking list. It is a public knowledge archive that turns 
 
 | Metric | Value |
 | --- | ---: |
-| Notes | 1136 |
+| Notes | 1137 |
 | Channels | 16 |
-| Structured notes | 809 |
-| Raw transcripts | 1096 |
+| Structured notes | 810 |
+| Raw transcripts | 1097 |
 | Earliest source date | 2016-10-07 |
 | Latest source date | 2026-12-29 |
-| Archive updated | 2026-12-29 |
+| Archive updated | 2026-12-30 |
 
 Each episode can include up to three versions:
 
@@ -45,11 +45,11 @@ Each episode can include up to three versions:
 - 2026-12-22 · [Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs](channels/a16z/2026-12-22-gemini’s-post-training-vp-and-api-lead-on-how-google-accelerated-its-ai-breakthroughs-6XL5RtYNyTc.md)
 - 2026-12-21 · [What a Former Roblox CPO and YouTube VP Sees Coming in AI](channels/a16z/2026-12-21-what-a-former-roblox-cpo-and-youtube-vp-sees-coming-in-ai-8KrSnQMZtqY.md)
 
-### [Latent Space](channels/latent-space/README.md) · 140 notes
+### [Latent Space](channels/latent-space/README.md) · 141 notes
 
+- 2026-12-29 · [What Comes After Apps? The 5 Primitives of AI-Native Software — Deepgram’s Kwindla Kramer](channels/latent-space/2026-12-29-what-comes-after-apps-the-5-primitives-of-ai-native-software-—-deepgram’s-kwindla-kramer-Qsw8ZwEOick.md)
 - 2026-12-26 · [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](channels/latent-space/2026-12-26-do-ai-models-know-when-they’re-cheating-—-daniel-balsam,-goodfire-cto-ftEec0Ein6E.md)
 - 2026-12-24 · [The Death of Human Code Review? — Greptile CEO Daksh Gupta](channels/latent-space/2026-12-24-the-death-of-human-code-review-—-greptile-ceo-daksh-gupta--qR0XiuQCDo.md)
-- 2026-12-21 · [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md)
 
 ### [Greg Isenberg](channels/greg-isenberg/README.md) · 106 notes
 
@@ -86,6 +86,7 @@ Each episode can include up to three versions:
 ### 2026-12-29
 
 - [What the SpaceX Playbook Could Unlock for American Manufacturing](channels/a16z/2026-12-29-what-the-spacex-playbook-could-unlock-for-american-manufacturing-Hctv7c0tqoc.md) · a16z
+- [What Comes After Apps? The 5 Primitives of AI-Native Software — Deepgram’s Kwindla Kramer](channels/latent-space/2026-12-29-what-comes-after-apps-the-5-primitives-of-ai-native-software-—-deepgram’s-kwindla-kramer-Qsw8ZwEOick.md) · Latent Space
 
 ### 2026-12-27
 
@@ -129,7 +130,6 @@ Each episode can include up to three versions:
 
 - [Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes](channels/latent-space/2026-12-18-would-you-send-an-ai-agent-to-a-meeting-in-your-place-—-atlassian-ceo-mike-cannon-brookes-5AC_gIAjrtg.md) · Latent Space
 - [Grok Bot is scary good at marketing](channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md) · Greg Isenberg
-- [Blue Owl’s CEO on Where the Trillions to Build AI Will Come From](channels/a16z/2026-12-18-blue-owl’s-ceo-on-where-the-trillions-to-build-ai-will-come-from-TBuAG_EuwH4.md) · a16z
 
 ## Data
 

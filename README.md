@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-![Notes](https://img.shields.io/badge/notes-1136-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
+![Notes](https://img.shields.io/badge/notes-1137-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
 
 一个面向 AI 从业者、产品经理、研究者和独立开发者的 AI 长播客 / YouTube 深度笔记开放资料库。
 
@@ -12,13 +12,13 @@
 
 | 指标 | 数量 |
 | --- | ---: |
-| 笔记 | 1136 |
+| 笔记 | 1137 |
 | 频道 / 播客 | 16 |
-| 结构化文稿 | 809 |
-| 原始文稿 | 1096 |
+| 结构化文稿 | 810 |
+| 原始文稿 | 1097 |
 | 最早来源日期 | 2016-10-07 |
 | 最新来源日期 | 2026-12-29 |
-| 仓库更新日期 | 2026-12-29 |
+| 仓库更新日期 | 2026-12-30 |
 
 ## 适合谁
 
@@ -56,11 +56,11 @@
 - 2026-12-22 · [Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs](channels/a16z/2026-12-22-gemini’s-post-training-vp-and-api-lead-on-how-google-accelerated-its-ai-breakthroughs-6XL5RtYNyTc.md)
 - 2026-12-21 · [What a Former Roblox CPO and YouTube VP Sees Coming in AI](channels/a16z/2026-12-21-what-a-former-roblox-cpo-and-youtube-vp-sees-coming-in-ai-8KrSnQMZtqY.md)
 
-### [Latent Space](channels/latent-space/README.md) · 140 篇
+### [Latent Space](channels/latent-space/README.md) · 141 篇
 
+- 2026-12-29 · [What Comes After Apps? The 5 Primitives of AI-Native Software — Deepgram’s Kwindla Kramer](channels/latent-space/2026-12-29-what-comes-after-apps-the-5-primitives-of-ai-native-software-—-deepgram’s-kwindla-kramer-Qsw8ZwEOick.md)
 - 2026-12-26 · [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](channels/latent-space/2026-12-26-do-ai-models-know-when-they’re-cheating-—-daniel-balsam,-goodfire-cto-ftEec0Ein6E.md)
 - 2026-12-24 · [The Death of Human Code Review? — Greptile CEO Daksh Gupta](channels/latent-space/2026-12-24-the-death-of-human-code-review-—-greptile-ceo-daksh-gupta--qR0XiuQCDo.md)
-- 2026-12-21 · [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md)
 
 ### [Greg Isenberg](channels/greg-isenberg/README.md) · 106 篇
 
@@ -97,6 +97,7 @@
 ### 2026-12-29
 
 - [What the SpaceX Playbook Could Unlock for American Manufacturing](channels/a16z/2026-12-29-what-the-spacex-playbook-could-unlock-for-american-manufacturing-Hctv7c0tqoc.md) · a16z
+- [What Comes After Apps? The 5 Primitives of AI-Native Software — Deepgram’s Kwindla Kramer](channels/latent-space/2026-12-29-what-comes-after-apps-the-5-primitives-of-ai-native-software-—-deepgram’s-kwindla-kramer-Qsw8ZwEOick.md) · Latent Space
 
 ### 2026-12-27
 
@@ -140,7 +141,6 @@
 
 - [Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes](channels/latent-space/2026-12-18-would-you-send-an-ai-agent-to-a-meeting-in-your-place-—-atlassian-ceo-mike-cannon-brookes-5AC_gIAjrtg.md) · Latent Space
 - [Grok Bot is scary good at marketing](channels/greg-isenberg/2026-12-18-grok-bot-is-scary-good-at-marketing-d-M1mV0rUmc.md) · Greg Isenberg
-- [Blue Owl’s CEO on Where the Trillions to Build AI Will Come From](channels/a16z/2026-12-18-blue-owl’s-ceo-on-where-the-trillions-to-build-ai-will-come-from-TBuAG_EuwH4.md) · a16z
 
 ## 数据与自动更新
 

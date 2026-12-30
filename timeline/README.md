@@ -6,8 +6,9 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
-## [2026-12-29](2026/12/2026-12-29.md) · 1 篇
+## [2026-12-29](2026/12/2026-12-29.md) · 2 篇
 
+- [What Comes After Apps? The 5 Primitives of AI-Native Software — Deepgram’s Kwindla Kramer](../channels/latent-space/2026-12-29-what-comes-after-apps-the-5-primitives-of-ai-native-software-—-deepgram’s-kwindla-kramer-Qsw8ZwEOick.md) · Latent Space
 - [What the SpaceX Playbook Could Unlock for American Manufacturing](../channels/a16z/2026-12-29-what-the-spacex-playbook-could-unlock-for-american-manufacturing-Hctv7c0tqoc.md) · a16z
 
 ## [2026-12-27](2026/12/2026-12-27.md) · 1 篇
