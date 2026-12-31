@@ -1,9 +1,11 @@
 # Riley Brown
 
-104 notes in this channel.
+106 notes in this channel.
 
-本频道共 104 篇。
+本频道共 106 篇。
 
+- 2026-12-30 · [How to Get Ahead of AI in 2027 (10 Things to Know)](2026-12-30-how-to-get-ahead-of-ai-in-2027-(10-things-to-know)-e-OkRl8pPBY.md)
+- 2026-12-28 · [How Pros Are Editing Videos With AI in 2027](2026-12-28-how-pros-are-editing-videos-with-ai-in-2027-r-36rTcO_h4.md)
 - 2026-12-19 · [AI Is About to Go Insane (6 Predictions for 2027)](2026-12-19-ai-is-about-to-go-insane-(6-predictions-for-2027)-Uw8L2R6Mrbo.md)
 - 2026-12-17 · [GPT-6.3 Astra FINALLY Solved Video Editing...](2026-12-17-gpt-6.3-astra-finally-solved-video-editing-uKhoC9S5zMs.md)
 - 2026-12-12 · [I Spent 100 Hours Using GPT-6.3 Astra (This is AGI)](2026-12-12-i-spent-100-hours-using-gpt-6.3-astra-(this-is-agi)--V4VI0UIfO0.md)

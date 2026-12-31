@@ -1,9 +1,11 @@
 # Greg Isenberg
 
-106 notes in this channel.
+108 notes in this channel.
 
-本频道共 106 篇。
+本频道共 108 篇。
 
+- 2026-12-30 · [The 4 Best AI Startup Ideas to Make $2,740/day in 2027](2026-12-30-the-4-best-ai-startup-ideas-to-make-$2,740-day-in-2027-HXrD7kddf9A.md)
+- 2026-12-28 · [AI Agents for Marketing FULL COURSE (2027)](2026-12-28-ai-agents-for-marketing-full-course-(2027)-ITJs0RaRNEc.md)
 - 2026-12-27 · [Claude 3D Builds Will Create 1,000 Millionaires](2026-12-27-claude-3d-builds-will-create-1,000-millionaires-Y3W1Es5xiMo.md)
 - 2026-12-23 · [Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)](2026-12-23-get-dangerously-good-at-ai-agents-in-2027-(claude,-codex,-gemini)-UWYktifEeEc.md)
 - 2026-12-21 · [Most Valuable Skill of 2027: Using GitHub + AI Agents](2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.md)
