@@ -1,9 +1,10 @@
 # Lex Fridman
 
-34 notes in this channel.
+35 notes in this channel.
 
-本频道共 34 篇。
+本频道共 35 篇。
 
+- 2026-12-31 · [AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508](2026-12-31-ai-breaking-cryptography,-encryption,-security,-hacking,-spying-&-privacy-lex-fridman-podcast-508-NljjYWP_4g0.md)
 - 2026-12-20 · [Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507](2026-12-20-anthropic,-claude,-claude-code,-ai-agents-&-the-future-of-programming-lex-fridman-podcast-507-Ghu6Od2nCuA.md)
 - 2026-12-01 · [Threat of Superintelligent AI | Lex Fridman Podcast #506](2026-12-01-threat-of-superintelligent-ai-lex-fridman-podcast-506-69lmLakvDdE.md)
 - 2026-11-19 · [GTA 6, Crime, Money, Prison Gangs & Biggest Jewelry Thief in US History | Lex Fridman Podcast #505](2026-11-19-gta-6,-crime,-money,-prison-gangs-&-biggest-jewelry-thief-in-us-history-lex-fridman-podcast-505-v1X9Fqs5a14.md)

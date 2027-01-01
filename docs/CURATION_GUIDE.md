@@ -24,7 +24,7 @@ Good sources are usually:
 - 硅谷101: 51 notes
 - Koji Yang: 43 notes
 - AI Explained: 39 notes
-- Lex Fridman: 34 notes
+- Lex Fridman: 35 notes
 
 ## Metadata Standards
 

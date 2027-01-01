@@ -1,5 +1,29 @@
 [
   {
+    "id": "NljjYWP_4g0",
+    "video_id": "NljjYWP_4g0",
+    "title": "AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
+    "channel": "Lex Fridman",
+    "published": "2026-12-31",
+    "source_url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
+    "notion_url": "",
+    "tags": [
+      "AI安全",
+      "密码学",
+      "监控",
+      "NSA",
+      "社会系统漏洞"
+    ],
+    "rating": 5,
+    "language": "英文",
+    "word_count": 13693,
+    "duration": "2:39:41",
+    "duration_seconds": 9581,
+    "path": "channels/lex-fridman/2026-12-31-ai-breaking-cryptography,-encryption,-security,-hacking,-spying-&-privacy-lex-fridman-podcast-508-NljjYWP_4g0.md",
+    "structured_path": "channels/lex-fridman/2026-12-31-ai-breaking-cryptography,-encryption,-security,-hacking,-spying-&-privacy-lex-fridman-podcast-508-NljjYWP_4g0.structured.md",
+    "transcript_path": "channels/lex-fridman/2026-12-31-ai-breaking-cryptography,-encryption,-security,-hacking,-spying-&-privacy-lex-fridman-podcast-508-NljjYWP_4g0.transcript.md"
+  },
+  {
     "id": "HXrD7kddf9A",
     "video_id": "HXrD7kddf9A",
     "title": "The 4 Best AI Startup Ideas to Make $2,740/day in 2027",
@@ -1240,30 +1264,5 @@
     "path": "channels/y-combinator/2026-12-09-formal-building-the-security-layer-for-ai-agents-wdxQsiol1Os.md",
     "structured_path": "channels/y-combinator/2026-12-09-formal-building-the-security-layer-for-ai-agents-wdxQsiol1Os.structured.md",
     "transcript_path": "channels/y-combinator/2026-12-09-formal-building-the-security-layer-for-ai-agents-wdxQsiol1Os.transcript.md"
-  },
-  {
-    "id": "oYPrhYiPaMY",
-    "video_id": "oYPrhYiPaMY",
-    "title": "Build a 1-Person Business with AI Agents",
-    "channel": "Greg Isenberg",
-    "published": "2026-12-09",
-    "source_url": "https://www.youtube.com/watch?v=oYPrhYiPaMY",
-    "notion_url": "",
-    "tags": [
-      "AI代理",
-      "一人企业",
-      "创业",
-      "虚拟部门",
-      "记忆系统",
-      "自改进循环"
-    ],
-    "rating": 5,
-    "language": "英文",
-    "word_count": 12004,
-    "duration": "39:57",
-    "duration_seconds": 2397,
-    "path": "channels/greg-isenberg/2026-12-09-build-a-1-person-business-with-ai-agents-oYPrhYiPaMY.md",
-    "structured_path": "channels/greg-isenberg/2026-12-09-build-a-1-person-business-with-ai-agents-oYPrhYiPaMY.structured.md",
-    "transcript_path": "channels/greg-isenberg/2026-12-09-build-a-1-person-business-with-ai-agents-oYPrhYiPaMY.transcript.md"
   }
 ]

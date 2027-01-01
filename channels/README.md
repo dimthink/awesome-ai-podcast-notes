@@ -11,7 +11,7 @@ Browse notes by podcast, YouTube channel, creator, or publishing source.
 - [Koji Yang](koji-yang/README.md) (43)
 - [Latent Space](latent-space/README.md) (142)
 - [Lenny's Podcast](lenny's-podcast/README.md) (74)
-- [Lex Fridman](lex-fridman/README.md) (34)
+- [Lex Fridman](lex-fridman/README.md) (35)
 - [Matthew Berman](matthew-berman/README.md) (1)
 - [Riley Brown](riley-brown/README.md) (106)
 - [Y Combinator](y-combinator/README.md) (66)

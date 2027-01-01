@@ -6,6 +6,10 @@
 
 Browse notes by source publish date. Date headings open daily detail pages, and article titles open notes directly.
 
+## [2026-12-31](2026/12/2026-12-31.md) · 1 篇
+
+- [AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508](../channels/lex-fridman/2026-12-31-ai-breaking-cryptography,-encryption,-security,-hacking,-spying-&-privacy-lex-fridman-podcast-508-NljjYWP_4g0.md) · Lex Fridman
+
 ## [2026-12-30](2026/12/2026-12-30.md) · 3 篇
 
 - [The 4 Best AI Startup Ideas to Make $2,740/day in 2027](../channels/greg-isenberg/2026-12-30-the-4-best-ai-startup-ideas-to-make-$2,740-day-in-2027-HXrD7kddf9A.md) · Greg Isenberg

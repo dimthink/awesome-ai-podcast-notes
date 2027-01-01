@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-![Notes](https://img.shields.io/badge/notes-1142-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
+![Notes](https://img.shields.io/badge/notes-1143-2f6f5e) ![Channels](https://img.shields.io/badge/channels-16-4b7bec) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-6c5ce7) ![Updated](https://img.shields.io/badge/updated-daily-f39c12)
 
 一个面向 AI 从业者、产品经理、研究者和独立开发者的 AI 长播客 / YouTube 深度笔记开放资料库。
 
@@ -12,13 +12,13 @@
 
 | 指标 | 数量 |
 | --- | ---: |
-| 笔记 | 1142 |
+| 笔记 | 1143 |
 | 频道 / 播客 | 16 |
-| 结构化文稿 | 815 |
-| 原始文稿 | 1102 |
+| 结构化文稿 | 816 |
+| 原始文稿 | 1103 |
 | 最早来源日期 | 2016-10-07 |
-| 最新来源日期 | 2026-12-30 |
-| 仓库更新日期 | 2026-12-31 |
+| 最新来源日期 | 2026-12-31 |
+| 仓库更新日期 | 2027-01-01 |
 
 ## 适合谁
 
@@ -94,6 +94,10 @@
 
 ## 最新更新
 
+### 2026-12-31
+
+- [AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508](channels/lex-fridman/2026-12-31-ai-breaking-cryptography,-encryption,-security,-hacking,-spying-&-privacy-lex-fridman-podcast-508-NljjYWP_4g0.md) · Lex Fridman
+
 ### 2026-12-30
 
 - [The 4 Best AI Startup Ideas to Make $2,740/day in 2027](channels/greg-isenberg/2026-12-30-the-4-best-ai-startup-ideas-to-make-$2,740-day-in-2027-HXrD7kddf9A.md) · Greg Isenberg
@@ -137,7 +141,6 @@
 - [What a Former Roblox CPO and YouTube VP Sees Coming in AI](channels/a16z/2026-12-21-what-a-former-roblox-cpo-and-youtube-vp-sees-coming-in-ai-8KrSnQMZtqY.md) · a16z
 - [Most Valuable Skill of 2027: Using GitHub + AI Agents](channels/greg-isenberg/2026-12-21-most-valuable-skill-of-2027-using-github-+-ai-agents-JUw0z5xuh14.md) · Greg Isenberg
 - [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](channels/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-—-jared-friedman-forward-deployed-Jb9useQG_TE.md) · Latent Space
-- [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](channels/硅谷101/2026-12-21-e265-ai十倍速的一周-聊聊skydive、astra6.3和被吃掉的垂直模型-mh9vt-T2h9I.md) · 硅谷101
 
 ## 数据与自动更新
 
